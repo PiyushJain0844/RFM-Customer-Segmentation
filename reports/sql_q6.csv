@@ -1,0 +1,61 @@
+Country,Segment,CustomerCount,TotalOrders,TotalRevenue,CountryRevenueSharePct
+Australia,Champions,9,75,28001.81,61.23
+Australia,Loyal Customers,16,57,9702.94,21.22
+Australia,At Risk,9,39,6188.23,13.53
+Australia,Potential Loyalists,4,7,760.31,1.66
+Australia,Hibernating / One-Time,6,9,698.41,1.53
+Australia,Needs Attention,1,2,384.02,0.84
+Canada,Champions,10,99,40710.97,60.18
+Canada,Loyal Customers,13,69,14010.2,20.71
+Canada,At Risk,11,53,8992.82,13.29
+Canada,Hibernating / One-Time,9,16,1878.37,2.78
+Canada,Potential Loyalists,10,17,1793.46,2.65
+Canada,Needs Attention,2,3,266.04,0.39
+France,Champions,18,156,67577.3,65.67
+France,Loyal Customers,18,81,17687.46,17.19
+France,At Risk,16,74,11732.1,11.4
+France,Potential Loyalists,14,24,2489.72,2.42
+France,Hibernating / One-Time,21,30,2453.78,2.38
+France,Needs Attention,6,9,970.88,0.94
+Germany,Champions,18,147,58141.07,60.12
+Germany,Loyal Customers,21,90,17203.0,17.79
+Germany,At Risk,23,99,16005.98,16.55
+Germany,Hibernating / One-Time,23,36,2955.93,3.06
+Germany,Potential Loyalists,10,16,1468.26,1.52
+Germany,Needs Attention,7,10,930.14,0.96
+India,Champions,59,503,221552.59,73.68
+India,Loyal Customers,43,181,34396.16,11.44
+India,At Risk,43,187,30396.26,10.11
+India,Hibernating / One-Time,56,86,7339.31,2.44
+India,Potential Loyalists,25,45,4372.19,1.45
+India,Needs Attention,17,28,2631.61,0.88
+Netherlands,Champions,14,111,45705.28,72.03
+Netherlands,Loyal Customers,13,51,8686.34,13.69
+Netherlands,At Risk,13,51,6996.82,11.03
+Netherlands,Hibernating / One-Time,6,10,817.48,1.29
+Netherlands,Needs Attention,6,9,725.06,1.14
+Netherlands,Potential Loyalists,4,7,524.13,0.83
+Singapore,Champions,14,119,48743.32,84.89
+Singapore,At Risk,6,28,4864.14,8.47
+Singapore,Loyal Customers,3,17,2414.45,4.2
+Singapore,Hibernating / One-Time,7,10,750.09,1.31
+Singapore,Potential Loyalists,2,4,377.99,0.66
+Singapore,Needs Attention,1,1,270.68,0.47
+Spain,Champions,10,82,38405.06,76.44
+Spain,At Risk,7,28,4786.23,9.53
+Spain,Loyal Customers,6,26,4774.62,9.5
+Spain,Hibernating / One-Time,8,12,1139.38,2.27
+Spain,Needs Attention,5,7,761.85,1.52
+Spain,Potential Loyalists,1,2,371.8,0.74
+United Kingdom,Champions,79,653,266960.14,62.68
+United Kingdom,Loyal Customers,87,391,77930.29,18.3
+United Kingdom,At Risk,79,349,56094.02,13.17
+United Kingdom,Hibernating / One-Time,93,151,10836.56,2.54
+United Kingdom,Potential Loyalists,50,82,9370.57,2.2
+United Kingdom,Needs Attention,36,47,4702.81,1.1
+United States,Champions,26,241,101242.91,75.65
+United States,At Risk,20,89,13635.49,10.19
+United States,Loyal Customers,16,66,11608.08,8.67
+United States,Hibernating / One-Time,24,36,2548.4,1.9
+United States,Potential Loyalists,13,23,2503.27,1.87
+United States,Needs Attention,13,18,2287.98,1.71

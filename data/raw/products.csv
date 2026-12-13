@@ -1,0 +1,151 @@
+StockCode,Description,Category,UnitPrice
+SKU1001,Ceramic Coffee Mug Set,Home & Kitchen,17.27
+SKU1002,Stainless Steel Water Bottle,Home & Kitchen,28.9
+SKU1003,Bamboo Cutting Board,Home & Kitchen,20.25
+SKU1004,Glass Spice Jar Pack,Home & Kitchen,20.6
+SKU1005,Non-Stick Frying Pan,Home & Kitchen,55.12
+SKU1006,Cotton Kitchen Towel Set,Home & Kitchen,19.26
+SKU1007,French Press Coffee Maker,Home & Kitchen,28.56
+SKU1008,Silicone Baking Mat,Home & Kitchen,10.09
+SKU1009,Airtight Food Container Set,Home & Kitchen,32.32
+SKU1010,Cast Iron Skillet,Home & Kitchen,42.3
+SKU1011,Digital Kitchen Scale,Home & Kitchen,28.29
+SKU1012,Insulated Lunch Box,Home & Kitchen,24.1
+SKU1013,Porcelain Dinner Plate Set,Home & Kitchen,57.77
+SKU1014,Tea Infuser Strainer,Home & Kitchen,8.35
+SKU1015,Wooden Salad Bowl,Home & Kitchen,32.92
+SKU1016,Aroma Scented Soy Candle,Home & Kitchen,15.6
+SKU1017,Linen Table Runner,Home & Kitchen,27.7
+SKU1018,Herb Scissors Kitchen Tool,Home & Kitchen,9.03
+SKU1019,Microfiber Dish Drying Mat,Home & Kitchen,17.78
+SKU1020,Electric Milk Frother,Home & Kitchen,24.27
+SKU1021,Copper Measuring Cups,Home & Kitchen,18.32
+SKU1022,Stackable Fridge Organizer,Home & Kitchen,19.27
+SKU1023,Oven Mitt Heat Resistant,Home & Kitchen,14.01
+SKU1024,Glass Teapot with Warmer,Home & Kitchen,29.97
+SKU1025,Marble Coaster Set,Home & Kitchen,15.23
+SKU1026,Braided USB-C Fast Cable,Electronics & Accessories,16.79
+SKU1027,Wireless Optical Mouse,Electronics & Accessories,32.87
+SKU1028,Aluminum Laptop Stand,Electronics & Accessories,32.47
+SKU1029,Bluetooth Portable Speaker,Electronics & Accessories,58.16
+SKU1030,65W GaN Wall Charger,Electronics & Accessories,34.91
+SKU1031,Noise Isolating Earbuds,Electronics & Accessories,38.43
+SKU1032,Magnetic Phone Car Mount,Electronics & Accessories,12.39
+SKU1033,USB 3.0 Multiport Hub,Electronics & Accessories,42.31
+SKU1034,Webcam Privacy Cover Pack,Electronics & Accessories,9.75
+SKU1035,Mechanical Keycap Puller Kit,Electronics & Accessories,9.67
+SKU1036,LED Desk Clip Light,Electronics & Accessories,21.44
+SKU1037,Smart Plug Wi-Fi Socket,Electronics & Accessories,20.07
+SKU1038,Cable Management Sleeve,Electronics & Accessories,18.68
+SKU1039,Screen Cleaning Spray Kit,Electronics & Accessories,11.53
+SKU1040,Neoprene 14-Inch Laptop Sleeve,Electronics & Accessories,27.8
+SKU1041,Compact Power Bank 10000mAh,Electronics & Accessories,46.14
+SKU1042,Ergonomic Gel Mouse Pad,Electronics & Accessories,20.11
+SKU1043,HD HDMI Braided Cable,Electronics & Accessories,14.98
+SKU1044,Foldable Tablet Holder,Electronics & Accessories,22.14
+SKU1045,Bluetooth Trackable Key Tag,Electronics & Accessories,29.92
+SKU1046,Ring Light Desk Tripod,Electronics & Accessories,29.58
+SKU1047,MicroSD Card Reader Adapter,Electronics & Accessories,15.69
+SKU1048,Anti-Static Wrist Strap,Electronics & Accessories,6.64
+SKU1049,Travel Universal Adapter,Electronics & Accessories,25.5
+SKU1050,Silicone Keyboard Protector,Electronics & Accessories,12.6
+SKU1051,Classic Cotton Crew Socks,Fashion & Apparel,10.72
+SKU1052,Canvas Tote Shopping Bag,Fashion & Apparel,13.95
+SKU1053,Polarized UV Sunglasses,Fashion & Apparel,27.04
+SKU1054,Merino Wool Knit Beanie,Fashion & Apparel,25.55
+SKU1055,Minimalist Leather Cardholder,Fashion & Apparel,38.46
+SKU1056,Waterproof Travel Backpack,Fashion & Apparel,45.74
+SKU1057,Cotton Baseball Cap,Fashion & Apparel,14.43
+SKU1058,Silk Printed Neck Scarf,Fashion & Apparel,27.77
+SKU1059,Adjustable Woven Belt,Fashion & Apparel,31.26
+SKU1060,Soft Fleece Lounge Throw,Fashion & Apparel,31.81
+SKU1061,Compact Folding Umbrella,Fashion & Apparel,34.27
+SKU1062,Sports Sweatband Wrist Pair,Fashion & Apparel,13.21
+SKU1063,Drawstring Gym Sack,Fashion & Apparel,14.11
+SKU1064,Thermal Touch Screen Gloves,Fashion & Apparel,28.16
+SKU1065,Travel Toiletry Wash Bag,Fashion & Apparel,27.82
+SKU1066,Unisex Cotton Polo Shirt,Fashion & Apparel,40.33
+SKU1067,Lightweight Rain Poncho,Fashion & Apparel,18.5
+SKU1068,Shoe Cedar Deodorizer Inserts,Fashion & Apparel,21.88
+SKU1069,Stainless Steel Tie Clip,Fashion & Apparel,25.21
+SKU1070,Luggage Identification Tag Pair,Fashion & Apparel,14.93
+SKU1071,Cotton Bucket Sun Hat,Fashion & Apparel,29.97
+SKU1072,Microfiber Eyeglass Cloth Pack,Fashion & Apparel,8.87
+SKU1073,Zippered Coin Key Pouch,Fashion & Apparel,17.17
+SKU1074,Relaxed Linen Apron,Fashion & Apparel,39.97
+SKU1075,Memory Foam Travel Pillow,Fashion & Apparel,22.41
+SKU1076,Hardcover Dotted A5 Journal,Stationery & Gifts,12.03
+SKU1077,Gel Ink Fine Pen 12-Pack,Stationery & Gifts,12.64
+SKU1078,Pastel Sticky Note Cube,Stationery & Gifts,11.07
+SKU1079,Wooden Desk Pen Organizer,Stationery & Gifts,20.91
+SKU1080,Vintage Wax Seal Stamp Kit,Stationery & Gifts,32.0
+SKU1081,Acrylic Weekly Desk Planner,Stationery & Gifts,15.12
+SKU1082,Assorted Greeting Card Box,Stationery & Gifts,16.62
+SKU1083,Brass Paperclip Tin Set,Stationery & Gifts,12.12
+SKU1084,Watercolor Brush Pen Set,Stationery & Gifts,22.29
+SKU1085,Kraft Gift Wrap Roll Pack,Stationery & Gifts,19.86
+SKU1086,Magnetic Bookmark 6-Pack,Stationery & Gifts,7.52
+SKU1087,Refillable Fountain Pen,Stationery & Gifts,43.84
+SKU1088,Origami Craft Paper Pack,Stationery & Gifts,10.34
+SKU1089,Minimalist Desk Calendar,Stationery & Gifts,22.93
+SKU1090,Cork Bulletin Board Strip,Stationery & Gifts,23.07
+SKU1091,Calligraphy Nib Starter Set,Stationery & Gifts,18.52
+SKU1092,Washi Decorative Tape Set,Stationery & Gifts,10.12
+SKU1093,Leatherette Pencil Case,Stationery & Gifts,13.51
+SKU1094,Photo Album Scrapbook,Stationery & Gifts,32.98
+SKU1095,Motivational Desk Plaque,Stationery & Gifts,24.43
+SKU1096,Index Tab Divider Pack,Stationery & Gifts,8.62
+SKU1097,Mini Tabletop Easel Stand,Stationery & Gifts,20.95
+SKU1098,Enamel Lapel Pin Trio,Stationery & Gifts,17.48
+SKU1099,Cotton Canvas Sketchbook,Stationery & Gifts,24.3
+SKU1100,Ceramic Succulent Gift Pot,Stationery & Gifts,22.63
+SKU1101,Vitamin C Facial Serum,Beauty & Personal Care,27.91
+SKU1102,Bamboo Charcoal Soap Bar,Beauty & Personal Care,13.57
+SKU1103,Shea Butter Hand Cream,Beauty & Personal Care,19.97
+SKU1104,Detangling Wet Hair Brush,Beauty & Personal Care,15.2
+SKU1105,Organic Lip Balm Trio,Beauty & Personal Care,8.1
+SKU1106,Jade Facial Roller Tool,Beauty & Personal Care,16.45
+SKU1107,Lavender Bath Salt Jar,Beauty & Personal Care,20.75
+SKU1108,Microfiber Hair Towel Wrap,Beauty & Personal Care,16.48
+SKU1109,Stainless Nail Grooming Kit,Beauty & Personal Care,30.98
+SKU1110,Tea Tree Essential Oil,Beauty & Personal Care,17.72
+SKU1111,Exfoliating Loofah Sponge,Beauty & Personal Care,9.88
+SKU1112,Silk Sleep Eye Mask,Beauty & Personal Care,25.97
+SKU1113,Aloe Vera Soothing Gel,Beauty & Personal Care,14.73
+SKU1114,Refillable Perfume Atomizer,Beauty & Personal Care,16.38
+SKU1115,Makeup Brush Cleaning Mat,Beauty & Personal Care,8.53
+SKU1116,Cedarwood Beard Balm,Beauty & Personal Care,22.49
+SKU1117,Reusable Cotton Rounds Pack,Beauty & Personal Care,20.28
+SKU1118,Pumice Foot Scrubber Stone,Beauty & Personal Care,12.52
+SKU1119,Argan Hair Repair Mask,Beauty & Personal Care,31.44
+SKU1120,Compact Pocket Vanity Mirror,Beauty & Personal Care,11.57
+SKU1121,Peppermint Foot Soak Salts,Beauty & Personal Care,23.63
+SKU1122,Wooden Wide Tooth Comb,Beauty & Personal Care,14.73
+SKU1123,SPF 50 Daily Sun Gel,Beauty & Personal Care,28.75
+SKU1124,Eucalyptus Shower Steamers,Beauty & Personal Care,14.82
+SKU1125,Cuticle Nourishing Oil Pen,Beauty & Personal Care,9.11
+SKU1126,Non-Slip TPE Yoga Mat,Sports & Outdoors,39.43
+SKU1127,Fabric Resistance Band Set,Sports & Outdoors,16.0
+SKU1128,Speed Jump Rope Cable,Sports & Outdoors,19.9
+SKU1129,Foam Muscle Roller 30cm,Sports & Outdoors,34.8
+SKU1130,Cooling Microfiber Gym Towel,Sports & Outdoors,20.12
+SKU1131,Stainless Camping Mug,Sports & Outdoors,14.42
+SKU1132,LED Headlamp Flashlight,Sports & Outdoors,33.88
+SKU1133,Hydration Waist Running Belt,Sports & Outdoors,18.28
+SKU1134,Grip Strengthener Hand Trainer,Sports & Outdoors,14.48
+SKU1135,Foldable Hiking Trek Pole,Sports & Outdoors,54.05
+SKU1136,Waterproof Dry Bag 10L,Sports & Outdoors,15.59
+SKU1137,Cork Yoga Alignment Block,Sports & Outdoors,12.24
+SKU1138,Bicycle Phone Handle Mount,Sports & Outdoors,13.86
+SKU1139,Shaker Protein Bottle 700ml,Sports & Outdoors,17.89
+SKU1140,Reflective Safety Armband,Sports & Outdoors,13.59
+SKU1141,Picnic Pocket Blanket,Sports & Outdoors,21.68
+SKU1142,Paracord Survival Bracelet,Sports & Outdoors,9.56
+SKU1143,Tennis Overgrip Tape Pack,Sports & Outdoors,14.12
+SKU1144,Compression Knee Sleeve,Sports & Outdoors,19.37
+SKU1145,Compact Binoculars 8x21,Sports & Outdoors,53.1
+SKU1146,Carabiner Heavy Duty Clip Pack,Sports & Outdoors,15.6
+SKU1147,Insulated Bike Water Bottle,Sports & Outdoors,22.84
+SKU1148,Ankle Support Wrap Pair,Sports & Outdoors,26.28
+SKU1149,Emergency Whistle Compass,Sports & Outdoors,9.88
+SKU1150,Digital Stopwatch Timer,Sports & Outdoors,20.16

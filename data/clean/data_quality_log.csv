@@ -1,0 +1,9 @@
+issue,rule_applied,rows_affected
+Exact duplicate rows,Drop exact duplicate rows across all columns (keep='first'),310
+Null CustomerID,Drop rows where CustomerID is null/missing,460
+Cancelled invoices ('C') and Quantity <= 0,"Exclude rows with InvoiceNo starting with 'C' or Quantity <= 0 (Logged refunds: 450 invoices, -1178 units, total value -27188.21)",450
+Non-positive UnitPrice (<= 0),"Drop rows where UnitPrice <= 0 or null (70 zero-price, 50 negative-price)",120
+Invalid InvoiceDate,Parse InvoiceDate to YYYY-MM-DD HH:MM:SS and drop unparseable dates,0
+Orphan CustomerID foreign key,Drop rows whose CustomerID is absent from dim_customer.csv,0
+Orphan StockCode foreign key,Drop rows whose StockCode is absent from dim_product.csv,0
+Dimension hygiene (dim_customer & dim_product),"Deduplicate PKs, standardize SignupDate/emails, enforce UnitPrice > 0",0

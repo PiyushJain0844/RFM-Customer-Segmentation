@@ -1,0 +1,14 @@
+{
+  "snapshot_date": "2026-11-01",
+  "total_customers": 1200,
+  "total_orders": 4969,
+  "total_line_items": 13735,
+  "total_revenue": 1344526.56,
+  "avg_order_value": 270.58,
+  "avg_recency_days": 100.99,
+  "avg_frequency": 4.14,
+  "single_order_customers": 216,
+  "repeat_customers": 984,
+  "repeat_customer_rate_pct": 82.0,
+  "champion_revenue_share_pct": 68.21
+}

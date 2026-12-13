@@ -1,0 +1,8 @@
+test_id,test_name,status,details,executed_at
+T01,Zero duplicate CustomerIDs in rfm_customers.csv,PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T02,Zero missing required fields across clean tables,PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T03,Valid RFM & fact_sales value ranges,PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T04,Python vs SQL total revenue parity (<= 0.1%),PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T05,All customers assigned to 1 of >= 4 RFM segments,PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T06,Star-schema referential integrity,PASS,All assertions passed,2026-11-26 13:45:48 UTC
+T07,20-customer manual audit sample matches SQL output,PASS,All assertions passed,2026-11-26 13:45:48 UTC

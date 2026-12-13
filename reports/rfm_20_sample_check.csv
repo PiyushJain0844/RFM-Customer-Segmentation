@@ -1,0 +1,21 @@
+CustomerID,CustomerName,Country,FirstPurchaseDate,LastPurchaseDate,SnapshotDay,Recency,Frequency,LineItems,TotalUnits,Monetary,R_Score,F_Score,M_Score,RFM_Code,RFM_Total,Segment,SampleReason,DistinctInvoices
+10224,Myra Joshi,India,2026-07-02,2026-08-14,2026-11-01,79,7,25,106,2473.89,2,5,5,255,12,At Risk,High-frequency At Risk buyer,"502333,502334,502335,502336,502337,502338,502339"
+10272,Hannah Harris,India,2025-12-09,2026-08-02,2026-11-01,91,6,20,86,2257.0,2,4,5,245,11,At Risk,High-frequency At Risk buyer,"502139,502140,502141,502142,502143,502144"
+10791,Olivia Bose,India,2025-11-13,2026-10-05,2026-11-01,27,12,49,310,7053.74,4,5,5,455,14,Champions,Top-tier Champion,"501326,501327,501328,501329,501330,501331,501332,501333,501334,501335,501336,501337"
+10880,Kavya Sharma,Germany,2026-01-20,2026-10-25,2026-11-01,7,12,43,296,7031.31,5,5,5,555,15,Champions,Top-tier Champion,"501286,501287,501288,501289,501290,501291,501292,501293,501294,501295,501296,501297"
+10001,Arjun Clark,India,2025-12-11,2025-12-11,2026-11-01,325,1,2,4,111.78,1,1,1,111,3,Hibernating / One-Time,Single-order customer (Stale),504917
+10056,Reyansh Patel,United Kingdom,2026-04-04,2026-04-20,2026-11-01,195,3,7,24,551.91,2,2,3,223,7,Hibernating / One-Time,Dormant Hibernating / One-Time,"503904,503905,503906"
+10108,Ayaan Sen,Canada,2026-02-11,2026-02-11,2026-11-01,263,1,3,9,413.49,1,1,3,113,5,Hibernating / One-Time,Dormant Hibernating / One-Time,504891
+10831,Mia Martin,Spain,2025-12-05,2025-12-05,2026-11-01,331,1,3,7,106.45,1,1,1,111,3,Hibernating / One-Time,Single-order customer (Stale),504969
+10151,Mason Brown,Spain,2026-01-02,2026-09-11,2026-11-01,51,7,20,78,2291.74,3,5,5,355,13,Loyal Customers,Loyal repeat buyer,"502932,502933,502934,502935,502936,502937,502938"
+10195,Sai Brown,United Kingdom,2026-01-01,2026-08-28,2026-11-01,65,7,24,89,2217.54,3,5,5,355,13,Loyal Customers,Loyal repeat buyer,"502307,502308,502309,502310,502311,502312,502313"
+10139,Ava Williams,United Kingdom,2026-09-10,2026-09-10,2026-11-01,52,1,1,2,33.58,3,1,1,311,5,Needs Attention,"Exact (R, F, M) tie-breaker pair (Single-order)",504768
+10186,Mason Joshi,United Kingdom,2026-09-10,2026-09-10,2026-11-01,52,1,1,2,33.58,3,1,1,311,5,Needs Attention,"Exact (R, F, M) tie-breaker pair (Single-order)",504771
+10966,Kabir Taylor,Spain,2026-03-30,2026-09-15,2026-11-01,47,2,5,14,415.15,3,2,3,323,8,Needs Attention,Mid-recency Needs Attention,"503312,503313"
+11040,Chloe Patel,United States,2026-06-03,2026-09-14,2026-11-01,48,2,6,20,623.35,3,2,3,323,8,Needs Attention,Mid-recency Needs Attention,"503317,503318"
+10004,Meera Gupta,France,2026-07-12,2026-10-24,2026-11-01,8,2,5,14,516.7,5,1,3,513,9,Potential Loyalists,Recent Potential Loyalist,"503222,503223"
+10103,Neha Kulkarni,India,2026-10-16,2026-10-16,2026-11-01,16,1,1,1,17.27,5,1,1,511,7,Potential Loyalists,"Exact (R, F, M) tie-breaker pair (Single-order)",504759
+10142,Pari Joshi,Germany,2026-10-16,2026-10-16,2026-11-01,16,1,1,1,17.27,5,1,1,511,7,Potential Loyalists,"Exact (R, F, M) tie-breaker pair (Single-order)",504757
+10464,Ananya Malhotra,United States,2026-10-26,2026-10-26,2026-11-01,6,1,2,6,128.08,5,1,2,512,8,Potential Loyalists,Single-order customer (Recent),504852
+10657,Vihaan White,United Kingdom,2026-10-24,2026-10-24,2026-11-01,8,1,1,2,79.94,5,1,1,511,7,Potential Loyalists,Single-order customer (Recent),504922
+11076,Arjun Johnson,United Kingdom,2026-06-26,2026-09-23,2026-11-01,39,2,4,15,477.66,4,2,3,423,9,Potential Loyalists,Recent Potential Loyalist,"503722,503723"

@@ -1,0 +1,1201 @@
+CustomerID,CustomerName,Country,AcquisitionChannel,FirstPurchaseDate,LastPurchaseDate,SnapshotDay,Recency,Frequency,Monetary
+10001,Arjun Clark,India,Referral,2025-12-11,2025-12-11,2026-11-01,325,1,111.78
+10002,Charlotte Kapoor,Singapore,Referral,2026-06-14,2026-09-23,2026-11-01,39,2,158.7
+10003,Amelia Clark,United Kingdom,Paid Social,2025-12-11,2025-12-25,2026-11-01,311,2,88.76
+10004,Meera Gupta,France,Referral,2026-07-12,2026-10-24,2026-11-01,8,2,516.7
+10005,Logan Miller,United Kingdom,Paid Social,2026-06-18,2026-09-29,2026-11-01,33,12,5208.94
+10006,Vihaan Bhat,Germany,Referral,2026-03-30,2026-03-30,2026-11-01,216,1,102.92
+10007,Amelia Brown,Singapore,Direct,2025-11-06,2026-04-04,2026-11-01,211,4,385.07
+10008,Daniel Harris,India,Organic Search,2026-09-16,2026-09-16,2026-11-01,46,1,36.44
+10009,Logan Mehta,France,Referral,2026-08-14,2026-09-26,2026-11-01,36,2,187.41
+10010,Siddharth Garcia,India,Paid Social,2026-09-26,2026-09-26,2026-11-01,36,1,180.42
+10011,Matthew Kapoor,United Kingdom,Paid Social,2026-03-08,2026-09-29,2026-11-01,33,3,241.27
+10012,Diya Thomas,India,Referral,2026-02-19,2026-10-03,2026-11-01,29,8,3674.55
+10013,Sophia Thompson,United Kingdom,Referral,2026-01-16,2026-03-02,2026-11-01,244,2,40.26
+10014,Grace Deshmukh,United Kingdom,Email Marketing,2025-11-25,2026-03-27,2026-11-01,219,5,693.4
+10015,Sophia Mehta,United Kingdom,Organic Search,2026-04-04,2026-10-10,2026-11-01,22,2,224.4
+10016,Matthew Clark,France,Referral,2025-12-05,2026-06-02,2026-11-01,152,5,466.49
+10017,Logan Davis,Germany,Organic Search,2025-11-01,2026-03-26,2026-11-01,220,5,846.65
+10018,Sai Miller,India,Email Marketing,2026-06-12,2026-10-12,2026-11-01,20,3,210.02
+10019,Vihaan Clark,Germany,Paid Social,2026-08-18,2026-10-29,2026-11-01,3,2,291.47
+10020,Logan Kulkarni,United Kingdom,Paid Social,2025-11-19,2026-09-16,2026-11-01,46,6,1908.04
+10021,Vikram Iyer,India,Referral,2026-01-12,2026-10-11,2026-11-01,21,3,260.15
+10022,Diya Deshmukh,United Kingdom,Organic Search,2026-10-04,2026-10-04,2026-11-01,28,1,34.8
+10023,Noah Lee,Germany,Referral,2026-09-13,2026-09-13,2026-11-01,49,2,278.92
+10024,Mia Garcia,United States,Organic Search,2026-09-09,2026-09-11,2026-11-01,51,2,326.93
+10025,Kavya Sharma,United Kingdom,Email Marketing,2025-12-20,2026-10-06,2026-11-01,26,11,5127.23
+10026,Elijah White,India,Organic Search,2025-12-02,2025-12-13,2026-11-01,323,2,167.72
+10027,Lucas Thompson,India,Paid Social,2026-02-21,2026-02-21,2026-11-01,253,1,195.94
+10028,Pari Lee,India,Organic Search,2025-12-09,2026-10-01,2026-11-01,31,9,4677.49
+10029,Riya Nair,Spain,Direct,2026-01-18,2026-06-20,2026-11-01,134,4,520.89
+10030,Charlotte Davis,Spain,Referral,2025-11-05,2026-10-16,2026-11-01,16,10,5266.8
+10031,Aadhya White,India,Organic Search,2026-10-13,2026-10-13,2026-11-01,19,1,156.56
+10032,Arjun Miller,India,Organic Search,2026-07-15,2026-10-24,2026-11-01,8,3,348.44
+10033,Harper Johnson,Germany,Organic Search,2026-01-18,2026-05-02,2026-11-01,183,4,581.57
+10034,Zoe Sharma,France,Paid Social,2026-01-24,2026-03-30,2026-11-01,216,5,435.54
+10035,Pari Jackson,Germany,Email Marketing,2026-08-23,2026-08-23,2026-11-01,70,1,102.32
+10036,Arjun Harris,United Kingdom,Paid Social,2026-09-26,2026-09-26,2026-11-01,36,1,22.84
+10037,Ishaan Williams,United Kingdom,Organic Search,2025-12-12,2025-12-17,2026-11-01,319,2,225.58
+10038,Olivia Kulkarni,Canada,Email Marketing,2026-02-04,2026-02-04,2026-11-01,270,1,307.28
+10039,Oliver Brown,Germany,Organic Search,2026-01-01,2026-01-01,2026-11-01,304,1,119.99
+10040,Priya Garcia,United States,Organic Search,2025-11-17,2026-01-28,2026-11-01,277,2,276.87
+10041,Aadhya Wilson,India,Direct,2025-11-02,2026-10-17,2026-11-01,15,3,252.97
+10042,Emma Anderson,United Kingdom,Paid Social,2026-09-30,2026-09-30,2026-11-01,32,1,28.96
+10043,Logan Taylor,India,Organic Search,2025-12-02,2026-03-26,2026-11-01,220,5,481.33
+10044,Chloe Sharma,United Kingdom,Paid Social,2026-07-10,2026-10-13,2026-11-01,19,2,241.13
+10045,Pari Nair,France,Organic Search,2025-12-06,2025-12-27,2026-11-01,309,2,52.4
+10046,Isabella White,United States,Organic Search,2026-01-10,2026-09-24,2026-11-01,38,3,146.21
+10047,Ava Malhotra,United Kingdom,Organic Search,2025-12-14,2026-10-11,2026-11-01,21,12,4873.94
+10048,Logan Anderson,Netherlands,Referral,2026-01-20,2026-10-14,2026-11-01,18,3,144.75
+10049,Siddharth Williams,Spain,Organic Search,2026-02-14,2026-02-28,2026-11-01,246,2,98.72
+10050,Mason Malhotra,Canada,Organic Search,2025-11-04,2026-05-08,2026-11-01,177,5,822.68
+10051,Ethan Verma,India,Direct,2026-01-22,2026-09-27,2026-11-01,35,8,3832.65
+10052,Rohan Reddy,Australia,Direct,2026-01-24,2026-09-25,2026-11-01,37,6,1474.35
+10053,Sai Taylor,United Kingdom,Referral,2026-01-07,2026-02-16,2026-11-01,258,5,796.39
+10054,Mia Garcia,United Kingdom,Referral,2026-02-13,2026-10-16,2026-11-01,16,3,279.48
+10055,Meera Joshi,Canada,Organic Search,2026-10-07,2026-10-08,2026-11-01,24,2,175.66
+10056,Reyansh Patel,United Kingdom,Organic Search,2026-04-04,2026-04-20,2026-11-01,195,3,551.91
+10057,Meera Moore,Australia,Organic Search,2026-03-11,2026-09-26,2026-11-01,36,6,1556.19
+10058,Pari Das,Singapore,Paid Social,2026-03-18,2026-08-26,2026-11-01,67,4,510.09
+10059,Noah Mehta,United Kingdom,Organic Search,2025-11-12,2026-10-04,2026-11-01,28,5,1636.71
+10060,Reyansh Sharma,United Kingdom,Paid Social,2026-08-31,2026-08-31,2026-11-01,62,1,116.76
+10061,Neha Thompson,Germany,Organic Search,2026-09-20,2026-09-20,2026-11-01,42,1,203.66
+10062,Grace Sharma,United States,Organic Search,2026-01-21,2026-09-28,2026-11-01,34,7,2109.24
+10063,Noah Nair,Canada,Paid Social,2026-08-21,2026-08-21,2026-11-01,72,5,388.87
+10064,Pari Mehta,France,Direct,2026-03-14,2026-09-20,2026-11-01,42,2,400.75
+10065,Ethan Smith,Canada,Organic Search,2025-12-25,2026-08-21,2026-11-01,72,6,1236.83
+10066,Logan Mehta,United Kingdom,Organic Search,2026-02-18,2026-02-18,2026-11-01,256,1,135.55
+10067,Evelyn Garcia,Spain,Email Marketing,2025-12-30,2025-12-30,2026-11-01,306,1,183.35
+10068,Neha Harris,India,Referral,2026-04-18,2026-06-20,2026-11-01,134,4,444.42
+10069,Zoe Sharma,United Kingdom,Referral,2025-11-09,2025-12-07,2026-11-01,329,2,113.09
+10070,Matthew Davis,India,Email Marketing,2026-01-02,2026-10-31,2026-11-01,1,9,4729.81
+10071,Neha Bhat,Germany,Paid Social,2025-11-16,2026-03-27,2026-11-01,219,4,695.86
+10072,Meera Bose,France,Referral,2026-01-27,2026-10-09,2026-11-01,23,8,4040.83
+10073,Aadhya Davis,United Kingdom,Organic Search,2026-09-14,2026-10-23,2026-11-01,9,3,436.39
+10074,Evelyn Deshmukh,United Kingdom,Organic Search,2026-05-05,2026-08-10,2026-11-01,83,5,1341.11
+10075,Elijah Moore,United Kingdom,Referral,2026-02-20,2026-10-03,2026-11-01,29,7,3040.59
+10076,Pari Bose,Canada,Organic Search,2026-04-02,2026-10-10,2026-11-01,22,3,258.67
+10077,Ayaan Smith,United Kingdom,Organic Search,2026-02-05,2026-09-09,2026-11-01,53,7,1732.87
+10078,Vivaan Thompson,United Kingdom,Organic Search,2025-11-29,2026-09-04,2026-11-01,58,5,1119.84
+10079,Noah Moore,France,Paid Social,2026-05-06,2026-05-06,2026-11-01,179,1,17.72
+10080,Pari Das,Australia,Referral,2025-11-16,2026-09-29,2026-11-01,33,4,1286.79
+10081,Ethan Verma,United Kingdom,Organic Search,2025-11-19,2025-12-03,2026-11-01,333,2,106.29
+10082,Myra Martin,India,Organic Search,2026-01-25,2026-01-25,2026-11-01,280,1,166.32
+10083,Aarav Jones,India,Organic Search,2025-11-11,2026-02-25,2026-11-01,249,4,360.23
+10084,Chloe Nair,Canada,Organic Search,2025-11-06,2026-09-29,2026-11-01,33,11,5032.69
+10085,Chloe Bhat,Canada,Direct,2025-11-03,2026-05-21,2026-11-01,164,3,384.09
+10086,Grace Moore,France,Referral,2026-03-24,2026-05-10,2026-11-01,175,5,699.33
+10087,Harper Mehta,India,Paid Social,2026-08-15,2026-08-15,2026-11-01,78,3,286.03
+10088,Zoe Deshmukh,India,Email Marketing,2025-11-19,2026-09-25,2026-11-01,37,3,232.89
+10089,Myra Smith,United Kingdom,Paid Social,2025-12-12,2025-12-14,2026-11-01,322,2,126.52
+10090,Liam Moore,India,Paid Social,2026-02-11,2026-10-28,2026-11-01,4,9,4329.42
+10091,Harper Williams,India,Email Marketing,2025-12-04,2026-09-22,2026-11-01,40,4,1340.36
+10092,Saanvi Kulkarni,Canada,Paid Social,2026-08-02,2026-10-04,2026-11-01,28,10,5106.77
+10093,Daniel Williams,India,Referral,2025-11-03,2026-05-22,2026-11-01,163,5,929.56
+10094,Isabella Kapoor,India,Email Marketing,2026-04-01,2026-06-18,2026-11-01,136,4,440.88
+10095,Vihaan Smith,United States,Organic Search,2026-01-13,2026-09-24,2026-11-01,38,7,1702.17
+10096,Charlotte Taylor,United Kingdom,Email Marketing,2026-05-02,2026-05-02,2026-11-01,183,5,505.38
+10097,Sophia Reddy,United States,Organic Search,2025-11-08,2026-08-01,2026-11-01,92,4,1306.18
+10098,Neha White,Spain,Referral,2026-06-04,2026-10-27,2026-11-01,5,3,478.3
+10099,Liam Moore,United States,Referral,2026-07-11,2026-07-11,2026-11-01,113,1,48.12
+10100,Priya Reddy,Germany,Organic Search,2025-11-30,2025-12-15,2026-11-01,321,2,138.75
+10101,Ethan Jackson,United Kingdom,Email Marketing,2025-11-01,2026-08-13,2026-11-01,80,5,1385.63
+10102,Emma Wilson,India,Referral,2026-02-13,2026-02-13,2026-11-01,261,1,102.76
+10103,Neha Kulkarni,India,Email Marketing,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10104,Neha Bhat,United Kingdom,Organic Search,2025-12-06,2026-02-19,2026-11-01,255,3,239.35
+10105,Lucas Martin,India,Referral,2025-11-05,2026-06-10,2026-11-01,144,4,430.25
+10106,Mia White,Australia,Referral,2026-02-24,2026-08-19,2026-11-01,74,4,940.28
+10107,Sophia Smith,India,Organic Search,2025-11-13,2026-06-14,2026-11-01,140,4,333.63
+10108,Ayaan Sen,Canada,Paid Social,2026-02-11,2026-02-11,2026-11-01,263,1,413.49
+10109,Harper Jones,United States,Paid Social,2026-08-01,2026-08-07,2026-11-01,86,4,746.18
+10110,Neha Brown,India,Paid Social,2026-02-21,2026-10-10,2026-11-01,22,6,1567.31
+10111,Isabella Das,France,Direct,2025-11-08,2026-03-05,2026-11-01,241,2,100.21
+10112,Sai Smith,Germany,Organic Search,2026-06-06,2026-09-26,2026-11-01,36,3,344.03
+10113,Elijah Moore,France,Organic Search,2025-11-13,2026-09-23,2026-11-01,39,7,1398.11
+10114,Oliver White,United Kingdom,Paid Social,2026-04-09,2026-10-14,2026-11-01,18,7,3924.61
+10115,Pari Miller,United Kingdom,Direct,2026-02-25,2026-10-24,2026-11-01,8,10,4046.56
+10116,Matthew Anderson,Singapore,Referral,2025-12-05,2026-03-08,2026-11-01,238,2,130.35
+10117,Charlotte Smith,Netherlands,Organic Search,2026-02-17,2026-05-17,2026-11-01,168,3,325.47
+10118,Vikram Sharma,France,Organic Search,2026-01-23,2026-09-21,2026-11-01,41,7,2192.52
+10119,Charlotte Malhotra,United Kingdom,Organic Search,2025-12-16,2025-12-16,2026-11-01,320,1,64.64
+10120,Ayaan Bhat,United Kingdom,Direct,2026-04-22,2026-04-22,2026-11-01,193,1,73.29
+10121,Saanvi Martin,United Kingdom,Organic Search,2025-11-08,2026-10-08,2026-11-01,24,3,210.78
+10122,Aditya Deshmukh,United States,Organic Search,2026-09-26,2026-09-26,2026-11-01,36,1,72.94
+10123,Saanvi Bhat,United Kingdom,Referral,2026-08-16,2026-08-16,2026-11-01,77,6,1426.96
+10124,Neha Nair,France,Referral,2026-04-01,2026-10-20,2026-11-01,12,8,3270.3
+10125,Oliver Verma,United Kingdom,Organic Search,2026-02-14,2026-10-05,2026-11-01,27,2,294.59
+10126,Mason Anderson,Germany,Referral,2026-01-11,2026-09-13,2026-11-01,49,2,68.64
+10127,Oliver Mehta,United States,Organic Search,2025-12-04,2026-09-11,2026-11-01,51,2,160.45
+10128,Aadhya Reddy,Singapore,Email Marketing,2025-12-27,2026-10-06,2026-11-01,26,8,3363.1
+10129,Mason Patel,Germany,Organic Search,2026-01-08,2026-10-07,2026-11-01,25,11,5634.6
+10130,Rohan Davis,United Kingdom,Organic Search,2025-12-03,2026-10-07,2026-11-01,25,7,1693.9
+10131,Daniel Gupta,Singapore,Paid Social,2025-11-07,2026-10-16,2026-11-01,16,12,4733.04
+10132,Matthew Joshi,Germany,Organic Search,2026-02-24,2026-09-11,2026-11-01,51,4,759.38
+10133,Myra Bose,United Kingdom,Email Marketing,2026-01-29,2026-10-06,2026-11-01,26,6,1630.4
+10134,Charlotte Joshi,Spain,Organic Search,2025-11-01,2026-04-12,2026-11-01,203,3,523.95
+10135,Elijah Taylor,India,Paid Social,2026-09-14,2026-09-14,2026-11-01,48,1,98.31
+10136,Sai Sen,United Kingdom,Organic Search,2025-11-03,2026-09-28,2026-11-01,34,11,6051.03
+10137,Ava Miller,Germany,Email Marketing,2026-09-13,2026-10-16,2026-11-01,16,6,1437.33
+10138,Liam Mehta,United Kingdom,Email Marketing,2026-02-16,2026-08-23,2026-11-01,70,5,1679.74
+10139,Ava Williams,United Kingdom,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10140,Elijah Mehta,Germany,Email Marketing,2025-12-17,2026-10-09,2026-11-01,23,2,285.91
+10141,Olivia Thompson,France,Email Marketing,2025-11-13,2026-09-12,2026-11-01,50,6,1115.68
+10142,Pari Joshi,Germany,Paid Social,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10143,Ethan Jackson,India,Paid Social,2026-03-15,2026-10-14,2026-11-01,18,10,4717.12
+10144,Harper Thomas,Canada,Paid Social,2026-06-17,2026-10-09,2026-11-01,23,9,2922.08
+10145,Harper Taylor,United States,Organic Search,2025-11-01,2026-09-17,2026-11-01,45,2,297.96
+10146,Chloe Jones,United Kingdom,Organic Search,2025-12-23,2026-10-07,2026-11-01,25,5,1035.14
+10147,Hannah Deshmukh,United Kingdom,Organic Search,2025-11-29,2026-09-20,2026-11-01,42,6,1044.64
+10148,Kavya Wilson,United Kingdom,Referral,2025-11-08,2026-10-14,2026-11-01,18,12,5083.16
+10149,Kabir Sharma,Netherlands,Referral,2025-11-10,2026-04-05,2026-11-01,210,3,278.44
+10150,Meera Thompson,Germany,Organic Search,2025-11-17,2026-03-30,2026-11-01,216,5,483.77
+10151,Mason Brown,Spain,Direct,2026-01-02,2026-09-11,2026-11-01,51,7,2291.74
+10152,Daniel Miller,France,Email Marketing,2026-04-13,2026-09-08,2026-11-01,54,2,227.99
+10153,Evelyn Jones,France,Organic Search,2026-10-02,2026-10-02,2026-11-01,30,1,30.46
+10154,Ananya Harris,United Kingdom,Organic Search,2025-11-19,2026-10-31,2026-11-01,1,7,3381.47
+10155,Liam Deshmukh,Singapore,Paid Social,2026-01-01,2026-10-06,2026-11-01,26,7,3088.7
+10156,Chloe Kulkarni,United Kingdom,Paid Social,2026-09-07,2026-09-07,2026-11-01,55,1,48.12
+10157,Zoe Jones,United Kingdom,Referral,2026-03-12,2026-10-14,2026-11-01,18,2,260.66
+10158,Noah Wilson,United Kingdom,Organic Search,2025-11-25,2026-09-03,2026-11-01,59,4,569.57
+10159,Myra Malhotra,United Kingdom,Organic Search,2026-02-12,2026-03-19,2026-11-01,227,2,205.44
+10160,Saanvi Kapoor,Germany,Paid Social,2025-12-06,2026-01-04,2026-11-01,301,2,79.18
+10161,Aarav Reddy,United Kingdom,Referral,2026-04-25,2026-04-25,2026-11-01,190,3,255.5
+10162,Sophia Thomas,France,Referral,2026-01-22,2026-01-27,2026-11-01,278,2,118.05
+10163,Ava Patel,India,Paid Social,2026-05-22,2026-05-22,2026-11-01,163,1,114.29
+10164,Kavya Bose,India,Referral,2026-04-16,2026-04-16,2026-11-01,199,3,730.23
+10165,Charlotte Bhat,India,Direct,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10166,Olivia Nair,India,Paid Social,2026-04-21,2026-04-21,2026-11-01,194,4,459.22
+10167,Zoe Anderson,United Kingdom,Paid Social,2026-09-15,2026-09-15,2026-11-01,47,2,103.12
+10168,Kabir Jackson,United Kingdom,Paid Social,2025-11-07,2026-10-27,2026-11-01,5,7,2557.95
+10169,Pari Kapoor,United Kingdom,Direct,2026-10-16,2026-10-16,2026-11-01,16,1,163.36
+10170,Oliver Garcia,Germany,Organic Search,2025-11-24,2026-05-11,2026-11-01,174,3,513.86
+10171,Liam Smith,France,Email Marketing,2025-12-07,2025-12-07,2026-11-01,329,2,67.51
+10172,Vikram Kulkarni,India,Referral,2025-11-05,2026-10-25,2026-11-01,7,11,5646.52
+10173,Isabella Malhotra,United States,Direct,2025-12-14,2026-09-16,2026-11-01,46,6,1408.51
+10174,Matthew Davis,United Kingdom,Email Marketing,2026-08-28,2026-08-28,2026-11-01,65,1,229.46
+10175,Grace Miller,Germany,Email Marketing,2025-11-02,2026-08-23,2026-11-01,70,4,710.14
+10176,Siddharth Nair,United Kingdom,Email Marketing,2026-09-01,2026-09-01,2026-11-01,61,5,838.59
+10177,Siddharth Harris,India,Organic Search,2025-11-06,2026-08-30,2026-11-01,63,6,1413.56
+10178,Aditya Taylor,India,Direct,2026-07-04,2026-09-22,2026-11-01,40,3,308.49
+10179,Zoe Davis,Singapore,Paid Social,2025-11-27,2026-10-07,2026-11-01,25,12,3994.9
+10180,Matthew Martin,Germany,Referral,2025-11-16,2026-07-30,2026-11-01,94,5,1219.59
+10181,Aadhya Bose,Netherlands,Organic Search,2025-11-07,2026-08-13,2026-11-01,80,6,1226.13
+10182,Meera Sen,United Kingdom,Email Marketing,2026-04-07,2026-09-24,2026-11-01,38,3,290.69
+10183,Daniel White,United States,Referral,2026-05-02,2026-10-03,2026-11-01,29,7,2030.59
+10184,Harper Jones,United Kingdom,Organic Search,2026-04-20,2026-09-21,2026-11-01,41,2,259.52
+10185,Sai Jackson,Netherlands,Organic Search,2026-08-11,2026-09-30,2026-11-01,32,8,4319.08
+10186,Mason Joshi,United Kingdom,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10187,Charlotte Malhotra,France,Organic Search,2026-03-03,2026-10-06,2026-11-01,26,6,1051.93
+10188,Zoe Taylor,Netherlands,Organic Search,2026-05-16,2026-05-16,2026-11-01,169,1,34.34
+10189,Amelia Moore,India,Organic Search,2025-11-24,2026-06-09,2026-11-01,145,3,398.92
+10190,Rohan Bhat,United Kingdom,Paid Social,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10191,Oliver White,United States,Direct,2025-11-16,2026-10-22,2026-11-01,10,12,5462.91
+10192,Saanvi Clark,United Kingdom,Email Marketing,2026-04-18,2026-04-18,2026-11-01,197,1,132.88
+10193,Ishaan Das,France,Email Marketing,2026-01-03,2026-10-23,2026-11-01,9,9,4793.14
+10194,Nisha Wilson,India,Organic Search,2026-09-01,2026-09-07,2026-11-01,55,2,251.83
+10195,Sai Brown,United Kingdom,Organic Search,2026-01-01,2026-08-28,2026-11-01,65,7,2217.54
+10196,Aarav Johnson,Germany,Paid Social,2026-01-05,2026-06-08,2026-11-01,146,5,721.56
+10197,Oliver Garcia,Spain,Referral,2025-11-09,2026-10-24,2026-11-01,8,7,4283.71
+10198,Logan Das,Australia,Organic Search,2025-12-20,2025-12-25,2026-11-01,311,2,169.94
+10199,Emma Williams,Canada,Paid Social,2026-09-03,2026-09-13,2026-11-01,49,7,1338.64
+10200,Evelyn Iyer,France,Organic Search,2026-06-11,2026-09-30,2026-11-01,32,2,170.73
+10201,Zoe Joshi,United Kingdom,Organic Search,2026-01-19,2026-08-20,2026-11-01,73,5,899.37
+10202,Hannah Sharma,Germany,Referral,2026-03-04,2026-03-04,2026-11-01,242,1,125.64
+10203,Olivia Clark,India,Paid Social,2026-07-29,2026-07-29,2026-11-01,95,1,73.52
+10204,Vikram Moore,United States,Direct,2026-02-05,2026-09-27,2026-11-01,35,11,3884.43
+10205,Aadhya Clark,United Kingdom,Email Marketing,2025-12-23,2026-06-08,2026-11-01,146,3,733.27
+10206,Sai Miller,Spain,Paid Social,2026-08-29,2026-08-29,2026-11-01,64,1,111.99
+10207,Neha Miller,United Kingdom,Direct,2026-03-16,2026-09-10,2026-11-01,52,4,1021.82
+10208,Sai Johnson,United Kingdom,Organic Search,2026-01-13,2026-08-01,2026-11-01,92,5,1142.15
+10209,Vikram Davis,India,Organic Search,2025-12-11,2026-10-02,2026-11-01,30,3,296.22
+10210,Aditya Bhat,India,Organic Search,2025-11-03,2026-06-01,2026-11-01,153,5,572.62
+10211,Rohan Thompson,United Kingdom,Organic Search,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10212,Nisha Iyer,United Kingdom,Organic Search,2025-12-17,2026-09-08,2026-11-01,54,6,1373.54
+10213,Liam Bhat,United Kingdom,Paid Social,2025-11-07,2026-04-04,2026-11-01,211,3,265.79
+10214,Lucas Verma,India,Referral,2025-11-20,2026-08-07,2026-11-01,86,7,1128.01
+10215,Elijah Deshmukh,United Kingdom,Paid Social,2026-02-09,2026-04-16,2026-11-01,199,3,387.46
+10216,Myra Malhotra,France,Organic Search,2026-01-03,2026-01-03,2026-11-01,302,1,109.11
+10217,Evelyn Williams,Canada,Organic Search,2025-11-07,2026-03-02,2026-11-01,244,5,724.73
+10218,Elijah Bhat,United Kingdom,Organic Search,2025-12-21,2026-05-02,2026-11-01,183,4,824.52
+10219,Pari Mehta,Canada,Organic Search,2026-07-23,2026-10-14,2026-11-01,18,10,3414.09
+10220,Ishaan Deshmukh,United Kingdom,Email Marketing,2025-12-03,2026-10-11,2026-11-01,21,3,269.19
+10221,Elijah Joshi,Germany,Email Marketing,2025-12-25,2026-03-07,2026-11-01,239,5,448.11
+10222,Zoe Wilson,Netherlands,Email Marketing,2026-10-21,2026-10-21,2026-11-01,11,1,98.91
+10223,Oliver Gupta,United States,Referral,2025-12-30,2026-05-07,2026-11-01,178,4,474.46
+10224,Myra Joshi,India,Email Marketing,2026-07-02,2026-08-14,2026-11-01,79,7,2473.89
+10225,Kabir Das,India,Referral,2026-01-06,2026-03-13,2026-11-01,233,2,299.6
+10226,Pari Anderson,Germany,Organic Search,2026-03-17,2026-09-20,2026-11-01,42,5,1076.99
+10227,Mason Garcia,United Kingdom,Organic Search,2026-06-04,2026-10-25,2026-11-01,7,3,395.78
+10228,Vivaan White,United Kingdom,Organic Search,2025-11-17,2026-03-07,2026-11-01,239,5,983.57
+10229,Isabella White,France,Email Marketing,2026-08-14,2026-08-14,2026-11-01,79,1,92.3
+10230,Pari Nair,Germany,Organic Search,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10231,Daniel Mehta,France,Organic Search,2026-06-14,2026-10-19,2026-11-01,13,2,143.18
+10232,Mason Nair,United Kingdom,Organic Search,2026-09-08,2026-09-08,2026-11-01,54,5,525.28
+10233,Logan Das,Germany,Organic Search,2025-11-05,2026-05-26,2026-11-01,159,5,704.93
+10234,Rohan Reddy,India,Email Marketing,2026-06-27,2026-09-26,2026-11-01,36,10,6058.21
+10235,Ishaan Smith,United Kingdom,Email Marketing,2026-03-13,2026-03-13,2026-11-01,233,1,130.78
+10236,Saanvi Brown,Netherlands,Organic Search,2026-02-12,2026-08-19,2026-11-01,74,4,1101.41
+10237,Aditya Moore,United Kingdom,Referral,2026-04-10,2026-04-10,2026-11-01,205,1,48.12
+10238,Myra Jackson,Germany,Paid Social,2026-01-19,2026-03-14,2026-11-01,232,2,202.7
+10239,Evelyn Lee,United States,Email Marketing,2025-12-26,2026-10-28,2026-11-01,4,3,365.66
+10240,Evelyn White,India,Paid Social,2026-08-31,2026-08-31,2026-11-01,62,2,33.37
+10241,Priya Sharma,United States,Paid Social,2026-01-26,2026-10-11,2026-11-01,21,4,944.36
+10242,Liam Bose,Australia,Paid Social,2026-08-11,2026-08-11,2026-11-01,82,1,78.84
+10243,Krishna Lee,United Kingdom,Direct,2025-11-19,2025-12-12,2026-11-01,324,2,96.66
+10244,Krishna Lee,Netherlands,Direct,2025-12-18,2026-04-24,2026-11-01,191,4,225.17
+10245,Myra Iyer,India,Email Marketing,2026-01-06,2026-07-29,2026-11-01,95,4,641.36
+10246,Hannah Martin,India,Referral,2025-12-08,2026-10-28,2026-11-01,4,2,307.07
+10247,Isabella White,United States,Email Marketing,2026-04-26,2026-10-22,2026-11-01,10,2,239.95
+10248,Sai Clark,Australia,Referral,2026-07-08,2026-09-14,2026-11-01,48,4,861.49
+10249,Mason Reddy,United Kingdom,Referral,2026-08-15,2026-08-15,2026-11-01,78,1,79.7
+10250,Vivaan Kapoor,India,Email Marketing,2026-08-27,2026-08-27,2026-11-01,66,4,556.79
+10251,Neha Rao,India,Organic Search,2026-01-04,2026-10-31,2026-11-01,1,12,6235.65
+10252,Ava Thomas,India,Email Marketing,2026-04-27,2026-09-20,2026-11-01,42,2,145.41
+10253,Emma Bose,India,Organic Search,2026-01-30,2026-02-09,2026-11-01,265,2,64.73
+10254,Meera Brown,United Kingdom,Organic Search,2025-12-31,2026-10-02,2026-11-01,30,3,297.48
+10255,Pari Thompson,United Kingdom,Direct,2026-01-03,2026-10-12,2026-11-01,20,7,3728.77
+10256,Myra Kapoor,United States,Direct,2025-11-30,2026-08-11,2026-11-01,82,4,723.36
+10257,Riya Smith,United Kingdom,Organic Search,2026-08-17,2026-08-17,2026-11-01,76,1,31.2
+10258,Ethan Patel,United Kingdom,Organic Search,2026-04-26,2026-10-25,2026-11-01,7,2,212.18
+10259,Aarav Wilson,Spain,Email Marketing,2025-11-01,2026-05-31,2026-11-01,154,4,797.31
+10260,Lucas Rao,United Kingdom,Organic Search,2026-08-24,2026-08-24,2026-11-01,69,1,106.54
+10261,Pari Clark,Australia,Direct,2026-03-13,2026-09-13,2026-11-01,49,5,846.11
+10262,Vikram Jackson,Spain,Organic Search,2026-09-05,2026-10-25,2026-11-01,7,7,3155.61
+10263,Liam Mehta,United Kingdom,Paid Social,2026-01-28,2026-09-23,2026-11-01,39,5,1319.01
+10264,Arjun Deshmukh,Germany,Paid Social,2026-04-17,2026-04-17,2026-11-01,198,2,184.49
+10265,Ethan Gupta,United Kingdom,Organic Search,2026-04-20,2026-09-13,2026-11-01,49,3,220.59
+10266,Zoe Jones,United States,Organic Search,2026-05-06,2026-05-06,2026-11-01,179,1,84.79
+10267,Zoe Jones,India,Referral,2025-11-14,2025-12-31,2026-11-01,305,2,274.91
+10268,Daniel Verma,Spain,Organic Search,2026-08-01,2026-09-20,2026-11-01,42,2,183.39
+10269,Diya Malhotra,United Kingdom,Organic Search,2025-11-02,2025-12-23,2026-11-01,313,2,57.58
+10270,Zoe Jackson,India,Paid Social,2025-11-08,2026-10-29,2026-11-01,3,3,179.25
+10271,Ishaan Joshi,France,Referral,2025-11-22,2026-06-14,2026-11-01,140,5,434.4
+10272,Hannah Harris,India,Organic Search,2025-12-09,2026-08-02,2026-11-01,91,6,2257.0
+10273,Kavya Joshi,United Kingdom,Direct,2026-01-26,2026-05-14,2026-11-01,171,3,437.82
+10274,Rohan Sharma,India,Paid Social,2026-02-10,2026-09-28,2026-11-01,34,5,834.9
+10275,Oliver Anderson,India,Paid Social,2025-12-21,2026-02-22,2026-11-01,252,2,225.24
+10276,Reyansh Brown,Spain,Paid Social,2026-01-07,2026-01-07,2026-11-01,298,1,96.92
+10277,Chloe Sen,United Kingdom,Paid Social,2026-08-14,2026-10-04,2026-11-01,28,10,4746.03
+10278,Ananya Gupta,United Kingdom,Organic Search,2025-12-09,2026-01-29,2026-11-01,276,2,144.71
+10279,Ayaan Malhotra,United Kingdom,Email Marketing,2026-02-10,2026-08-03,2026-11-01,90,7,2020.11
+10280,Elijah Sen,India,Organic Search,2025-12-11,2025-12-12,2026-11-01,324,2,88.97
+10281,Chloe Das,United States,Referral,2025-12-12,2026-02-22,2026-11-01,252,4,406.21
+10282,Elijah Deshmukh,Canada,Paid Social,2026-01-10,2026-09-11,2026-11-01,51,7,1796.34
+10283,Logan Verma,India,Referral,2025-11-07,2026-08-24,2026-11-01,69,5,1482.11
+10284,Sophia Patel,United States,Organic Search,2026-01-19,2026-09-09,2026-11-01,53,5,1568.27
+10285,Ananya Bose,India,Email Marketing,2026-01-17,2026-03-28,2026-11-01,218,5,630.51
+10286,Aarav Thomas,United Kingdom,Organic Search,2026-09-10,2026-09-13,2026-11-01,49,6,1888.98
+10287,Nisha Davis,United Kingdom,Organic Search,2026-03-29,2026-07-28,2026-11-01,96,6,1359.63
+10288,Sophia Wilson,Canada,Organic Search,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10289,Liam White,India,Email Marketing,2025-11-27,2026-02-10,2026-11-01,264,2,164.26
+10290,Olivia Patel,Spain,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10291,Logan Gupta,France,Referral,2026-04-12,2026-04-12,2026-11-01,203,1,217.76
+10292,Aditya Das,Australia,Referral,2026-01-22,2026-10-28,2026-11-01,4,3,504.78
+10293,Aadhya Das,India,Email Marketing,2025-11-14,2025-11-20,2026-11-01,346,2,91.85
+10294,Pari Brown,India,Email Marketing,2026-08-21,2026-09-25,2026-11-01,37,2,339.64
+10295,Nisha Garcia,Germany,Email Marketing,2025-12-21,2026-09-12,2026-11-01,50,6,1668.04
+10296,Mason White,India,Email Marketing,2026-06-17,2026-06-17,2026-11-01,137,1,240.28
+10297,Liam Brown,India,Paid Social,2025-12-04,2026-09-21,2026-11-01,41,6,1495.53
+10298,Reyansh Deshmukh,France,Email Marketing,2026-08-28,2026-08-28,2026-11-01,65,1,45.46
+10299,Harper Lee,United Kingdom,Paid Social,2026-04-01,2026-09-27,2026-11-01,35,8,3013.04
+10300,Ishaan Gupta,Australia,Organic Search,2026-09-12,2026-10-29,2026-11-01,3,3,442.76
+10301,Kabir Lee,United Kingdom,Organic Search,2026-05-06,2026-10-26,2026-11-01,6,2,381.68
+10302,Reyansh Smith,France,Direct,2026-09-11,2026-09-11,2026-11-01,51,1,71.12
+10303,Evelyn Kapoor,Germany,Email Marketing,2026-08-11,2026-08-11,2026-11-01,82,1,32.96
+10304,Priya Moore,United Kingdom,Email Marketing,2026-04-03,2026-10-29,2026-11-01,3,3,314.72
+10305,Vihaan Williams,Singapore,Paid Social,2025-12-14,2025-12-25,2026-11-01,311,2,151.74
+10306,Charlotte Anderson,India,Referral,2025-12-06,2026-08-06,2026-11-01,87,7,1379.97
+10307,Siddharth Jackson,India,Direct,2026-06-28,2026-10-02,2026-11-01,30,4,1150.47
+10308,Zoe Williams,Germany,Paid Social,2025-12-28,2026-04-19,2026-11-01,196,4,432.98
+10309,Oliver Martin,United Kingdom,Organic Search,2026-01-05,2026-09-16,2026-11-01,46,3,402.36
+10310,Kabir Sen,Netherlands,Direct,2026-07-03,2026-07-03,2026-11-01,121,3,388.87
+10311,Vivaan Harris,United States,Referral,2025-12-09,2026-10-01,2026-11-01,31,6,1118.77
+10312,Lucas Jackson,United Kingdom,Email Marketing,2026-10-09,2026-10-13,2026-11-01,19,2,146.92
+10313,Sophia Smith,United Kingdom,Email Marketing,2025-11-29,2026-03-10,2026-11-01,236,2,53.75
+10314,Liam Smith,United States,Referral,2026-02-17,2026-02-17,2026-11-01,257,1,60.48
+10315,Emma Gupta,United Kingdom,Paid Social,2025-11-16,2026-04-16,2026-11-01,199,3,310.56
+10316,Matthew Mehta,United Kingdom,Referral,2026-09-08,2026-09-08,2026-11-01,54,1,36.64
+10317,Ava Nair,India,Direct,2025-12-23,2026-03-23,2026-11-01,223,2,144.35
+10318,Ishaan Bose,India,Email Marketing,2025-11-15,2026-10-28,2026-11-01,4,8,4307.99
+10319,Hannah Bose,Singapore,Organic Search,2026-07-28,2026-10-23,2026-11-01,9,7,2953.88
+10320,Reyansh Moore,United Kingdom,Direct,2026-03-25,2026-07-30,2026-11-01,94,6,1334.12
+10321,Diya Lee,United Kingdom,Referral,2026-05-24,2026-09-07,2026-11-01,55,2,229.56
+10322,Krishna Mehta,Germany,Paid Social,2025-11-07,2026-10-07,2026-11-01,25,3,311.4
+10323,Saanvi Thompson,France,Direct,2025-12-28,2026-09-26,2026-11-01,36,2,147.39
+10324,Vikram Verma,United Kingdom,Email Marketing,2025-12-04,2026-01-14,2026-11-01,291,2,160.8
+10325,Sai Das,United Kingdom,Paid Social,2025-12-21,2026-01-12,2026-11-01,293,2,101.48
+10326,Noah Kapoor,France,Paid Social,2026-02-01,2026-02-28,2026-11-01,246,2,129.58
+10327,Kavya Clark,Netherlands,Referral,2026-07-16,2026-07-16,2026-11-01,108,1,196.93
+10328,Liam Jones,United States,Referral,2025-12-14,2026-02-14,2026-11-01,260,3,391.71
+10329,Krishna Wilson,Australia,Organic Search,2026-01-04,2026-04-15,2026-11-01,200,4,658.36
+10330,Hannah Malhotra,United Kingdom,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10331,Saanvi Patel,United Kingdom,Organic Search,2025-11-05,2026-03-29,2026-11-01,217,5,360.2
+10332,Noah Bhat,United Kingdom,Email Marketing,2026-02-15,2026-03-27,2026-11-01,219,3,746.15
+10333,Evelyn Deshmukh,United Kingdom,Organic Search,2026-03-14,2026-09-04,2026-11-01,58,6,1554.53
+10334,Hannah Smith,India,Referral,2026-03-26,2026-03-26,2026-11-01,220,1,13.57
+10335,Aditya Reddy,India,Email Marketing,2026-05-27,2026-05-27,2026-11-01,158,1,56.16
+10336,Myra Williams,India,Referral,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10337,Amelia Davis,India,Organic Search,2026-05-28,2026-05-28,2026-11-01,157,1,42.33
+10338,Ananya Martin,United Kingdom,Organic Search,2026-05-03,2026-09-14,2026-11-01,48,4,997.13
+10339,Kavya Gupta,United Kingdom,Referral,2026-04-20,2026-09-28,2026-11-01,34,3,342.52
+10340,Nisha Thompson,United Kingdom,Email Marketing,2026-09-07,2026-09-07,2026-11-01,55,1,79.53
+10341,Krishna Davis,India,Referral,2026-08-02,2026-10-08,2026-11-01,24,11,4776.01
+10342,Siddharth Sen,United Kingdom,Organic Search,2026-05-14,2026-05-14,2026-11-01,171,2,103.35
+10343,Elijah Martin,United Kingdom,Email Marketing,2026-04-13,2026-06-08,2026-11-01,146,3,130.16
+10344,Emma Harris,Netherlands,Email Marketing,2025-12-11,2026-04-17,2026-11-01,198,4,585.5
+10345,Elijah Verma,United Kingdom,Email Marketing,2025-12-04,2025-12-06,2026-11-01,330,2,133.74
+10346,Lucas Jackson,India,Referral,2026-01-16,2026-10-23,2026-11-01,9,2,151.8
+10347,Sai Deshmukh,Germany,Paid Social,2026-03-07,2026-10-13,2026-11-01,19,12,5075.81
+10348,Aadhya Mehta,United Kingdom,Email Marketing,2025-11-13,2026-08-01,2026-11-01,92,4,806.43
+10349,Sophia Lee,United Kingdom,Organic Search,2025-12-26,2026-02-20,2026-11-01,254,2,94.07
+10350,Ananya Moore,France,Organic Search,2026-06-07,2026-08-24,2026-11-01,69,5,944.97
+10351,Chloe Rao,India,Paid Social,2026-04-12,2026-04-12,2026-11-01,203,2,172.7
+10352,Neha Wilson,United Kingdom,Email Marketing,2025-11-08,2025-12-26,2026-11-01,310,2,39.95
+10353,Elijah Kapoor,France,Organic Search,2026-08-01,2026-09-06,2026-11-01,56,2,179.7
+10354,Arjun Garcia,India,Organic Search,2026-05-21,2026-10-02,2026-11-01,30,3,355.42
+10355,Vihaan Mehta,Australia,Paid Social,2026-02-05,2026-10-07,2026-11-01,25,7,1735.38
+10356,Meera Joshi,India,Organic Search,2026-01-12,2026-09-07,2026-11-01,55,2,244.74
+10357,Neha Jackson,United Kingdom,Direct,2025-11-25,2026-08-14,2026-11-01,79,5,1107.03
+10358,Neha Thompson,United Kingdom,Organic Search,2025-11-14,2026-10-08,2026-11-01,24,9,4355.59
+10359,Oliver Jackson,United Kingdom,Referral,2026-08-11,2026-08-11,2026-11-01,82,4,158.43
+10360,Evelyn Reddy,India,Direct,2026-03-22,2026-03-22,2026-11-01,224,1,141.75
+10361,Oliver Verma,India,Paid Social,2026-04-11,2026-10-09,2026-11-01,23,7,1493.19
+10362,Priya Reddy,United States,Organic Search,2025-12-13,2026-01-26,2026-11-01,279,2,105.44
+10363,Grace Das,India,Paid Social,2026-01-17,2026-10-14,2026-11-01,18,4,1237.22
+10364,Siddharth Sen,India,Email Marketing,2025-12-23,2026-09-21,2026-11-01,41,3,138.32
+10365,Elijah Nair,United Kingdom,Organic Search,2026-09-04,2026-09-18,2026-11-01,44,3,427.07
+10366,Sai Kulkarni,Germany,Paid Social,2026-05-20,2026-06-07,2026-11-01,147,4,579.26
+10367,Mia Garcia,India,Email Marketing,2025-12-01,2026-02-23,2026-11-01,251,2,300.33
+10368,Neha Kulkarni,India,Paid Social,2026-07-12,2026-07-12,2026-11-01,112,1,61.8
+10369,Aadhya Davis,Germany,Paid Social,2026-05-19,2026-10-22,2026-11-01,10,3,246.64
+10370,Isabella Brown,United Kingdom,Paid Social,2026-10-01,2026-10-27,2026-11-01,5,2,391.31
+10371,Vihaan Jones,United Kingdom,Organic Search,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10372,Harper Sen,United Kingdom,Email Marketing,2026-01-16,2026-08-25,2026-11-01,68,7,1607.85
+10373,Evelyn Harris,United Kingdom,Referral,2026-08-20,2026-09-27,2026-11-01,35,8,4022.94
+10374,Neha Gupta,France,Organic Search,2025-11-30,2026-09-13,2026-11-01,49,4,663.2
+10375,Isabella Bose,India,Direct,2026-07-01,2026-07-01,2026-11-01,123,2,89.12
+10376,Emma Das,United Kingdom,Email Marketing,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10377,Kabir Thomas,United Kingdom,Referral,2025-12-19,2026-09-09,2026-11-01,53,3,393.43
+10378,Zoe Joshi,India,Organic Search,2025-11-12,2025-11-20,2026-11-01,346,2,147.25
+10379,Emma Clark,United Kingdom,Referral,2026-09-06,2026-10-01,2026-11-01,31,10,5003.73
+10380,Meera Bhat,United Kingdom,Organic Search,2026-01-13,2026-09-08,2026-11-01,54,5,953.89
+10381,Noah Clark,India,Paid Social,2026-02-25,2026-05-01,2026-11-01,184,4,394.6
+10382,Siddharth Patel,Netherlands,Organic Search,2026-08-13,2026-10-17,2026-11-01,15,2,208.47
+10383,Neha Moore,Australia,Paid Social,2025-11-29,2026-02-19,2026-11-01,255,2,109.64
+10384,Sai Jones,India,Email Marketing,2026-03-27,2026-10-28,2026-11-01,4,10,4612.75
+10385,Sophia Das,Germany,Paid Social,2026-08-12,2026-10-11,2026-11-01,21,5,1550.92
+10386,Meera Nair,United Kingdom,Referral,2026-08-13,2026-09-03,2026-11-01,59,4,794.43
+10387,Diya Deshmukh,United Kingdom,Organic Search,2026-01-12,2026-08-22,2026-11-01,71,7,1183.41
+10388,Hannah Patel,India,Paid Social,2026-10-04,2026-10-04,2026-11-01,28,1,224.8
+10389,Noah Thompson,United Kingdom,Email Marketing,2026-03-20,2026-03-20,2026-11-01,226,1,96.4
+10390,Meera Kulkarni,United Kingdom,Paid Social,2026-01-27,2026-10-14,2026-11-01,18,5,1773.0
+10391,Siddharth Taylor,United Kingdom,Organic Search,2025-11-08,2026-08-06,2026-11-01,87,4,964.76
+10392,Ishaan Wilson,United Kingdom,Direct,2026-04-08,2026-09-17,2026-11-01,45,2,238.34
+10393,Ishaan Garcia,United States,Direct,2025-12-11,2026-08-04,2026-11-01,89,7,1943.1
+10394,Arjun Moore,Australia,Email Marketing,2026-01-23,2026-01-23,2026-11-01,282,1,65.04
+10395,Riya Miller,India,Organic Search,2025-11-02,2026-07-29,2026-11-01,95,6,1404.2
+10396,Ethan Jones,Spain,Organic Search,2026-09-10,2026-09-10,2026-11-01,52,1,17.74
+10397,Ananya Thompson,United Kingdom,Direct,2025-11-28,2026-03-17,2026-11-01,229,5,630.6
+10398,Aditya Johnson,Netherlands,Organic Search,2026-07-15,2026-07-15,2026-11-01,109,3,307.52
+10399,Saanvi Patel,Netherlands,Organic Search,2026-01-04,2026-03-17,2026-11-01,229,4,447.13
+10400,Ethan Patel,Germany,Paid Social,2026-07-07,2026-10-20,2026-11-01,12,12,4783.16
+10401,Matthew Miller,United Kingdom,Direct,2026-03-05,2026-10-22,2026-11-01,10,9,4674.53
+10402,Pari Kulkarni,United Kingdom,Direct,2026-01-02,2026-10-21,2026-11-01,11,9,2629.58
+10403,Ishaan Reddy,Australia,Email Marketing,2026-04-03,2026-10-25,2026-11-01,7,3,261.6
+10404,Chloe Nair,Netherlands,Direct,2026-08-24,2026-09-30,2026-11-01,32,12,5737.03
+10405,Sophia Nair,United States,Paid Social,2025-11-03,2026-07-28,2026-11-01,96,7,1366.82
+10406,Logan Sen,Singapore,Email Marketing,2026-06-09,2026-06-09,2026-11-01,145,1,114.81
+10407,Daniel Wilson,India,Paid Social,2025-12-13,2026-10-01,2026-11-01,31,4,1201.69
+10408,Meera Kapoor,United Kingdom,Organic Search,2026-01-04,2026-10-03,2026-11-01,29,12,7027.14
+10409,Emma Clark,India,Direct,2026-04-27,2026-10-26,2026-11-01,6,2,203.63
+10410,Ava Reddy,United Kingdom,Organic Search,2025-11-15,2026-10-29,2026-11-01,3,8,3053.31
+10411,Saanvi Das,United Kingdom,Paid Social,2026-01-20,2026-05-05,2026-11-01,180,3,304.95
+10412,Neha Rao,United Kingdom,Organic Search,2026-09-08,2026-10-16,2026-11-01,16,7,2185.52
+10413,Riya Mehta,United Kingdom,Organic Search,2025-12-10,2026-07-30,2026-11-01,94,4,910.03
+10414,Emma Brown,India,Email Marketing,2026-06-22,2026-06-22,2026-11-01,132,5,530.42
+10415,Matthew Kapoor,United States,Email Marketing,2026-06-12,2026-09-22,2026-11-01,40,2,286.77
+10416,Hannah Jackson,India,Organic Search,2026-07-28,2026-07-28,2026-11-01,96,1,32.16
+10417,Elijah Iyer,India,Direct,2026-05-31,2026-09-07,2026-11-01,55,3,627.23
+10418,Meera Williams,Germany,Organic Search,2026-08-31,2026-08-31,2026-11-01,62,1,67.04
+10419,Ava Williams,France,Email Marketing,2025-11-09,2026-09-18,2026-11-01,44,6,1824.41
+10420,Noah Kulkarni,United States,Organic Search,2026-01-18,2026-09-28,2026-11-01,34,2,104.26
+10421,Amelia Bose,United Kingdom,Organic Search,2026-05-01,2026-09-09,2026-11-01,53,5,1006.23
+10422,Lucas Anderson,India,Paid Social,2026-02-03,2026-04-28,2026-11-01,187,3,137.16
+10423,Aadhya Das,India,Paid Social,2026-07-10,2026-10-03,2026-11-01,29,7,4067.3
+10424,Noah Sen,Germany,Organic Search,2026-09-22,2026-10-07,2026-11-01,25,2,87.58
+10425,Amelia Martin,United Kingdom,Direct,2025-11-13,2025-12-04,2026-11-01,332,2,135.2
+10426,Elijah Wilson,India,Organic Search,2026-06-21,2026-10-23,2026-11-01,9,9,3753.4
+10427,Grace Deshmukh,France,Referral,2026-06-13,2026-06-13,2026-11-01,141,1,134.36
+10428,Noah Davis,Netherlands,Email Marketing,2026-08-31,2026-08-31,2026-11-01,62,1,104.24
+10429,Pari Brown,France,Email Marketing,2026-08-13,2026-09-16,2026-11-01,46,6,1497.27
+10430,Siddharth Thompson,India,Referral,2025-12-08,2025-12-16,2026-11-01,320,2,156.23
+10431,Meera Taylor,United States,Paid Social,2026-01-10,2026-10-01,2026-11-01,31,7,5122.77
+10432,Ananya Moore,United Kingdom,Organic Search,2026-03-23,2026-09-07,2026-11-01,55,3,121.92
+10433,Meera Jackson,United States,Direct,2026-01-02,2026-10-13,2026-11-01,19,8,3435.96
+10434,Aadhya Thomas,Spain,Organic Search,2026-01-05,2026-01-08,2026-11-01,297,2,176.22
+10435,Saanvi Kapoor,United Kingdom,Paid Social,2025-11-27,2026-08-03,2026-11-01,90,5,1440.83
+10436,Rohan White,France,Organic Search,2026-02-17,2026-10-21,2026-11-01,11,12,6568.03
+10437,Evelyn Brown,India,Organic Search,2025-12-14,2026-10-10,2026-11-01,22,10,4792.01
+10438,Aadhya Joshi,United Kingdom,Paid Social,2025-12-23,2026-09-23,2026-11-01,39,3,231.96
+10439,Chloe Thompson,United Kingdom,Paid Social,2025-11-17,2025-12-01,2026-11-01,335,2,143.21
+10440,Matthew Moore,United States,Paid Social,2026-09-02,2026-09-02,2026-11-01,60,1,131.4
+10441,Noah Deshmukh,United Kingdom,Paid Social,2026-03-09,2026-03-29,2026-11-01,217,3,646.77
+10442,Krishna Iyer,India,Organic Search,2025-12-22,2026-10-05,2026-11-01,27,3,341.32
+10443,Kabir Harris,United Kingdom,Organic Search,2025-11-20,2026-09-18,2026-11-01,44,7,1758.88
+10444,Reyansh Sharma,United Kingdom,Paid Social,2025-11-24,2026-01-22,2026-11-01,283,2,103.1
+10445,Kabir Iyer,United States,Direct,2025-12-18,2026-07-31,2026-11-01,93,5,963.87
+10446,Lucas Jackson,Australia,Direct,2026-06-11,2026-10-07,2026-11-01,25,3,215.58
+10447,Elijah Jackson,Australia,Direct,2026-01-20,2026-10-22,2026-11-01,10,7,2738.45
+10448,Matthew Brown,United Kingdom,Organic Search,2025-12-12,2026-09-20,2026-11-01,42,3,582.08
+10449,Olivia Wilson,India,Paid Social,2026-02-15,2026-09-17,2026-11-01,45,2,224.88
+10450,Emma Clark,Netherlands,Organic Search,2025-11-29,2026-09-02,2026-11-01,60,6,1528.21
+10451,Amelia Iyer,United States,Referral,2026-02-21,2026-05-03,2026-11-01,182,4,519.11
+10452,Vikram Lee,Australia,Organic Search,2026-05-14,2026-05-14,2026-11-01,171,3,327.62
+10453,Reyansh Garcia,United Kingdom,Email Marketing,2025-11-17,2026-01-21,2026-11-01,284,2,103.39
+10454,Neha Miller,Germany,Organic Search,2025-11-15,2026-03-05,2026-11-01,241,3,649.65
+10455,Ananya Gupta,United Kingdom,Organic Search,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10456,Priya Clark,Netherlands,Email Marketing,2025-11-17,2026-04-29,2026-11-01,186,3,445.48
+10457,Mia Kapoor,United Kingdom,Referral,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10458,Aadhya Bose,United Kingdom,Email Marketing,2026-08-31,2026-10-11,2026-11-01,21,3,549.44
+10459,Vikram Kulkarni,United Kingdom,Organic Search,2026-02-09,2026-07-28,2026-11-01,96,7,1621.78
+10460,Siddharth Thomas,India,Paid Social,2026-03-19,2026-03-19,2026-11-01,227,1,24.27
+10461,Charlotte Joshi,United States,Referral,2025-12-10,2026-09-27,2026-11-01,35,10,5985.42
+10462,Meera Harris,United Kingdom,Organic Search,2026-04-20,2026-10-04,2026-11-01,28,3,417.03
+10463,Emma Thomas,Singapore,Organic Search,2025-11-23,2026-08-13,2026-11-01,80,6,1618.61
+10464,Ananya Malhotra,United States,Organic Search,2026-10-26,2026-10-26,2026-11-01,6,1,128.08
+10465,Ayaan Garcia,United States,Paid Social,2026-09-04,2026-10-26,2026-11-01,6,2,199.33
+10466,Ishaan Gupta,India,Paid Social,2026-01-30,2026-10-19,2026-11-01,13,8,4756.16
+10467,Evelyn Bhat,France,Email Marketing,2025-12-22,2025-12-22,2026-11-01,314,1,71.02
+10468,Vikram Gupta,India,Direct,2026-03-18,2026-10-09,2026-11-01,23,7,1832.15
+10469,Vihaan Joshi,United States,Referral,2026-08-17,2026-08-17,2026-11-01,76,2,117.93
+10470,Arjun Garcia,United Kingdom,Organic Search,2025-12-29,2026-09-13,2026-11-01,49,6,1707.77
+10471,Liam Davis,United Kingdom,Referral,2025-11-15,2026-02-13,2026-11-01,261,5,412.03
+10472,Kabir Anderson,United Kingdom,Organic Search,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10473,Sai Joshi,United Kingdom,Direct,2025-12-06,2026-01-31,2026-11-01,274,2,123.45
+10474,Liam Bose,Netherlands,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10475,Myra Verma,United Kingdom,Email Marketing,2026-01-04,2026-02-17,2026-11-01,257,3,766.35
+10476,Matthew Gupta,Canada,Referral,2025-12-27,2026-08-14,2026-11-01,79,7,1520.6
+10477,Myra Bhat,United Kingdom,Organic Search,2026-05-18,2026-10-28,2026-11-01,4,2,151.68
+10478,Hannah Anderson,Germany,Referral,2026-10-08,2026-10-08,2026-11-01,24,1,128.47
+10479,Ava Nair,United States,Direct,2025-11-05,2026-10-22,2026-11-01,10,12,4618.4
+10480,Harper Das,Australia,Paid Social,2026-02-10,2026-09-19,2026-11-01,43,2,384.02
+10481,Vikram Harris,Netherlands,Referral,2025-12-15,2026-01-30,2026-11-01,275,2,193.69
+10482,Saanvi Miller,United Kingdom,Paid Social,2025-12-09,2026-08-06,2026-11-01,87,5,1514.41
+10483,Mia Taylor,Germany,Paid Social,2026-04-03,2026-09-24,2026-11-01,38,5,1549.13
+10484,Matthew Sen,United Kingdom,Email Marketing,2026-06-30,2026-09-21,2026-11-01,41,2,100.03
+10485,Saanvi Lee,India,Organic Search,2025-11-04,2026-10-05,2026-11-01,27,12,5278.76
+10486,Matthew Davis,United States,Direct,2026-08-09,2026-08-09,2026-11-01,84,5,425.25
+10487,Ayaan Das,India,Email Marketing,2026-03-05,2026-03-05,2026-11-01,241,1,160.18
+10488,Elijah Patel,United Kingdom,Paid Social,2026-09-07,2026-09-30,2026-11-01,32,6,1026.01
+10489,Ava Rao,United Kingdom,Referral,2026-04-14,2026-04-14,2026-11-01,201,1,11.53
+10490,Nisha Jackson,Australia,Organic Search,2026-08-28,2026-09-26,2026-11-01,36,12,5006.59
+10491,Myra Clark,United Kingdom,Email Marketing,2025-11-29,2025-12-16,2026-11-01,320,2,165.21
+10492,Isabella Bose,United Kingdom,Organic Search,2026-04-01,2026-04-01,2026-11-01,214,2,103.96
+10493,Kabir White,Germany,Paid Social,2025-12-12,2026-05-22,2026-11-01,163,4,585.77
+10494,Aditya Davis,Australia,Organic Search,2026-01-21,2026-10-01,2026-11-01,31,3,492.83
+10495,Zoe Garcia,Spain,Organic Search,2025-12-23,2026-10-01,2026-11-01,31,7,2928.05
+10496,Evelyn Anderson,Australia,Referral,2026-03-25,2026-09-26,2026-11-01,36,4,943.2
+10497,Harper Rao,United Kingdom,Paid Social,2025-11-13,2026-10-10,2026-11-01,22,6,1050.64
+10498,Daniel Kulkarni,United Kingdom,Organic Search,2025-11-03,2026-08-24,2026-11-01,69,7,1866.65
+10499,Riya Sen,France,Email Marketing,2026-05-14,2026-05-14,2026-11-01,171,1,195.66
+10500,Evelyn Bose,India,Paid Social,2026-01-23,2026-04-27,2026-11-01,188,3,264.19
+10501,Vihaan Martin,United Kingdom,Direct,2026-04-08,2026-04-08,2026-11-01,207,2,30.42
+10502,Grace Patel,Germany,Organic Search,2026-06-12,2026-09-10,2026-11-01,52,2,166.68
+10503,Aadhya Sen,Canada,Direct,2026-03-28,2026-03-28,2026-11-01,218,2,66.9
+10504,Kavya Deshmukh,United Kingdom,Organic Search,2025-11-03,2026-03-11,2026-11-01,235,5,638.47
+10505,Ishaan Nair,United Kingdom,Direct,2026-01-18,2026-01-21,2026-11-01,284,2,94.58
+10506,Vihaan Verma,Netherlands,Email Marketing,2026-03-21,2026-10-05,2026-11-01,27,4,1390.01
+10507,Arjun Clark,Germany,Direct,2025-11-16,2026-10-05,2026-11-01,27,7,3191.57
+10508,Sophia Miller,France,Paid Social,2025-12-03,2026-10-31,2026-11-01,1,10,4587.6
+10509,Amelia Brown,India,Organic Search,2026-02-13,2026-09-21,2026-11-01,41,3,202.61
+10510,Matthew Clark,United Kingdom,Organic Search,2025-12-17,2026-10-12,2026-11-01,20,5,878.44
+10511,Matthew Deshmukh,United Kingdom,Email Marketing,2026-08-08,2026-08-08,2026-11-01,85,1,85.68
+10512,Zoe Rao,United States,Organic Search,2025-11-11,2026-05-14,2026-11-01,171,4,294.2
+10513,Evelyn Iyer,France,Direct,2026-01-20,2026-10-15,2026-11-01,17,6,1132.72
+10514,Saanvi Das,United Kingdom,Paid Social,2025-12-07,2026-03-21,2026-11-01,225,5,605.26
+10515,Saanvi Jackson,Germany,Email Marketing,2026-08-10,2026-08-10,2026-11-01,83,1,51.52
+10516,Reyansh Williams,France,Email Marketing,2026-05-22,2026-09-20,2026-11-01,42,3,620.13
+10517,Ava Patel,India,Paid Social,2025-11-06,2025-12-04,2026-11-01,332,2,48.33
+10518,Arjun Das,India,Referral,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10519,Daniel Joshi,Netherlands,Paid Social,2025-12-06,2026-06-22,2026-11-01,132,4,609.53
+10520,Daniel Sen,India,Email Marketing,2026-01-14,2026-05-26,2026-11-01,159,5,658.99
+10521,Harper Bose,India,Paid Social,2026-07-19,2026-10-16,2026-11-01,16,3,272.56
+10522,Ava Das,United Kingdom,Paid Social,2026-09-26,2026-10-01,2026-11-01,31,2,232.4
+10523,Mia Wilson,Canada,Paid Social,2025-12-05,2026-08-08,2026-11-01,85,6,1397.36
+10524,Elijah Sen,India,Organic Search,2026-08-31,2026-10-22,2026-11-01,10,12,6936.37
+10525,Noah Iyer,United Kingdom,Organic Search,2025-12-01,2026-04-19,2026-11-01,196,5,291.57
+10526,Noah Brown,United States,Organic Search,2026-03-15,2026-08-24,2026-11-01,69,5,897.12
+10527,Ananya Thomas,United Kingdom,Direct,2026-08-15,2026-09-01,2026-11-01,61,5,1102.31
+10528,Krishna Garcia,United Kingdom,Email Marketing,2025-12-02,2026-04-22,2026-11-01,193,3,613.19
+10529,Pari Garcia,United States,Organic Search,2026-05-03,2026-10-19,2026-11-01,13,2,337.24
+10530,Kabir Bose,United States,Referral,2026-01-02,2026-10-26,2026-11-01,6,7,1795.92
+10531,Riya Das,United Kingdom,Organic Search,2026-09-30,2026-09-30,2026-11-01,32,1,153.84
+10532,Myra Lee,Germany,Direct,2025-12-07,2026-10-27,2026-11-01,5,12,5257.51
+10533,Aarav Das,India,Email Marketing,2026-01-15,2026-02-10,2026-11-01,264,2,148.74
+10534,Zoe Garcia,United Kingdom,Paid Social,2026-07-12,2026-07-12,2026-11-01,112,1,73.24
+10535,Mia Deshmukh,United Kingdom,Paid Social,2026-10-16,2026-10-16,2026-11-01,16,1,99.24
+10536,Vikram Davis,Canada,Referral,2026-10-08,2026-10-21,2026-11-01,11,2,292.71
+10537,Siddharth Smith,United Kingdom,Paid Social,2026-02-19,2026-05-30,2026-11-01,155,5,584.06
+10538,Emma Gupta,Germany,Paid Social,2025-12-26,2026-08-11,2026-11-01,82,6,1509.28
+10539,Mia Harris,United Kingdom,Paid Social,2025-12-16,2026-09-22,2026-11-01,40,4,628.37
+10540,Reyansh Miller,Netherlands,Paid Social,2025-12-22,2026-10-29,2026-11-01,3,8,3465.46
+10541,Aditya Iyer,United States,Paid Social,2026-05-24,2026-09-27,2026-11-01,35,2,312.14
+10542,Vivaan Das,United Kingdom,Email Marketing,2026-03-09,2026-03-21,2026-11-01,225,2,206.51
+10543,Rohan Smith,United Kingdom,Organic Search,2026-07-02,2026-07-02,2026-11-01,122,1,30.36
+10544,Olivia Kulkarni,Netherlands,Organic Search,2026-04-22,2026-09-28,2026-11-01,34,6,1493.33
+10545,Mason Jackson,India,Paid Social,2026-01-26,2026-09-21,2026-11-01,41,5,945.1
+10546,Vihaan Davis,Australia,Organic Search,2026-09-26,2026-09-26,2026-11-01,36,1,75.7
+10547,Logan Gupta,Canada,Paid Social,2025-11-20,2026-10-29,2026-11-01,3,12,5435.81
+10548,Ayaan Malhotra,France,Email Marketing,2025-11-08,2026-07-30,2026-11-01,94,4,1069.71
+10549,Ishaan Moore,Spain,Paid Social,2026-02-08,2026-08-06,2026-11-01,87,7,1613.47
+10550,Pari Malhotra,India,Organic Search,2025-11-11,2026-05-02,2026-11-01,183,4,429.22
+10551,Harper Verma,India,Email Marketing,2026-06-20,2026-09-18,2026-11-01,44,2,175.83
+10552,Aarav Williams,France,Email Marketing,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10553,Sophia Clark,United States,Email Marketing,2026-02-24,2026-10-06,2026-11-01,26,3,411.31
+10554,Sai Bhat,Germany,Organic Search,2026-01-18,2026-10-11,2026-11-01,21,6,1083.24
+10555,Krishna Verma,United Kingdom,Paid Social,2026-08-12,2026-08-12,2026-11-01,81,1,102.96
+10556,Liam Reddy,Netherlands,Direct,2026-07-07,2026-09-09,2026-11-01,53,2,190.49
+10557,Noah Kapoor,Canada,Organic Search,2025-11-01,2026-03-22,2026-11-01,224,2,134.56
+10558,Neha Taylor,United Kingdom,Referral,2026-07-31,2026-07-31,2026-11-01,93,5,746.84
+10559,Amelia Sen,Canada,Direct,2025-11-03,2026-09-12,2026-11-01,50,4,1197.45
+10560,Logan Clark,Netherlands,Email Marketing,2026-01-12,2026-10-01,2026-11-01,31,7,962.13
+10561,Neha Jackson,India,Email Marketing,2025-12-18,2026-03-31,2026-11-01,215,4,494.89
+10562,Ayaan Lee,United Kingdom,Email Marketing,2026-08-20,2026-08-20,2026-11-01,73,1,66.8
+10563,Ishaan Bhat,India,Paid Social,2026-01-01,2026-05-05,2026-11-01,180,5,612.23
+10564,Pari Bose,United States,Paid Social,2026-09-06,2026-10-23,2026-11-01,9,10,4134.66
+10565,Siddharth Gupta,United Kingdom,Paid Social,2026-08-22,2026-08-22,2026-11-01,71,1,100.84
+10566,Priya Taylor,United Kingdom,Referral,2026-01-10,2026-10-31,2026-11-01,1,10,4798.57
+10567,Isabella Jones,Netherlands,Organic Search,2025-11-07,2025-12-16,2026-11-01,320,2,224.99
+10568,Ava Wilson,United Kingdom,Email Marketing,2026-07-19,2026-10-28,2026-11-01,4,8,3587.62
+10569,Isabella Das,United Kingdom,Organic Search,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10570,Mia Bhat,United Kingdom,Paid Social,2025-11-29,2026-04-07,2026-11-01,208,5,377.42
+10571,Evelyn Harris,United Kingdom,Paid Social,2025-11-29,2026-08-19,2026-11-01,74,5,588.4
+10572,Zoe White,Netherlands,Paid Social,2025-11-03,2026-10-24,2026-11-01,8,9,4439.55
+10573,Grace Sen,France,Organic Search,2025-11-23,2026-09-16,2026-11-01,46,7,1966.48
+10574,Rohan Thompson,United Kingdom,Organic Search,2025-11-03,2026-08-01,2026-11-01,92,4,904.42
+10575,Ishaan Thompson,United Kingdom,Organic Search,2026-06-08,2026-09-09,2026-11-01,53,3,380.86
+10576,Reyansh Kapoor,India,Paid Social,2026-02-22,2026-10-04,2026-11-01,28,2,289.85
+10577,Aadhya Smith,United Kingdom,Email Marketing,2025-12-14,2026-06-10,2026-11-01,144,4,556.22
+10578,Meera Williams,United Kingdom,Organic Search,2026-02-10,2026-02-10,2026-11-01,264,1,15.6
+10579,Oliver Joshi,India,Paid Social,2026-02-01,2026-08-16,2026-11-01,77,6,1245.54
+10580,Grace Sharma,India,Email Marketing,2026-04-14,2026-09-25,2026-11-01,37,2,224.05
+10581,Ayaan Sharma,India,Paid Social,2026-04-25,2026-04-25,2026-11-01,190,2,251.95
+10582,Noah Harris,United States,Direct,2025-12-03,2026-08-25,2026-11-01,68,5,1306.92
+10583,Kavya Sharma,Germany,Referral,2026-06-19,2026-07-29,2026-11-01,95,4,721.74
+10584,Saanvi Clark,Germany,Direct,2026-04-11,2026-09-22,2026-11-01,40,5,846.74
+10585,Vikram Das,United Kingdom,Paid Social,2026-08-08,2026-08-08,2026-11-01,85,2,128.42
+10586,Logan Anderson,United Kingdom,Direct,2026-03-15,2026-09-17,2026-11-01,45,7,1203.38
+10587,Ishaan Sharma,India,Referral,2025-12-13,2026-05-17,2026-11-01,168,3,556.52
+10588,Kavya Sharma,Singapore,Paid Social,2025-12-01,2026-07-31,2026-11-01,93,6,1004.41
+10589,Aarav Nair,United Kingdom,Direct,2026-09-13,2026-10-06,2026-11-01,26,3,406.02
+10590,Aadhya Clark,United Kingdom,Paid Social,2025-12-28,2026-10-05,2026-11-01,27,9,3619.81
+10591,Aarav Bose,India,Direct,2026-08-26,2026-10-05,2026-11-01,27,6,1333.2
+10592,Myra Rao,Netherlands,Paid Social,2025-12-22,2026-10-15,2026-11-01,17,7,2103.85
+10593,Reyansh Smith,Netherlands,Paid Social,2026-03-01,2026-03-06,2026-11-01,240,2,20.22
+10594,Ethan Malhotra,United Kingdom,Organic Search,2026-09-27,2026-10-07,2026-11-01,25,3,403.23
+10595,Ishaan Verma,India,Organic Search,2025-12-10,2026-07-31,2026-11-01,93,5,1008.73
+10596,Charlotte Davis,France,Organic Search,2026-04-05,2026-09-25,2026-11-01,37,2,279.06
+10597,Mason Brown,India,Email Marketing,2025-12-11,2026-10-29,2026-11-01,3,9,4657.99
+10598,Elijah Martin,Netherlands,Email Marketing,2026-03-21,2026-10-01,2026-11-01,31,9,4887.58
+10599,Aadhya Iyer,Canada,Paid Social,2026-04-26,2026-09-27,2026-11-01,35,3,296.97
+10600,Vivaan Thomas,United Kingdom,Organic Search,2025-11-06,2026-01-08,2026-11-01,297,2,193.51
+10601,Mia Harris,United Kingdom,Referral,2026-06-17,2026-10-15,2026-11-01,17,8,3547.01
+10602,Neha Iyer,France,Email Marketing,2026-03-03,2026-10-03,2026-11-01,29,3,240.84
+10603,Charlotte Das,India,Organic Search,2026-04-05,2026-09-25,2026-11-01,37,3,379.63
+10604,Mason Deshmukh,United Kingdom,Email Marketing,2026-01-27,2026-09-14,2026-11-01,48,5,1286.51
+10605,Riya Sharma,Canada,Organic Search,2026-05-17,2026-10-09,2026-11-01,23,5,518.34
+10606,Vivaan Bose,United Kingdom,Organic Search,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10607,Chloe Verma,United Kingdom,Organic Search,2026-06-30,2026-10-12,2026-11-01,20,7,1926.55
+10608,Meera Garcia,United Kingdom,Paid Social,2026-02-07,2026-05-29,2026-11-01,156,3,452.32
+10609,Kavya Reddy,United Kingdom,Organic Search,2026-10-05,2026-10-05,2026-11-01,27,1,149.55
+10610,Evelyn Moore,Canada,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10611,Matthew Anderson,United Kingdom,Referral,2025-11-16,2026-09-29,2026-11-01,33,10,3413.24
+10612,Daniel White,Australia,Paid Social,2026-06-11,2026-10-16,2026-11-01,16,2,252.27
+10613,Reyansh Clark,United States,Organic Search,2025-11-07,2026-09-04,2026-11-01,58,7,1266.85
+10614,Neha Wilson,Singapore,Referral,2025-11-01,2026-09-27,2026-11-01,35,10,5610.81
+10615,Vivaan Reddy,France,Organic Search,2025-11-14,2026-10-11,2026-11-01,21,8,3857.58
+10616,Daniel Harris,Germany,Referral,2026-03-13,2026-09-12,2026-11-01,50,6,1379.97
+10617,Riya Reddy,United Kingdom,Paid Social,2026-09-10,2026-09-10,2026-11-01,52,1,33.58
+10618,Aditya Lee,United Kingdom,Paid Social,2026-04-14,2026-09-14,2026-11-01,48,6,1751.97
+10619,Zoe Miller,Australia,Organic Search,2026-05-29,2026-09-04,2026-11-01,58,6,1043.98
+10620,Rohan Malhotra,United Kingdom,Paid Social,2026-09-21,2026-09-21,2026-11-01,41,1,92.94
+10621,Aditya Garcia,United Kingdom,Paid Social,2025-11-16,2026-03-06,2026-11-01,240,5,505.2
+10622,Ayaan Clark,Germany,Paid Social,2025-11-28,2026-10-09,2026-11-01,23,9,4946.91
+10623,Lucas Deshmukh,United Kingdom,Direct,2026-01-20,2026-09-03,2026-11-01,59,7,2002.86
+10624,Matthew Wilson,Netherlands,Organic Search,2026-08-15,2026-08-15,2026-11-01,78,2,128.96
+10625,Neha Anderson,United Kingdom,Referral,2025-12-08,2026-02-10,2026-11-01,264,2,72.15
+10626,Olivia Williams,Canada,Organic Search,2026-01-16,2026-08-06,2026-11-01,87,5,1418.06
+10627,Riya Thomas,United States,Organic Search,2025-12-23,2026-10-02,2026-11-01,30,8,3696.7
+10628,Olivia Gupta,United Kingdom,Paid Social,2026-03-30,2026-08-19,2026-11-01,74,4,696.39
+10629,Saanvi Joshi,France,Organic Search,2025-12-27,2026-09-07,2026-11-01,55,3,218.56
+10630,Neha Joshi,United Kingdom,Paid Social,2026-06-24,2026-09-29,2026-11-01,33,4,1043.6
+10631,Reyansh Moore,France,Paid Social,2025-11-22,2026-02-20,2026-11-01,254,5,731.29
+10632,Ayaan White,Singapore,Paid Social,2025-12-19,2026-09-26,2026-11-01,36,6,2028.08
+10633,Pari Rao,India,Direct,2026-06-30,2026-06-30,2026-11-01,124,2,81.25
+10634,Arjun Malhotra,Canada,Direct,2025-12-15,2026-09-07,2026-11-01,55,5,1262.59
+10635,Riya Johnson,India,Paid Social,2026-01-25,2026-03-04,2026-11-01,242,4,708.0
+10636,Liam Johnson,Australia,Organic Search,2025-11-11,2026-10-04,2026-11-01,28,3,272.91
+10637,Elijah Thompson,United Kingdom,Organic Search,2025-12-28,2026-02-15,2026-11-01,259,5,642.02
+10638,Isabella Reddy,France,Organic Search,2025-12-31,2026-09-27,2026-11-01,35,8,3745.79
+10639,Matthew Sen,United States,Referral,2026-03-26,2026-03-26,2026-11-01,220,1,100.44
+10640,Reyansh Bhat,India,Paid Social,2025-12-14,2026-01-12,2026-11-01,293,2,150.62
+10641,Elijah Johnson,United Kingdom,Paid Social,2025-12-05,2026-10-15,2026-11-01,17,8,4142.83
+10642,Myra Lee,United Kingdom,Organic Search,2025-11-03,2026-09-20,2026-11-01,42,4,887.23
+10643,Pari Jackson,India,Paid Social,2025-12-15,2026-01-04,2026-11-01,301,2,178.96
+10644,Ethan Das,India,Email Marketing,2026-02-03,2026-02-16,2026-11-01,258,5,603.67
+10645,Aadhya Sen,India,Direct,2026-07-18,2026-10-13,2026-11-01,19,3,384.67
+10646,Matthew Brown,India,Email Marketing,2025-11-24,2026-09-06,2026-11-01,56,6,1315.68
+10647,Ethan Das,India,Organic Search,2026-02-24,2026-10-02,2026-11-01,30,7,1308.89
+10648,Emma Verma,United States,Paid Social,2026-10-13,2026-10-13,2026-11-01,19,1,68.29
+10649,Arjun White,Australia,Email Marketing,2026-07-06,2026-07-06,2026-11-01,118,2,124.83
+10650,Ava Miller,Netherlands,Referral,2026-04-29,2026-10-05,2026-11-01,27,5,1172.95
+10651,Aditya Verma,Germany,Organic Search,2025-11-11,2025-12-07,2026-11-01,329,2,85.43
+10652,Hannah Harris,India,Organic Search,2026-05-16,2026-05-16,2026-11-01,169,1,165.97
+10653,Rohan Williams,France,Organic Search,2025-12-18,2026-02-16,2026-11-01,258,5,541.98
+10654,Arjun Wilson,United States,Organic Search,2026-05-29,2026-05-29,2026-11-01,156,2,99.49
+10655,Aadhya Johnson,Singapore,Email Marketing,2025-12-10,2026-10-11,2026-11-01,21,11,4879.53
+10656,Ava Iyer,United Kingdom,Organic Search,2025-11-03,2026-06-06,2026-11-01,148,5,533.33
+10657,Vihaan White,United Kingdom,Organic Search,2026-10-24,2026-10-24,2026-11-01,8,1,79.94
+10658,Harper Das,United States,Paid Social,2026-07-28,2026-07-28,2026-11-01,96,1,48.12
+10659,Myra Wilson,India,Paid Social,2026-03-26,2026-10-02,2026-11-01,30,3,297.27
+10660,Ethan Thomas,Germany,Direct,2026-04-05,2026-04-22,2026-11-01,193,3,703.54
+10661,Ava Das,United Kingdom,Paid Social,2025-11-07,2025-12-05,2026-11-01,331,2,123.16
+10662,Ishaan Harris,United Kingdom,Organic Search,2026-02-23,2026-09-21,2026-11-01,41,2,424.48
+10663,Sai Clark,India,Direct,2026-09-19,2026-09-19,2026-11-01,43,1,57.68
+10664,Vivaan Sen,India,Organic Search,2025-12-19,2026-10-05,2026-11-01,27,10,5206.16
+10665,Saanvi Joshi,Singapore,Organic Search,2026-03-05,2026-08-16,2026-11-01,77,6,799.87
+10666,Ishaan Mehta,India,Email Marketing,2025-11-10,2026-03-15,2026-11-01,231,5,637.27
+10667,Ayaan Jones,Netherlands,Organic Search,2026-09-07,2026-10-29,2026-11-01,3,3,283.62
+10668,Noah Reddy,Australia,Paid Social,2025-12-13,2026-04-29,2026-11-01,186,4,280.04
+10669,Logan Thomas,United Kingdom,Organic Search,2025-12-15,2026-10-24,2026-11-01,8,12,4785.76
+10670,Vihaan Taylor,United Kingdom,Email Marketing,2026-01-05,2026-01-06,2026-11-01,299,2,174.11
+10671,Aarav Patel,Australia,Referral,2026-02-05,2026-08-06,2026-11-01,87,4,1072.96
+10672,Arjun Johnson,United Kingdom,Referral,2025-12-11,2026-03-30,2026-11-01,216,3,277.73
+10673,Harper Iyer,Germany,Paid Social,2026-03-12,2026-03-12,2026-11-01,234,1,207.07
+10674,Matthew Rao,India,Direct,2026-08-16,2026-08-16,2026-11-01,77,1,209.76
+10675,Liam Mehta,Netherlands,Organic Search,2025-11-13,2026-09-25,2026-11-01,37,6,1725.39
+10676,Elijah Reddy,France,Email Marketing,2026-06-23,2026-10-18,2026-11-01,14,11,5210.21
+10677,Daniel Smith,India,Paid Social,2025-11-04,2026-02-06,2026-11-01,268,2,254.04
+10678,Ethan Smith,United Kingdom,Organic Search,2025-12-12,2026-09-16,2026-11-01,46,4,500.48
+10679,Daniel Joshi,India,Organic Search,2026-03-09,2026-03-09,2026-11-01,237,1,95.78
+10680,Hannah Iyer,United Kingdom,Email Marketing,2026-04-11,2026-08-12,2026-11-01,81,6,1548.13
+10681,Siddharth Bhat,United Kingdom,Organic Search,2025-11-25,2026-10-26,2026-11-01,6,8,4348.59
+10682,Aarav Nair,United States,Direct,2026-09-19,2026-09-19,2026-11-01,43,1,55.6
+10683,Aadhya Verma,United States,Organic Search,2026-04-21,2026-04-21,2026-11-01,194,2,85.5
+10684,Olivia Brown,India,Organic Search,2026-04-09,2026-04-21,2026-11-01,194,3,468.59
+10685,Pari Moore,Singapore,Organic Search,2025-11-25,2026-10-27,2026-11-01,5,10,6417.97
+10686,Ishaan Taylor,Germany,Email Marketing,2026-03-05,2026-08-18,2026-11-01,75,7,1362.86
+10687,Diya Kulkarni,United States,Direct,2026-01-17,2026-10-02,2026-11-01,30,3,368.91
+10688,Grace Kapoor,Germany,Organic Search,2026-08-14,2026-08-14,2026-11-01,79,1,42.88
+10689,Hannah Williams,Canada,Email Marketing,2026-06-26,2026-07-28,2026-11-01,96,6,1271.16
+10690,Siddharth Wilson,India,Paid Social,2026-05-04,2026-05-04,2026-11-01,181,1,162.92
+10691,Riya Nair,United Kingdom,Paid Social,2025-12-21,2026-04-12,2026-11-01,203,4,599.07
+10692,Vihaan Bhat,United Kingdom,Organic Search,2026-07-20,2026-08-15,2026-11-01,78,6,1657.76
+10693,Evelyn Clark,United Kingdom,Direct,2026-07-08,2026-07-08,2026-11-01,116,2,157.31
+10694,Harper Nair,France,Email Marketing,2025-12-02,2026-10-16,2026-11-01,16,2,238.96
+10695,Aadhya Harris,Netherlands,Email Marketing,2026-05-22,2026-08-09,2026-11-01,84,7,1723.16
+10696,Olivia Davis,France,Direct,2025-12-28,2026-08-03,2026-11-01,90,6,2026.86
+10697,Aditya Moore,France,Paid Social,2026-01-27,2026-09-11,2026-11-01,51,3,418.38
+10698,Evelyn Jones,United Kingdom,Organic Search,2026-09-23,2026-09-24,2026-11-01,38,2,220.95
+10699,Charlotte Anderson,India,Email Marketing,2026-02-04,2026-10-03,2026-11-01,29,2,165.41
+10700,Aditya Wilson,Germany,Email Marketing,2025-12-06,2026-03-06,2026-11-01,240,5,883.02
+10701,Riya Martin,United States,Email Marketing,2026-03-03,2026-09-26,2026-11-01,36,7,1708.47
+10702,Matthew Kulkarni,India,Email Marketing,2026-01-28,2026-03-16,2026-11-01,230,2,51.5
+10703,Daniel Reddy,United Kingdom,Paid Social,2026-08-26,2026-09-09,2026-11-01,53,5,1057.65
+10704,Hannah Thomas,United Kingdom,Email Marketing,2026-03-26,2026-09-06,2026-11-01,56,3,281.75
+10705,Ishaan Iyer,United States,Referral,2025-12-24,2026-10-16,2026-11-01,16,3,229.3
+10706,Olivia Sen,United Kingdom,Paid Social,2025-11-03,2026-10-18,2026-11-01,14,2,96.22
+10707,Chloe Bhat,United States,Paid Social,2026-05-25,2026-09-27,2026-11-01,35,6,907.7
+10708,Meera Williams,United Kingdom,Organic Search,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10709,Krishna Jones,Spain,Paid Social,2026-09-02,2026-09-02,2026-11-01,60,3,187.12
+10710,Diya Bose,United Kingdom,Referral,2026-01-20,2026-10-05,2026-11-01,27,6,1580.6
+10711,Zoe Jones,United States,Referral,2026-01-27,2026-01-27,2026-11-01,278,1,119.88
+10712,Sai Bose,Spain,Paid Social,2026-01-05,2026-02-22,2026-11-01,252,4,460.75
+10713,Ishaan Verma,Canada,Direct,2026-10-12,2026-10-20,2026-11-01,12,2,192.68
+10714,Ethan Das,United Kingdom,Referral,2026-09-19,2026-10-30,2026-11-01,2,3,452.29
+10715,Mia Wilson,United Kingdom,Email Marketing,2026-04-20,2026-04-20,2026-11-01,195,1,169.04
+10716,Priya Wilson,United Kingdom,Organic Search,2026-04-01,2026-04-01,2026-11-01,214,2,164.57
+10717,Olivia Bose,Canada,Paid Social,2026-09-26,2026-09-26,2026-11-01,36,1,121.69
+10718,Isabella Rao,India,Organic Search,2026-01-25,2026-09-09,2026-11-01,53,4,978.86
+10719,Myra Reddy,United Kingdom,Referral,2025-11-10,2025-12-30,2026-11-01,306,2,185.71
+10720,Ayaan Sharma,Germany,Organic Search,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10721,Riya Gupta,Germany,Paid Social,2026-03-30,2026-03-30,2026-11-01,216,1,100.11
+10722,Sophia Johnson,United Kingdom,Direct,2026-07-18,2026-10-14,2026-11-01,18,7,1535.54
+10723,Aditya Malhotra,Netherlands,Email Marketing,2025-12-24,2026-10-27,2026-11-01,5,7,3592.3
+10724,Sophia Jackson,France,Organic Search,2026-03-20,2026-03-20,2026-11-01,226,1,145.71
+10725,Vivaan Sen,Germany,Referral,2026-02-21,2026-02-25,2026-11-01,249,2,202.56
+10726,Meera Williams,India,Paid Social,2026-04-18,2026-04-18,2026-11-01,197,1,87.42
+10727,Aarav Miller,United Kingdom,Organic Search,2026-01-10,2026-03-06,2026-11-01,240,2,166.49
+10728,Ethan Rao,Spain,Organic Search,2026-01-04,2026-09-27,2026-11-01,35,5,1070.32
+10729,Ava Williams,United Kingdom,Paid Social,2025-11-10,2026-02-27,2026-11-01,247,2,223.22
+10730,Lucas Nair,Spain,Organic Search,2026-03-21,2026-03-21,2026-11-01,225,1,38.54
+10731,Logan Thompson,United Kingdom,Organic Search,2025-11-04,2026-09-04,2026-11-01,58,6,1990.27
+10732,Elijah Rao,Germany,Email Marketing,2025-12-19,2026-03-13,2026-11-01,233,4,492.43
+10733,Sai Harris,India,Email Marketing,2026-05-15,2026-05-15,2026-11-01,170,1,212.43
+10734,Nisha Wilson,United Kingdom,Email Marketing,2025-11-25,2025-12-14,2026-11-01,322,2,50.05
+10735,Arjun Das,United Kingdom,Paid Social,2026-03-13,2026-03-13,2026-11-01,233,1,111.28
+10736,Evelyn Wilson,Germany,Email Marketing,2026-03-29,2026-03-29,2026-11-01,217,2,156.84
+10737,Aadhya Thompson,Netherlands,Organic Search,2026-05-07,2026-10-04,2026-11-01,28,3,247.21
+10738,Neha Jones,Netherlands,Organic Search,2026-10-12,2026-10-12,2026-11-01,20,1,72.0
+10739,Harper Kapoor,United Kingdom,Paid Social,2026-05-20,2026-10-12,2026-11-01,20,12,6406.31
+10740,Kavya Kapoor,India,Paid Social,2026-02-23,2026-09-26,2026-11-01,36,3,600.78
+10741,Zoe Clark,Australia,Email Marketing,2026-05-05,2026-10-23,2026-11-01,9,10,3851.24
+10742,Reyansh Deshmukh,Canada,Organic Search,2026-01-09,2026-06-01,2026-11-01,153,4,496.7
+10743,Meera Garcia,Spain,Direct,2025-12-26,2026-01-21,2026-11-01,284,2,227.39
+10744,Liam Deshmukh,India,Referral,2025-12-22,2026-10-11,2026-11-01,21,5,942.31
+10745,Lucas Verma,United Kingdom,Email Marketing,2026-03-31,2026-05-11,2026-11-01,174,5,1062.79
+10746,Diya Clark,India,Direct,2025-11-03,2026-03-21,2026-11-01,225,3,638.52
+10747,Neha Deshmukh,India,Referral,2025-11-27,2026-09-06,2026-11-01,56,7,1238.76
+10748,Aadhya Mehta,United Kingdom,Referral,2026-04-27,2026-04-27,2026-11-01,188,1,54.4
+10749,Logan Deshmukh,Canada,Referral,2026-08-14,2026-10-30,2026-11-01,2,2,382.34
+10750,Priya Brown,Canada,Email Marketing,2026-10-06,2026-10-06,2026-11-01,26,1,60.48
+10751,Ayaan Miller,Germany,Paid Social,2025-11-10,2025-12-04,2026-11-01,332,2,63.64
+10752,Saanvi Lee,United Kingdom,Paid Social,2026-01-31,2026-09-17,2026-11-01,45,7,1086.61
+10753,Chloe Rao,Germany,Paid Social,2026-02-08,2026-09-25,2026-11-01,37,6,1778.22
+10754,Noah Joshi,United Kingdom,Referral,2025-11-26,2026-10-15,2026-11-01,17,2,94.48
+10755,Meera Kapoor,France,Referral,2026-09-09,2026-09-09,2026-11-01,53,5,1298.7
+10756,Emma Smith,United Kingdom,Direct,2026-05-26,2026-10-11,2026-11-01,21,4,909.55
+10757,Kavya White,United States,Email Marketing,2025-11-16,2026-03-15,2026-11-01,231,2,104.06
+10758,Zoe Patel,India,Referral,2026-09-22,2026-10-24,2026-11-01,8,9,4881.27
+10759,Nisha Harris,India,Direct,2026-03-01,2026-03-01,2026-11-01,245,1,99.35
+10760,Nisha Garcia,United Kingdom,Organic Search,2026-10-02,2026-10-02,2026-11-01,30,1,193.82
+10761,Pari Deshmukh,India,Paid Social,2026-04-09,2026-04-29,2026-11-01,186,3,426.76
+10762,Myra Gupta,United States,Direct,2026-04-30,2026-04-30,2026-11-01,185,1,20.95
+10763,Ava Patel,Germany,Paid Social,2025-11-11,2026-09-20,2026-11-01,42,5,1213.14
+10764,Ava Thomas,India,Paid Social,2025-11-22,2026-07-31,2026-11-01,93,5,1246.8
+10765,Pari Moore,India,Paid Social,2026-02-20,2026-10-04,2026-11-01,28,7,966.32
+10766,Grace Thompson,India,Referral,2026-02-28,2026-08-26,2026-11-01,67,6,1284.27
+10767,Olivia Bhat,United Kingdom,Email Marketing,2025-11-07,2026-01-01,2026-11-01,304,2,155.19
+10768,Saanvi Clark,United Kingdom,Email Marketing,2026-01-02,2026-01-02,2026-11-01,303,2,315.22
+10769,Krishna Joshi,India,Direct,2026-07-12,2026-10-16,2026-11-01,16,2,52.1
+10770,Nisha Patel,Singapore,Referral,2026-05-31,2026-09-26,2026-11-01,36,12,6348.33
+10771,Krishna Gupta,United States,Organic Search,2026-07-23,2026-07-23,2026-11-01,101,2,200.29
+10772,Nisha Bose,France,Paid Social,2026-09-09,2026-09-09,2026-11-01,53,1,45.86
+10773,Vivaan Jones,United States,Email Marketing,2026-03-16,2026-09-26,2026-11-01,36,12,6378.75
+10774,Elijah Taylor,United Kingdom,Organic Search,2026-06-16,2026-09-22,2026-11-01,40,3,349.18
+10775,Logan Martin,Singapore,Organic Search,2025-12-23,2026-08-01,2026-11-01,92,5,1151.34
+10776,Myra Deshmukh,Australia,Organic Search,2026-03-07,2026-09-16,2026-11-01,46,3,349.77
+10777,Kavya Taylor,Singapore,Organic Search,2025-11-11,2026-02-13,2026-11-01,261,2,136.47
+10778,Logan Taylor,United States,Paid Social,2026-01-17,2026-06-08,2026-11-01,146,5,584.47
+10779,Mia Garcia,United Kingdom,Referral,2026-07-26,2026-10-01,2026-11-01,31,5,1198.92
+10780,Matthew Johnson,India,Direct,2025-11-07,2026-09-13,2026-11-01,49,3,580.16
+10781,Rohan Sharma,United Kingdom,Paid Social,2026-01-22,2026-06-21,2026-11-01,133,4,503.91
+10782,Kavya Anderson,India,Organic Search,2025-12-15,2026-10-01,2026-11-01,31,7,3339.32
+10783,Aditya Anderson,France,Email Marketing,2026-09-21,2026-10-16,2026-11-01,16,3,433.03
+10784,Arjun Johnson,United Kingdom,Referral,2026-07-11,2026-09-30,2026-11-01,32,2,343.05
+10785,Hannah Brown,United States,Organic Search,2026-06-26,2026-10-10,2026-11-01,22,8,3474.41
+10786,Ishaan Clark,United Kingdom,Organic Search,2025-11-02,2025-12-04,2026-11-01,332,2,91.09
+10787,Vivaan White,Netherlands,Organic Search,2025-12-16,2026-10-04,2026-11-01,28,4,689.92
+10788,Rohan Garcia,Australia,Email Marketing,2026-02-28,2026-02-28,2026-11-01,246,4,589.24
+10789,Ethan Lee,India,Email Marketing,2026-02-14,2026-10-21,2026-11-01,11,10,5977.22
+10790,Kabir Jackson,United Kingdom,Organic Search,2026-01-28,2026-10-09,2026-11-01,23,7,3675.72
+10791,Olivia Bose,India,Email Marketing,2025-11-13,2026-10-05,2026-11-01,27,12,7053.74
+10792,Zoe Deshmukh,United Kingdom,Referral,2026-09-14,2026-09-14,2026-11-01,48,1,119.64
+10793,Ananya Rao,United Kingdom,Referral,2025-11-23,2026-09-10,2026-11-01,52,6,1134.65
+10794,Riya Martin,India,Organic Search,2025-11-10,2026-03-08,2026-11-01,238,3,416.06
+10795,Ethan Mehta,United Kingdom,Organic Search,2025-12-18,2026-10-09,2026-11-01,23,10,5649.16
+10796,Sophia Iyer,United Kingdom,Email Marketing,2025-12-13,2026-08-22,2026-11-01,71,5,1274.15
+10797,Diya Thompson,India,Direct,2026-04-03,2026-04-03,2026-11-01,212,1,274.54
+10798,Nisha Anderson,United Kingdom,Email Marketing,2026-04-07,2026-04-07,2026-11-01,208,2,70.03
+10799,Diya Das,Netherlands,Email Marketing,2026-04-05,2026-09-08,2026-11-01,54,3,255.64
+10800,Sophia Bhat,France,Referral,2026-05-03,2026-09-26,2026-11-01,36,2,32.58
+10801,Kavya Das,India,Organic Search,2025-12-27,2026-10-28,2026-11-01,4,2,170.36
+10802,Olivia Jackson,United Kingdom,Paid Social,2025-11-24,2026-03-04,2026-11-01,242,2,156.48
+10803,Emma White,United Kingdom,Organic Search,2025-11-10,2026-09-10,2026-11-01,52,3,201.18
+10804,Aditya Kapoor,France,Organic Search,2026-06-06,2026-08-12,2026-11-01,81,6,1303.33
+10805,Oliver Verma,Germany,Organic Search,2026-03-07,2026-10-04,2026-11-01,28,11,6259.6
+10806,Olivia Joshi,Canada,Organic Search,2025-11-01,2026-10-19,2026-11-01,13,11,4293.04
+10807,Mia Lee,United Kingdom,Direct,2026-08-25,2026-09-28,2026-11-01,34,12,5898.52
+10808,Vikram Bose,India,Organic Search,2026-02-10,2026-09-08,2026-11-01,54,7,1787.59
+10809,Chloe Kulkarni,United States,Organic Search,2026-05-12,2026-10-03,2026-11-01,29,3,251.35
+10810,Oliver Anderson,Netherlands,Email Marketing,2026-02-05,2026-02-12,2026-11-01,262,2,147.31
+10811,Riya Martin,France,Organic Search,2026-02-09,2026-09-30,2026-11-01,32,7,2232.14
+10812,Meera Jackson,United States,Paid Social,2025-12-27,2026-10-14,2026-11-01,18,4,575.12
+10813,Logan Miller,United Kingdom,Organic Search,2025-11-23,2026-09-28,2026-11-01,34,2,269.85
+10814,Olivia Rao,United Kingdom,Referral,2025-11-06,2026-03-29,2026-11-01,217,4,487.27
+10815,Amelia Jones,India,Paid Social,2025-11-01,2026-10-04,2026-11-01,28,12,5611.6
+10816,Grace Garcia,United States,Direct,2025-11-03,2026-10-03,2026-11-01,29,12,5031.75
+10817,Elijah Lee,India,Referral,2025-12-07,2026-10-18,2026-11-01,14,9,4758.98
+10818,Oliver Das,India,Organic Search,2025-11-15,2025-12-19,2026-11-01,317,2,156.7
+10819,Ethan Reddy,India,Organic Search,2026-04-14,2026-04-14,2026-11-01,201,3,139.09
+10820,Liam Martin,Canada,Organic Search,2026-08-13,2026-10-06,2026-11-01,26,3,372.15
+10821,Evelyn Jackson,India,Organic Search,2025-12-08,2026-10-11,2026-11-01,21,6,1533.62
+10822,Myra Bose,United Kingdom,Organic Search,2026-01-28,2026-09-17,2026-11-01,45,3,118.5
+10823,Ayaan Garcia,India,Organic Search,2025-12-02,2026-08-23,2026-11-01,70,7,1312.26
+10824,Krishna Kapoor,Germany,Paid Social,2026-02-23,2026-09-14,2026-11-01,48,3,372.96
+10825,Elijah Anderson,United Kingdom,Organic Search,2026-04-12,2026-08-30,2026-11-01,63,4,897.8
+10826,Priya Garcia,United Kingdom,Organic Search,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10827,Rohan Das,Germany,Email Marketing,2025-12-26,2026-09-04,2026-11-01,58,6,1189.47
+10828,Vikram White,Singapore,Organic Search,2025-11-08,2026-08-16,2026-11-01,77,7,1104.49
+10829,Hannah Jackson,India,Paid Social,2026-04-05,2026-08-05,2026-11-01,88,4,805.22
+10830,Neha Johnson,Singapore,Paid Social,2026-08-27,2026-08-27,2026-11-01,66,1,270.68
+10831,Mia Martin,Spain,Organic Search,2025-12-05,2025-12-05,2026-11-01,331,1,106.45
+10832,Neha Jones,France,Organic Search,2026-09-23,2026-09-23,2026-11-01,39,1,125.76
+10833,Mason Anderson,France,Paid Social,2026-05-08,2026-09-29,2026-11-01,33,3,292.85
+10834,Ayaan Deshmukh,Netherlands,Organic Search,2026-08-19,2026-08-19,2026-11-01,74,1,106.69
+10835,Aadhya Thompson,Singapore,Organic Search,2026-06-06,2026-10-03,2026-11-01,29,7,1659.74
+10836,Krishna Nair,United Kingdom,Email Marketing,2025-11-13,2026-05-05,2026-11-01,180,5,406.49
+10837,Myra Lee,Germany,Paid Social,2026-03-20,2026-03-20,2026-11-01,226,1,334.21
+10838,Charlotte Taylor,United Kingdom,Email Marketing,2026-01-10,2026-09-29,2026-11-01,33,6,1189.76
+10839,Amelia Rao,France,Paid Social,2026-04-01,2026-04-01,2026-11-01,214,1,33.4
+10840,Kavya White,United Kingdom,Organic Search,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10841,Ayaan Das,United Kingdom,Referral,2026-09-13,2026-09-13,2026-11-01,49,1,55.8
+10842,Krishna Lee,India,Paid Social,2025-12-10,2026-08-31,2026-11-01,62,6,1383.25
+10843,Ethan Kulkarni,Spain,Referral,2026-08-22,2026-09-24,2026-11-01,38,2,371.8
+10844,Ayaan Reddy,United Kingdom,Direct,2026-02-16,2026-10-26,2026-11-01,6,7,2438.6
+10845,Matthew Taylor,United Kingdom,Organic Search,2026-03-04,2026-07-31,2026-11-01,93,4,817.97
+10846,Aarav Williams,Canada,Referral,2025-11-01,2025-12-06,2026-11-01,330,2,123.92
+10847,Isabella Sen,United Kingdom,Email Marketing,2026-01-04,2026-10-14,2026-11-01,18,7,1211.74
+10848,Myra Bose,United Kingdom,Organic Search,2026-03-10,2026-09-13,2026-11-01,49,2,64.34
+10849,Ayaan Thomas,United Kingdom,Paid Social,2025-11-05,2026-10-17,2026-11-01,15,12,4690.28
+10850,Isabella Joshi,Canada,Paid Social,2025-12-09,2026-09-28,2026-11-01,34,6,1472.63
+10851,Liam Deshmukh,France,Email Marketing,2025-11-12,2026-02-24,2026-11-01,250,4,695.33
+10852,Amelia Jackson,Germany,Organic Search,2026-05-16,2026-10-30,2026-11-01,2,9,4315.93
+10853,Evelyn Reddy,Germany,Organic Search,2026-02-24,2026-09-01,2026-11-01,61,6,1307.57
+10854,Myra Wilson,Germany,Organic Search,2025-12-09,2026-01-08,2026-11-01,297,2,97.88
+10855,Ananya Jackson,United States,Referral,2025-12-22,2026-02-16,2026-11-01,258,2,35.67
+10856,Pari Malhotra,Germany,Paid Social,2026-10-09,2026-10-09,2026-11-01,23,1,17.27
+10857,Chloe Martin,United Kingdom,Direct,2026-01-15,2026-01-15,2026-11-01,290,1,108.32
+10858,Arjun Jackson,Germany,Organic Search,2026-04-01,2026-04-01,2026-11-01,214,2,166.44
+10859,Saanvi Harris,United Kingdom,Referral,2026-09-30,2026-09-30,2026-11-01,32,1,140.77
+10860,Olivia Anderson,United Kingdom,Referral,2025-11-15,2026-05-16,2026-11-01,169,5,1004.79
+10861,Myra Johnson,Australia,Referral,2025-11-13,2026-09-24,2026-11-01,38,6,1223.7
+10862,Charlotte Anderson,France,Direct,2025-11-08,2026-10-19,2026-11-01,13,9,4606.46
+10863,Myra Reddy,United Kingdom,Organic Search,2025-11-20,2026-01-12,2026-11-01,293,2,132.01
+10864,Nisha Brown,India,Email Marketing,2026-01-09,2026-10-01,2026-11-01,31,6,1376.48
+10865,Krishna Johnson,United Kingdom,Organic Search,2026-04-21,2026-04-21,2026-11-01,194,1,79.84
+10866,Zoe Sharma,India,Referral,2026-09-23,2026-09-23,2026-11-01,39,1,40.32
+10867,Meera Patel,United Kingdom,Organic Search,2026-01-31,2026-10-27,2026-11-01,5,10,4256.01
+10868,Vikram Nair,Germany,Organic Search,2025-12-13,2026-02-15,2026-11-01,259,2,180.62
+10869,Pari Kapoor,Germany,Paid Social,2025-12-25,2026-10-23,2026-11-01,9,3,218.8
+10870,Neha Lee,India,Referral,2026-01-27,2026-01-27,2026-11-01,278,2,114.0
+10871,Ananya Das,India,Email Marketing,2026-03-13,2026-09-24,2026-11-01,38,2,149.58
+10872,Kabir Clark,Australia,Organic Search,2026-02-10,2026-09-13,2026-11-01,49,3,423.25
+10873,Chloe Martin,United States,Email Marketing,2026-06-09,2026-10-12,2026-11-01,20,4,698.84
+10874,Lucas Davis,United Kingdom,Organic Search,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10875,Mason Smith,Germany,Paid Social,2025-11-17,2026-09-29,2026-11-01,33,4,952.8
+10876,Myra Gupta,India,Paid Social,2026-05-24,2026-05-24,2026-11-01,161,2,81.19
+10877,Kabir Garcia,United Kingdom,Email Marketing,2025-11-14,2025-12-01,2026-11-01,335,2,78.5
+10878,Oliver Williams,Spain,Referral,2025-11-08,2026-09-29,2026-11-01,33,11,5720.03
+10879,Ethan White,Australia,Direct,2025-12-27,2025-12-27,2026-11-01,309,1,150.12
+10880,Kavya Sharma,Germany,Organic Search,2026-01-20,2026-10-25,2026-11-01,7,12,7031.31
+10881,Diya Iyer,United Kingdom,Email Marketing,2026-01-20,2026-06-13,2026-11-01,141,5,294.95
+10882,Matthew Deshmukh,United Kingdom,Organic Search,2026-01-23,2026-01-23,2026-11-01,282,2,106.61
+10883,Elijah Davis,Germany,Direct,2026-05-12,2026-09-24,2026-11-01,38,3,292.7
+10884,Hannah Gupta,Netherlands,Direct,2026-08-10,2026-09-21,2026-11-01,41,3,252.25
+10885,Reyansh Davis,United Kingdom,Organic Search,2025-12-17,2026-08-02,2026-11-01,91,5,1192.72
+10886,Nisha Jackson,United Kingdom,Direct,2026-10-07,2026-10-07,2026-11-01,25,1,55.64
+10887,Diya Kapoor,Spain,Referral,2026-04-03,2026-10-01,2026-11-01,31,7,1692.65
+10888,Isabella Patel,United Kingdom,Email Marketing,2025-12-19,2026-05-15,2026-11-01,170,5,775.16
+10889,Noah Kapoor,Canada,Organic Search,2026-10-23,2026-10-23,2026-11-01,9,1,80.66
+10890,Myra Jones,France,Paid Social,2025-12-26,2026-03-18,2026-11-01,228,5,849.49
+10891,Elijah Martin,United Kingdom,Email Marketing,2026-03-14,2026-03-14,2026-11-01,232,1,94.07
+10892,Aadhya Das,United Kingdom,Paid Social,2026-08-03,2026-10-17,2026-11-01,15,3,446.76
+10893,Grace Williams,India,Organic Search,2025-12-01,2026-08-15,2026-11-01,78,6,1550.03
+10894,Ishaan Smith,United Kingdom,Email Marketing,2025-11-25,2026-06-07,2026-11-01,147,4,689.03
+10895,Harper Bose,India,Direct,2025-11-15,2026-09-30,2026-11-01,32,7,2419.97
+10896,Arjun Thompson,United States,Referral,2026-09-06,2026-09-06,2026-11-01,56,1,23.63
+10897,Emma Bhat,United Kingdom,Referral,2025-11-30,2026-09-26,2026-11-01,36,5,1404.46
+10898,Meera Sharma,United Kingdom,Direct,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10899,Vihaan Patel,Netherlands,Email Marketing,2026-02-04,2026-08-19,2026-11-01,74,4,509.51
+10900,Harper Patel,Netherlands,Organic Search,2026-02-15,2026-09-25,2026-11-01,37,4,429.76
+10901,Kavya Sharma,Germany,Paid Social,2026-04-07,2026-04-07,2026-11-01,208,1,123.12
+10902,Reyansh Garcia,United Kingdom,Organic Search,2025-11-03,2026-10-29,2026-11-01,3,7,3622.67
+10903,Zoe Patel,Canada,Organic Search,2026-08-14,2026-09-06,2026-11-01,56,2,232.46
+10904,Vikram Nair,United Kingdom,Email Marketing,2026-08-12,2026-08-12,2026-11-01,81,3,436.82
+10905,Vihaan Moore,France,Organic Search,2025-12-19,2026-02-23,2026-11-01,251,2,63.17
+10906,Ishaan Anderson,Germany,Direct,2025-11-01,2026-04-17,2026-11-01,198,3,671.78
+10907,Isabella Lee,France,Direct,2026-03-06,2026-09-21,2026-11-01,41,2,162.22
+10908,Mia Williams,Australia,Paid Social,2026-09-17,2026-09-23,2026-11-01,39,2,355.59
+10909,Charlotte Sharma,India,Direct,2026-01-27,2026-10-17,2026-11-01,15,11,5451.97
+10910,Myra Kulkarni,United Kingdom,Organic Search,2025-11-27,2026-01-12,2026-11-01,293,2,78.06
+10911,Vikram Reddy,United States,Referral,2026-01-23,2026-02-02,2026-11-01,272,2,70.55
+10912,Ayaan Thomas,United Kingdom,Organic Search,2026-04-30,2026-09-16,2026-11-01,46,3,338.09
+10913,Myra Thomas,France,Email Marketing,2026-01-28,2026-09-30,2026-11-01,32,10,4426.22
+10914,Nisha Joshi,United Kingdom,Organic Search,2026-10-03,2026-10-03,2026-11-01,29,1,69.43
+10915,Emma Bose,United States,Direct,2026-08-23,2026-08-23,2026-11-01,70,1,122.83
+10916,Kabir Harris,Canada,Paid Social,2026-04-29,2026-09-27,2026-11-01,35,4,1180.98
+10917,Arjun Sharma,United Kingdom,Organic Search,2026-08-29,2026-08-29,2026-11-01,64,4,562.95
+10918,Arjun Jackson,France,Referral,2026-04-14,2026-04-14,2026-11-01,201,1,161.32
+10919,Siddharth Moore,United Kingdom,Referral,2025-12-09,2026-01-26,2026-11-01,279,2,204.38
+10920,Riya Jackson,United Kingdom,Paid Social,2026-02-08,2026-02-15,2026-11-01,259,2,150.9
+10921,Chloe Smith,United States,Referral,2026-05-04,2026-05-04,2026-11-01,181,1,85.87
+10922,Charlotte Kapoor,United States,Email Marketing,2025-11-26,2026-04-25,2026-11-01,190,5,471.19
+10923,Elijah Kapoor,France,Paid Social,2025-11-01,2026-10-15,2026-11-01,17,12,4432.76
+10924,Noah Joshi,India,Organic Search,2025-12-13,2026-10-11,2026-11-01,21,11,5034.2
+10925,Mason Gupta,United Kingdom,Direct,2026-01-01,2026-09-19,2026-11-01,43,2,320.76
+10926,Saanvi Joshi,United Kingdom,Direct,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+10927,Priya Thomas,Canada,Organic Search,2026-01-08,2026-08-29,2026-11-01,64,7,1429.47
+10928,Sai Rao,India,Referral,2026-03-29,2026-03-29,2026-11-01,217,1,48.48
+10929,Ava Rao,India,Direct,2026-05-20,2026-10-26,2026-11-01,6,3,409.58
+10930,Logan Garcia,India,Organic Search,2026-01-04,2026-09-06,2026-11-01,56,3,236.83
+10931,Aadhya Kulkarni,United Kingdom,Organic Search,2026-03-12,2026-10-30,2026-11-01,2,12,6447.11
+10932,Emma Kapoor,United Kingdom,Email Marketing,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+10933,Saanvi Patel,India,Paid Social,2026-03-05,2026-03-05,2026-11-01,241,1,48.12
+10934,Diya Wilson,United States,Direct,2026-01-31,2026-06-10,2026-11-01,144,5,468.9
+10935,Kavya Mehta,Spain,Email Marketing,2025-11-10,2026-10-01,2026-11-01,31,10,6774.93
+10936,Isabella Thompson,France,Referral,2025-12-18,2026-08-19,2026-11-01,74,5,1200.88
+10937,Krishna Wilson,India,Paid Social,2026-09-09,2026-10-05,2026-11-01,27,2,78.63
+10938,Sai Martin,United Kingdom,Organic Search,2026-02-17,2026-02-26,2026-11-01,248,2,62.82
+10939,Sai Reddy,United Kingdom,Email Marketing,2026-08-13,2026-08-13,2026-11-01,80,1,185.59
+10940,Sophia Mehta,United Kingdom,Paid Social,2026-06-02,2026-10-22,2026-11-01,10,2,423.55
+10941,Elijah Brown,United States,Email Marketing,2026-04-26,2026-04-26,2026-11-01,189,1,121.69
+10942,Lucas Joshi,Spain,Referral,2026-01-07,2026-10-29,2026-11-01,3,3,205.88
+10943,Priya Wilson,India,Organic Search,2026-01-29,2026-10-12,2026-11-01,20,10,4916.72
+10944,Priya Wilson,United Kingdom,Direct,2026-01-19,2026-02-21,2026-11-01,253,2,101.45
+10945,Arjun White,United Kingdom,Organic Search,2025-11-06,2026-06-06,2026-11-01,148,5,543.34
+10946,Vivaan Davis,United Kingdom,Direct,2026-03-19,2026-10-29,2026-11-01,3,2,87.0
+10947,Grace Bose,Germany,Email Marketing,2025-11-04,2026-02-27,2026-11-01,247,4,253.33
+10948,Saanvi Wilson,United States,Organic Search,2026-05-31,2026-05-31,2026-11-01,154,1,34.48
+10949,Arjun Reddy,United Kingdom,Organic Search,2026-08-22,2026-09-30,2026-11-01,32,4,1170.91
+10950,Noah Kulkarni,United States,Email Marketing,2025-12-12,2026-09-27,2026-11-01,35,12,4107.69
+10951,Ananya Bhat,India,Referral,2026-08-25,2026-08-25,2026-11-01,68,1,121.48
+10952,Mason Moore,Spain,Organic Search,2026-01-01,2026-10-25,2026-11-01,7,9,3601.52
+10953,Charlotte Sharma,United Kingdom,Paid Social,2026-09-17,2026-09-17,2026-11-01,45,1,137.3
+10954,Riya Williams,Australia,Organic Search,2025-12-01,2026-08-09,2026-11-01,84,6,1726.17
+10955,Kabir Taylor,India,Referral,2025-12-09,2026-10-11,2026-11-01,21,3,390.2
+10956,Ayaan Kapoor,India,Email Marketing,2026-08-22,2026-09-17,2026-11-01,45,3,191.56
+10957,Chloe Kulkarni,Germany,Referral,2026-01-08,2026-07-30,2026-11-01,94,4,1097.44
+10958,Nisha Rao,United Kingdom,Organic Search,2026-03-29,2026-10-10,2026-11-01,22,3,565.96
+10959,Vivaan Williams,India,Paid Social,2025-11-07,2026-08-29,2026-11-01,64,7,1395.93
+10960,Emma Bose,France,Email Marketing,2025-11-17,2026-05-08,2026-11-01,177,5,466.19
+10961,Hannah Williams,India,Email Marketing,2026-05-29,2026-10-26,2026-11-01,6,7,3645.65
+10962,Olivia Nair,United Kingdom,Email Marketing,2025-11-08,2026-10-08,2026-11-01,24,6,1244.77
+10963,Kavya Martin,United Kingdom,Paid Social,2025-12-15,2026-10-07,2026-11-01,25,9,2862.91
+10964,Rohan Anderson,Netherlands,Organic Search,2026-01-25,2026-10-29,2026-11-01,3,12,4881.55
+10965,Meera Taylor,India,Organic Search,2026-04-04,2026-10-16,2026-11-01,16,3,416.96
+10966,Kabir Taylor,Spain,Organic Search,2026-03-30,2026-09-15,2026-11-01,47,2,415.15
+10967,Reyansh Bhat,Canada,Paid Social,2025-11-02,2026-05-10,2026-11-01,175,5,966.73
+10968,Ananya Thomas,Germany,Direct,2026-04-07,2026-10-27,2026-11-01,5,3,378.14
+10969,Ethan Miller,United Kingdom,Organic Search,2025-11-12,2026-10-26,2026-11-01,6,7,3767.23
+10970,Charlotte Joshi,United Kingdom,Referral,2026-09-06,2026-10-21,2026-11-01,11,3,378.77
+10971,Hannah Bose,United Kingdom,Organic Search,2026-09-17,2026-09-17,2026-11-01,45,1,92.28
+10972,Charlotte Wilson,United Kingdom,Referral,2025-12-02,2026-04-27,2026-11-01,188,5,641.12
+10973,Oliver Taylor,Canada,Referral,2026-03-20,2026-09-27,2026-11-01,35,12,6146.3
+10974,Grace Garcia,United Kingdom,Paid Social,2026-09-12,2026-09-18,2026-11-01,44,2,209.03
+10975,Harper Reddy,France,Organic Search,2025-11-09,2026-09-12,2026-11-01,50,5,1466.63
+10976,Mason Anderson,United Kingdom,Organic Search,2026-02-28,2026-10-06,2026-11-01,26,2,471.4
+10977,Noah Jackson,United States,Organic Search,2026-04-12,2026-10-20,2026-11-01,12,2,199.61
+10978,Zoe Smith,India,Email Marketing,2026-08-01,2026-09-10,2026-11-01,52,2,302.52
+10979,Sai Garcia,United Kingdom,Paid Social,2026-08-19,2026-08-19,2026-11-01,74,1,177.21
+10980,Arjun Rao,Canada,Referral,2026-05-19,2026-05-19,2026-11-01,166,3,417.89
+10981,Harper Thomas,Germany,Direct,2026-01-31,2026-02-23,2026-11-01,251,5,667.48
+10982,Myra Harris,Germany,Paid Social,2026-01-29,2026-10-02,2026-11-01,30,3,385.29
+10983,Oliver Williams,United Kingdom,Email Marketing,2025-11-06,2025-12-28,2026-11-01,308,2,142.94
+10984,Aadhya Harris,United Kingdom,Paid Social,2026-08-24,2026-08-24,2026-11-01,69,1,235.5
+10985,Sai Rao,United Kingdom,Email Marketing,2026-01-19,2026-10-03,2026-11-01,29,12,4529.08
+10986,Evelyn Joshi,Netherlands,Email Marketing,2025-12-24,2026-09-24,2026-11-01,38,3,364.76
+10987,Grace Thomas,United Kingdom,Organic Search,2025-11-27,2026-09-29,2026-11-01,33,12,5095.72
+10988,Vikram Martin,Canada,Direct,2026-10-16,2026-10-16,2026-11-01,16,1,29.97
+10989,Vivaan Sharma,United States,Paid Social,2025-11-08,2026-10-05,2026-11-01,27,10,4787.64
+10990,Matthew Brown,United Kingdom,Referral,2026-01-28,2026-10-12,2026-11-01,20,3,287.05
+10991,Arjun Kulkarni,Germany,Organic Search,2026-08-13,2026-10-09,2026-11-01,23,2,268.75
+10992,Pari Kulkarni,India,Paid Social,2026-08-17,2026-10-02,2026-11-01,30,8,3688.73
+10993,Matthew Anderson,India,Paid Social,2026-02-06,2026-09-30,2026-11-01,32,7,3579.47
+10994,Noah Kulkarni,Canada,Direct,2026-04-06,2026-09-11,2026-11-01,51,6,1470.97
+10995,Saanvi Thomas,India,Email Marketing,2025-11-09,2026-06-12,2026-11-01,142,5,646.4
+10996,Chloe Malhotra,France,Referral,2026-02-10,2026-10-19,2026-11-01,13,9,4556.15
+10997,Ananya Lee,United States,Organic Search,2025-11-14,2026-06-15,2026-11-01,139,4,453.74
+10998,Lucas Johnson,United Kingdom,Referral,2025-12-01,2026-10-30,2026-11-01,2,11,4430.97
+10999,Ethan Jackson,United Kingdom,Referral,2026-01-14,2026-08-06,2026-11-01,87,7,986.1
+11000,Amelia Harris,India,Referral,2026-01-20,2026-02-05,2026-11-01,269,2,72.28
+11001,Kabir Garcia,Germany,Organic Search,2026-01-23,2026-09-18,2026-11-01,44,4,1203.68
+11002,Isabella Sen,Germany,Paid Social,2026-01-03,2026-10-01,2026-11-01,31,3,243.98
+11003,Noah Kulkarni,France,Organic Search,2025-12-11,2026-08-29,2026-11-01,64,4,992.17
+11004,Priya Moore,Singapore,Direct,2026-06-15,2026-06-15,2026-11-01,139,1,32.16
+11005,Oliver Malhotra,United States,Email Marketing,2026-04-20,2026-10-09,2026-11-01,23,10,5386.14
+11006,Krishna Patel,United States,Paid Social,2026-01-18,2026-08-11,2026-11-01,82,4,631.72
+11007,Ava Bhat,United Kingdom,Paid Social,2026-04-28,2026-09-14,2026-11-01,48,6,1393.38
+11008,Mason Das,United Kingdom,Organic Search,2025-12-09,2026-03-31,2026-11-01,215,5,957.15
+11009,Meera Deshmukh,India,Organic Search,2026-08-27,2026-09-29,2026-11-01,33,5,1014.68
+11010,Aarav Sharma,United Kingdom,Email Marketing,2026-03-06,2026-10-10,2026-11-01,22,10,4429.65
+11011,Saanvi Kulkarni,United Kingdom,Email Marketing,2026-03-15,2026-03-15,2026-11-01,231,2,18.78
+11012,Ayaan Iyer,Australia,Paid Social,2025-11-27,2026-10-18,2026-11-01,14,11,5456.0
+11013,Logan Rao,United Kingdom,Paid Social,2026-01-01,2026-05-17,2026-11-01,168,5,794.9
+11014,Elijah Miller,Singapore,Organic Search,2026-05-31,2026-05-31,2026-11-01,154,1,39.52
+11015,Myra Bhat,Australia,Paid Social,2026-01-16,2026-09-29,2026-11-01,33,3,574.24
+11016,Riya Mehta,United Kingdom,Referral,2025-11-26,2026-02-28,2026-11-01,246,5,482.55
+11017,Neha Wilson,Canada,Email Marketing,2026-09-30,2026-10-15,2026-11-01,17,2,198.6
+11018,Mason Taylor,India,Direct,2025-12-22,2026-06-21,2026-11-01,133,5,581.34
+11019,Rohan Kapoor,Singapore,Referral,2026-03-23,2026-09-21,2026-11-01,41,5,1067.82
+11020,Hannah Sharma,Netherlands,Organic Search,2026-01-29,2026-10-03,2026-11-01,29,7,3387.82
+11021,Krishna Harris,United Kingdom,Organic Search,2026-05-30,2026-05-30,2026-11-01,155,1,271.5
+11022,Oliver Smith,India,Referral,2026-02-12,2026-09-24,2026-11-01,38,3,413.2
+11023,Noah Joshi,United States,Organic Search,2026-09-19,2026-09-19,2026-11-01,43,1,68.26
+11024,Daniel Jackson,India,Email Marketing,2026-03-28,2026-10-13,2026-11-01,19,7,3332.77
+11025,Nisha Malhotra,United States,Paid Social,2026-10-19,2026-10-19,2026-11-01,13,1,169.37
+11026,Lucas Harris,United Kingdom,Referral,2026-02-10,2026-02-10,2026-11-01,264,2,94.33
+11027,Vihaan Williams,United States,Organic Search,2026-02-02,2026-03-16,2026-11-01,230,2,104.8
+11028,Aditya Wilson,Australia,Direct,2026-09-14,2026-09-16,2026-11-01,46,3,243.37
+11029,Pari Sen,India,Organic Search,2026-05-24,2026-09-19,2026-11-01,43,2,144.92
+11030,Reyansh Sharma,United Kingdom,Direct,2026-07-17,2026-09-20,2026-11-01,42,3,195.25
+11031,Daniel Sharma,United Kingdom,Organic Search,2025-12-23,2026-02-19,2026-11-01,255,4,651.29
+11032,Ishaan Joshi,France,Paid Social,2026-03-02,2026-03-02,2026-11-01,244,1,111.28
+11033,Mason Jackson,Australia,Email Marketing,2025-11-20,2026-04-19,2026-11-01,196,4,545.61
+11034,Charlotte Miller,United Kingdom,Paid Social,2026-01-27,2026-08-28,2026-11-01,65,6,1186.86
+11035,Saanvi Sen,Germany,Organic Search,2026-01-18,2026-03-05,2026-11-01,241,5,542.38
+11036,Oliver Mehta,France,Email Marketing,2026-04-16,2026-10-07,2026-11-01,25,7,3201.73
+11037,Daniel Rao,France,Email Marketing,2026-05-14,2026-05-14,2026-11-01,171,1,228.22
+11038,Ishaan Kapoor,Spain,Email Marketing,2025-12-01,2026-09-11,2026-11-01,51,3,204.84
+11039,Daniel Garcia,Germany,Organic Search,2025-11-29,2026-10-15,2026-11-01,17,7,1270.02
+11040,Chloe Patel,United States,Paid Social,2026-06-03,2026-09-14,2026-11-01,48,2,623.35
+11041,Isabella Smith,United Kingdom,Referral,2025-11-02,2026-10-07,2026-11-01,25,7,3712.25
+11042,Krishna Miller,United States,Paid Social,2026-08-12,2026-10-30,2026-11-01,2,2,239.08
+11043,Diya Jones,United Kingdom,Referral,2026-04-07,2026-10-13,2026-11-01,19,2,247.52
+11044,Saanvi Bose,United Kingdom,Organic Search,2026-06-02,2026-06-02,2026-11-01,152,1,145.0
+11045,Daniel Williams,United Kingdom,Organic Search,2026-07-03,2026-10-31,2026-11-01,1,10,4064.84
+11046,Liam Lee,United Kingdom,Organic Search,2026-05-20,2026-05-20,2026-11-01,165,5,453.39
+11047,Kabir Malhotra,Australia,Email Marketing,2026-08-11,2026-10-11,2026-11-01,21,2,76.75
+11048,Myra Joshi,United Kingdom,Organic Search,2026-05-24,2026-09-08,2026-11-01,54,2,310.29
+11049,Siddharth Jones,Germany,Paid Social,2026-04-16,2026-04-16,2026-11-01,199,2,110.94
+11050,Ava Harris,India,Referral,2025-11-30,2026-10-18,2026-11-01,14,9,4268.36
+11051,Matthew Rao,United Kingdom,Email Marketing,2025-11-09,2026-09-27,2026-11-01,35,9,4127.01
+11052,Aadhya Rao,United States,Organic Search,2025-11-01,2026-09-29,2026-11-01,33,8,4144.93
+11053,Vikram Miller,India,Organic Search,2026-04-01,2026-10-19,2026-11-01,13,11,5007.2
+11054,Arjun Moore,Spain,Email Marketing,2025-12-31,2026-03-02,2026-11-01,244,3,545.11
+11055,Riya Jones,United Kingdom,Email Marketing,2025-11-08,2026-10-27,2026-11-01,5,10,4573.21
+11056,Arjun Clark,United States,Paid Social,2025-11-01,2026-10-25,2026-11-01,7,10,4454.58
+11057,Saanvi Johnson,United Kingdom,Organic Search,2026-06-15,2026-10-02,2026-11-01,30,2,190.28
+11058,Noah Harris,United Kingdom,Email Marketing,2026-06-11,2026-10-11,2026-11-01,21,8,3072.05
+11059,Vikram Thompson,United Kingdom,Organic Search,2025-11-01,2026-04-12,2026-11-01,203,5,342.92
+11060,Kavya Joshi,India,Email Marketing,2025-11-30,2026-10-22,2026-11-01,10,12,5070.0
+11061,Amelia Bhat,United States,Direct,2025-12-02,2026-09-28,2026-11-01,34,11,5375.12
+11062,Evelyn Rao,Netherlands,Email Marketing,2026-04-23,2026-04-23,2026-11-01,192,3,185.94
+11063,Liam Kulkarni,Canada,Paid Social,2025-11-10,2026-10-27,2026-11-01,5,12,5352.31
+11064,Sophia Thomas,Netherlands,Paid Social,2025-11-01,2026-10-14,2026-11-01,18,3,223.42
+11065,Harper Deshmukh,United States,Direct,2026-02-08,2026-05-29,2026-11-01,156,4,715.81
+11066,Myra Thomas,United States,Direct,2025-12-05,2026-03-05,2026-11-01,241,3,191.14
+11067,Ananya Malhotra,Germany,Email Marketing,2026-07-02,2026-09-27,2026-11-01,35,7,1103.38
+11068,Krishna White,United Kingdom,Email Marketing,2026-09-12,2026-10-14,2026-11-01,18,4,872.9
+11069,Priya Kulkarni,India,Organic Search,2026-01-19,2026-09-27,2026-11-01,35,5,1211.41
+11070,Ishaan Verma,India,Organic Search,2026-05-11,2026-09-08,2026-11-01,54,6,1350.71
+11071,Sai White,United Kingdom,Referral,2026-02-22,2026-09-09,2026-11-01,53,2,171.88
+11072,Pari Moore,United Kingdom,Paid Social,2026-04-08,2026-09-26,2026-11-01,36,3,366.46
+11073,Evelyn Davis,United States,Paid Social,2026-04-10,2026-10-12,2026-11-01,20,3,107.14
+11074,Riya Wilson,United Kingdom,Direct,2026-08-03,2026-09-10,2026-11-01,52,2,195.15
+11075,Diya Gupta,Singapore,Paid Social,2026-07-03,2026-10-10,2026-11-01,22,2,219.29
+11076,Arjun Johnson,United Kingdom,Referral,2026-06-26,2026-09-23,2026-11-01,39,2,477.66
+11077,Chloe Taylor,United Kingdom,Email Marketing,2026-02-26,2026-10-03,2026-11-01,29,3,283.3
+11078,Sophia Martin,Spain,Email Marketing,2026-07-28,2026-10-22,2026-11-01,10,9,3911.44
+11079,Mia Deshmukh,United States,Paid Social,2025-11-09,2025-12-29,2026-11-01,307,2,183.54
+11080,Amelia Jackson,United States,Direct,2026-09-03,2026-09-03,2026-11-01,59,1,155.19
+11081,Mia Reddy,Netherlands,Direct,2025-11-27,2026-10-23,2026-11-01,9,8,3537.26
+11082,Diya Brown,Canada,Direct,2026-02-09,2026-06-01,2026-11-01,153,5,694.74
+11083,Ethan Nair,India,Email Marketing,2026-03-07,2026-09-25,2026-11-01,37,7,1784.48
+11084,Diya Thompson,United Kingdom,Organic Search,2026-10-17,2026-10-17,2026-11-01,15,1,74.72
+11085,Sai Thomas,France,Email Marketing,2025-11-22,2026-04-23,2026-11-01,192,4,662.31
+11086,Daniel Martin,United Kingdom,Organic Search,2026-03-29,2026-09-04,2026-11-01,58,4,1198.61
+11087,Aadhya Kapoor,United Kingdom,Organic Search,2026-08-24,2026-08-24,2026-11-01,69,1,135.3
+11088,Vivaan Verma,France,Email Marketing,2025-12-13,2026-01-16,2026-11-01,289,2,205.49
+11089,Ava Bose,United States,Email Marketing,2026-05-09,2026-05-09,2026-11-01,176,1,138.53
+11090,Reyansh Rao,United Kingdom,Paid Social,2026-02-01,2026-02-01,2026-11-01,273,1,43.07
+11091,Pari Jones,India,Organic Search,2026-09-23,2026-09-23,2026-11-01,39,1,37.0
+11092,Charlotte Kulkarni,United States,Email Marketing,2026-04-12,2026-04-12,2026-11-01,203,2,58.26
+11093,Sai Anderson,United Kingdom,Email Marketing,2026-07-31,2026-10-26,2026-11-01,6,2,380.46
+11094,Logan Smith,United Kingdom,Direct,2026-07-22,2026-09-15,2026-11-01,47,2,202.44
+11095,Sophia Jackson,India,Email Marketing,2026-04-03,2026-10-10,2026-11-01,22,9,4550.88
+11096,Liam Thomas,United Kingdom,Paid Social,2026-10-22,2026-10-22,2026-11-01,10,1,137.44
+11097,Amelia Thompson,United Kingdom,Referral,2026-03-11,2026-10-02,2026-11-01,30,7,1426.27
+11098,Saanvi Brown,France,Email Marketing,2025-11-27,2026-10-08,2026-11-01,24,9,4465.6
+11099,Vihaan Jackson,Spain,Paid Social,2026-03-07,2026-05-18,2026-11-01,167,3,324.75
+11100,Harper Martin,United Kingdom,Organic Search,2026-01-05,2026-10-21,2026-11-01,11,12,5493.81
+11101,Ethan Miller,United Kingdom,Paid Social,2026-05-18,2026-08-11,2026-11-01,82,4,769.73
+11102,Nisha Miller,United Kingdom,Referral,2026-03-20,2026-06-14,2026-11-01,140,4,437.56
+11103,Ayaan Miller,France,Organic Search,2026-04-22,2026-10-03,2026-11-01,29,3,300.76
+11104,Elijah Kulkarni,France,Paid Social,2026-10-02,2026-10-02,2026-11-01,30,1,52.12
+11105,Diya Sen,United Kingdom,Email Marketing,2026-10-20,2026-10-20,2026-11-01,12,1,162.15
+11106,Myra Gupta,India,Paid Social,2025-11-05,2026-10-29,2026-11-01,3,12,5383.44
+11107,Zoe Kapoor,United Kingdom,Organic Search,2026-04-20,2026-04-20,2026-11-01,195,1,147.26
+11108,Vikram Martin,United Kingdom,Direct,2025-12-08,2026-10-11,2026-11-01,21,10,5460.44
+11109,Ayaan Sharma,India,Email Marketing,2026-10-18,2026-10-18,2026-11-01,14,1,118.67
+11110,Kabir Davis,India,Direct,2026-02-25,2026-09-07,2026-11-01,55,2,129.31
+11111,Diya Verma,Singapore,Referral,2026-04-21,2026-05-15,2026-11-01,170,4,321.99
+11112,Neha Miller,United Kingdom,Email Marketing,2025-12-19,2025-12-19,2026-11-01,317,1,138.37
+11113,Lucas Taylor,India,Direct,2026-07-29,2026-07-29,2026-11-01,95,2,54.51
+11114,Sophia Harris,India,Organic Search,2025-11-29,2026-08-29,2026-11-01,64,4,1193.96
+11115,Logan Kapoor,United Kingdom,Referral,2026-02-14,2026-05-27,2026-11-01,158,4,265.41
+11116,Amelia Iyer,India,Email Marketing,2025-11-27,2026-10-14,2026-11-01,18,7,1444.39
+11117,Arjun Kulkarni,Australia,Paid Social,2025-11-17,2026-10-19,2026-11-01,13,10,4959.91
+11118,Grace Mehta,India,Referral,2026-10-16,2026-10-16,2026-11-01,16,1,17.27
+11119,Saanvi Jones,India,Organic Search,2026-01-27,2026-09-25,2026-11-01,37,2,183.68
+11120,Mason Malhotra,France,Paid Social,2025-12-14,2026-01-09,2026-11-01,296,2,120.12
+11121,Lucas Iyer,Australia,Paid Social,2026-01-02,2026-06-01,2026-11-01,153,5,510.6
+11122,Neha Patel,Germany,Paid Social,2026-05-11,2026-10-24,2026-11-01,8,2,160.15
+11123,Evelyn Deshmukh,United Kingdom,Direct,2026-01-08,2026-01-08,2026-11-01,297,1,193.32
+11124,Ethan Kulkarni,India,Organic Search,2025-12-26,2026-10-13,2026-11-01,19,4,861.15
+11125,Ava Wilson,United Kingdom,Paid Social,2026-08-29,2026-09-24,2026-11-01,38,2,85.89
+11126,Isabella Garcia,United Kingdom,Organic Search,2025-12-25,2026-02-27,2026-11-01,247,3,611.0
+11127,Neha Kapoor,United Kingdom,Email Marketing,2026-04-03,2026-04-03,2026-11-01,212,1,169.07
+11128,Krishna Iyer,United Kingdom,Organic Search,2026-06-07,2026-08-25,2026-11-01,68,7,1494.28
+11129,Hannah Rao,United Kingdom,Paid Social,2026-01-10,2026-05-15,2026-11-01,170,4,354.65
+11130,Priya Martin,France,Organic Search,2026-07-23,2026-07-23,2026-11-01,101,3,486.26
+11131,Aditya Moore,Singapore,Direct,2025-12-18,2026-09-22,2026-11-01,40,6,1221.16
+11132,Sai Patel,United Kingdom,Organic Search,2025-11-21,2026-09-02,2026-11-01,60,4,854.28
+11133,Reyansh Thompson,United Kingdom,Paid Social,2025-11-20,2026-10-11,2026-11-01,21,8,2798.55
+11134,Arjun Miller,United Kingdom,Paid Social,2026-09-12,2026-10-25,2026-11-01,7,2,217.87
+11135,Vihaan Mehta,Spain,Organic Search,2026-09-09,2026-09-20,2026-11-01,42,7,1406.74
+11136,Ethan White,United Kingdom,Organic Search,2025-11-01,2026-10-12,2026-11-01,20,8,3110.94
+11137,Kabir Patel,United Kingdom,Paid Social,2026-08-16,2026-10-11,2026-11-01,21,4,746.95
+11138,Isabella Jones,India,Email Marketing,2026-09-30,2026-09-30,2026-11-01,32,1,192.5
+11139,Ananya Iyer,India,Organic Search,2025-12-30,2026-10-12,2026-11-01,20,3,260.75
+11140,Diya Mehta,Singapore,Direct,2025-12-29,2026-03-03,2026-11-01,243,3,382.72
+11141,Rohan Das,India,Organic Search,2026-06-02,2026-06-15,2026-11-01,139,3,457.4
+11142,Kavya Sharma,United Kingdom,Organic Search,2026-01-21,2026-10-04,2026-11-01,28,6,1492.02
+11143,Zoe Davis,United Kingdom,Organic Search,2026-02-23,2026-09-06,2026-11-01,56,3,302.63
+11144,Amelia Smith,Netherlands,Organic Search,2026-06-13,2026-09-07,2026-11-01,55,2,161.1
+11145,Pari Anderson,United Kingdom,Paid Social,2026-03-16,2026-08-27,2026-11-01,66,7,1775.61
+11146,Ayaan Garcia,Germany,Organic Search,2026-01-28,2026-09-28,2026-11-01,34,2,194.12
+11147,Vikram Gupta,Canada,Organic Search,2025-12-07,2025-12-30,2026-11-01,306,2,245.04
+11148,Emma Joshi,United Kingdom,Paid Social,2025-11-16,2026-10-19,2026-11-01,13,7,4209.57
+11149,Siddharth Reddy,United States,Organic Search,2026-08-28,2026-08-28,2026-11-01,65,5,1024.42
+11150,Ishaan Garcia,Canada,Referral,2025-11-06,2026-03-08,2026-11-01,238,2,170.93
+11151,Myra Bose,France,Email Marketing,2025-12-17,2026-06-04,2026-11-01,150,4,542.62
+11152,Lucas Martin,India,Paid Social,2026-09-17,2026-09-17,2026-11-01,45,1,135.52
+11153,Daniel Martin,Germany,Organic Search,2025-12-02,2026-10-11,2026-11-01,21,5,1025.69
+11154,Nisha Martin,Netherlands,Paid Social,2025-11-11,2026-05-11,2026-11-01,174,4,248.48
+11155,Aditya Deshmukh,India,Referral,2025-12-25,2026-01-12,2026-11-01,293,2,232.73
+11156,Reyansh Lee,India,Organic Search,2026-07-11,2026-08-06,2026-11-01,87,5,1589.03
+11157,Mia Joshi,United Kingdom,Paid Social,2025-11-16,2026-02-22,2026-11-01,252,5,674.6
+11158,Amelia Miller,France,Paid Social,2026-07-29,2026-07-29,2026-11-01,95,2,79.39
+11159,Lucas Davis,Netherlands,Referral,2026-01-04,2026-09-17,2026-11-01,45,7,1410.62
+11160,Saanvi Johnson,India,Referral,2026-08-04,2026-09-26,2026-11-01,36,6,1523.19
+11161,Lucas Sen,France,Organic Search,2026-07-02,2026-10-17,2026-11-01,15,2,385.88
+11162,Olivia Kapoor,United States,Organic Search,2026-01-06,2026-03-21,2026-11-01,225,2,197.46
+11163,Harper Thompson,Canada,Organic Search,2026-02-06,2026-03-23,2026-11-01,223,5,440.85
+11164,Nisha Garcia,India,Organic Search,2025-11-22,2025-12-17,2026-11-01,319,2,154.76
+11165,Arjun Verma,India,Email Marketing,2025-11-11,2026-10-08,2026-11-01,24,11,4646.92
+11166,Emma Patel,India,Paid Social,2025-11-14,2026-10-13,2026-11-01,19,10,5489.89
+11167,Kavya Smith,United States,Organic Search,2025-11-27,2026-10-18,2026-11-01,14,11,6216.95
+11168,Logan Rao,India,Email Marketing,2026-07-11,2026-08-20,2026-11-01,73,6,965.69
+11169,Ayaan Patel,United Kingdom,Organic Search,2026-09-10,2026-09-10,2026-11-01,52,1,269.08
+11170,Daniel Thomas,United Kingdom,Organic Search,2026-04-07,2026-04-07,2026-11-01,208,2,148.79
+11171,Ananya Williams,Germany,Email Marketing,2025-12-22,2026-09-06,2026-11-01,56,6,1585.02
+11172,Charlotte Taylor,United Kingdom,Email Marketing,2026-09-10,2026-09-10,2026-11-01,52,1,79.2
+11173,Noah Thomas,United Kingdom,Direct,2026-01-06,2026-09-09,2026-11-01,53,5,1128.43
+11174,Arjun Sen,United States,Direct,2026-08-29,2026-08-29,2026-11-01,64,1,28.75
+11175,Lucas Taylor,United Kingdom,Referral,2026-06-21,2026-09-01,2026-11-01,61,4,647.44
+11176,Daniel Jackson,United States,Organic Search,2026-03-26,2026-03-26,2026-11-01,220,1,163.12
+11177,Hannah Moore,Australia,Organic Search,2025-11-05,2026-04-12,2026-11-01,203,5,477.63
+11178,Lucas Thompson,United States,Direct,2026-07-30,2026-07-30,2026-11-01,94,4,558.07
+11179,Liam Jones,Singapore,Organic Search,2026-02-26,2026-02-26,2026-11-01,248,1,145.04
+11180,Mason Kulkarni,United States,Direct,2025-11-13,2026-09-26,2026-11-01,36,12,4170.84
+11181,Sophia White,Germany,Paid Social,2025-11-05,2025-11-30,2026-11-01,336,2,56.76
+11182,Mason Mehta,United Kingdom,Paid Social,2025-11-04,2026-10-04,2026-11-01,28,9,3265.53
+11183,Vihaan Bhat,France,Referral,2025-11-24,2026-04-21,2026-11-01,194,3,320.97
+11184,Nisha Sharma,United Kingdom,Paid Social,2025-12-23,2026-10-14,2026-11-01,18,5,824.63
+11185,Mason Wilson,United Kingdom,Organic Search,2025-11-17,2026-05-09,2026-11-01,176,5,1049.79
+11186,Charlotte Clark,India,Organic Search,2025-12-21,2026-04-02,2026-11-01,213,3,448.93
+11187,Lucas Anderson,India,Paid Social,2026-01-13,2026-01-20,2026-11-01,285,2,108.09
+11188,Olivia Patel,Canada,Organic Search,2025-11-04,2026-02-15,2026-11-01,259,4,341.92
+11189,Mia Davis,United Kingdom,Paid Social,2025-11-01,2026-09-12,2026-11-01,50,7,1979.61
+11190,Saanvi Anderson,India,Email Marketing,2026-05-09,2026-10-18,2026-11-01,14,9,4425.2
+11191,Vivaan Joshi,United Kingdom,Paid Social,2025-11-30,2026-02-28,2026-11-01,246,4,834.14
+11192,Ethan Martin,Spain,Email Marketing,2025-12-12,2025-12-26,2026-11-01,310,2,211.79
+11193,Pari Das,United Kingdom,Referral,2026-01-03,2026-06-17,2026-11-01,137,3,415.03
+11194,Logan Brown,Singapore,Email Marketing,2025-12-11,2026-09-28,2026-11-01,34,6,1376.26
+11195,Mia Malhotra,United States,Organic Search,2026-06-08,2026-09-30,2026-11-01,32,3,184.0
+11196,Charlotte Brown,Canada,Referral,2025-12-03,2026-10-04,2026-11-01,28,6,1535.25
+11197,Isabella Reddy,United Kingdom,Organic Search,2026-07-27,2026-07-27,2026-11-01,97,2,172.87
+11198,Lucas Iyer,United States,Paid Social,2026-09-16,2026-09-16,2026-11-01,46,1,175.7
+11199,Ava Deshmukh,United Kingdom,Paid Social,2026-07-12,2026-10-02,2026-11-01,30,10,5023.64
+11200,Sai Reddy,United Kingdom,Organic Search,2026-06-02,2026-07-28,2026-11-01,96,4,852.56

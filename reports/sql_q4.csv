@@ -1,0 +1,1201 @@
+CustomerID,CustomerName,Country,AcquisitionChannel,Recency,Frequency,Monetary,R_Score,F_Score,M_Score,RFM_Code,RFM_Total,Segment
+10001,Arjun Clark,India,Referral,325,1,111.78,1,1,1,111,3,Hibernating / One-Time
+10002,Charlotte Kapoor,Singapore,Referral,39,2,158.7,4,1,2,412,7,Potential Loyalists
+10003,Amelia Clark,United Kingdom,Paid Social,311,2,88.76,1,1,1,111,3,Hibernating / One-Time
+10004,Meera Gupta,France,Referral,8,2,516.7,5,1,3,513,9,Potential Loyalists
+10005,Logan Miller,United Kingdom,Paid Social,33,12,5208.94,4,5,5,455,14,Champions
+10006,Vihaan Bhat,Germany,Referral,216,1,102.92,1,1,1,111,3,Hibernating / One-Time
+10007,Amelia Brown,Singapore,Direct,211,4,385.07,1,3,3,133,7,At Risk
+10008,Daniel Harris,India,Organic Search,46,1,36.44,3,1,1,311,5,Needs Attention
+10009,Logan Mehta,France,Referral,36,2,187.41,4,1,2,412,7,Potential Loyalists
+10010,Siddharth Garcia,India,Paid Social,36,1,180.42,4,1,2,412,7,Potential Loyalists
+10011,Matthew Kapoor,United Kingdom,Paid Social,33,3,241.27,4,2,2,422,8,Potential Loyalists
+10012,Diya Thomas,India,Referral,29,8,3674.55,4,5,5,455,14,Champions
+10013,Sophia Thompson,United Kingdom,Referral,244,2,40.26,1,1,1,111,3,Hibernating / One-Time
+10014,Grace Deshmukh,United Kingdom,Email Marketing,219,5,693.4,1,4,4,144,9,At Risk
+10015,Sophia Mehta,United Kingdom,Organic Search,22,2,224.4,5,1,2,512,8,Potential Loyalists
+10016,Matthew Clark,France,Referral,152,5,466.49,2,4,3,243,9,At Risk
+10017,Logan Davis,Germany,Organic Search,220,5,846.65,1,4,4,144,9,At Risk
+10018,Sai Miller,India,Email Marketing,20,3,210.02,5,2,2,522,9,Potential Loyalists
+10019,Vihaan Clark,Germany,Paid Social,3,2,291.47,5,1,3,513,9,Potential Loyalists
+10020,Logan Kulkarni,United Kingdom,Paid Social,46,6,1908.04,3,4,5,345,12,Loyal Customers
+10021,Vikram Iyer,India,Referral,21,3,260.15,5,2,2,522,9,Potential Loyalists
+10022,Diya Deshmukh,United Kingdom,Organic Search,28,1,34.8,4,1,1,411,6,Potential Loyalists
+10023,Noah Lee,Germany,Referral,49,2,278.92,3,1,3,313,7,Needs Attention
+10024,Mia Garcia,United States,Organic Search,51,2,326.93,3,1,3,313,7,Needs Attention
+10025,Kavya Sharma,United Kingdom,Email Marketing,26,11,5127.23,4,5,5,455,14,Champions
+10026,Elijah White,India,Organic Search,323,2,167.72,1,1,2,112,4,Hibernating / One-Time
+10027,Lucas Thompson,India,Paid Social,253,1,195.94,1,1,2,112,4,Hibernating / One-Time
+10028,Pari Lee,India,Organic Search,31,9,4677.49,4,5,5,455,14,Champions
+10029,Riya Nair,Spain,Direct,134,4,520.89,2,3,3,233,8,At Risk
+10030,Charlotte Davis,Spain,Referral,16,10,5266.8,5,5,5,555,15,Champions
+10031,Aadhya White,India,Organic Search,19,1,156.56,5,1,2,512,8,Potential Loyalists
+10032,Arjun Miller,India,Organic Search,8,3,348.44,5,2,3,523,10,Potential Loyalists
+10033,Harper Johnson,Germany,Organic Search,183,4,581.57,2,3,3,233,8,At Risk
+10034,Zoe Sharma,France,Paid Social,216,5,435.54,1,4,3,143,8,At Risk
+10035,Pari Jackson,Germany,Email Marketing,70,1,102.32,3,1,1,311,5,Needs Attention
+10036,Arjun Harris,United Kingdom,Paid Social,36,1,22.84,4,1,1,411,6,Potential Loyalists
+10037,Ishaan Williams,United Kingdom,Organic Search,319,2,225.58,1,1,2,112,4,Hibernating / One-Time
+10038,Olivia Kulkarni,Canada,Email Marketing,270,1,307.28,1,1,3,113,5,Hibernating / One-Time
+10039,Oliver Brown,Germany,Organic Search,304,1,119.99,1,1,1,111,3,Hibernating / One-Time
+10040,Priya Garcia,United States,Organic Search,277,2,276.87,1,1,3,113,5,Hibernating / One-Time
+10041,Aadhya Wilson,India,Direct,15,3,252.97,5,2,2,522,9,Potential Loyalists
+10042,Emma Anderson,United Kingdom,Paid Social,32,1,28.96,4,1,1,411,6,Potential Loyalists
+10043,Logan Taylor,India,Organic Search,220,5,481.33,1,4,3,143,8,At Risk
+10044,Chloe Sharma,United Kingdom,Paid Social,19,2,241.13,5,1,2,512,8,Potential Loyalists
+10045,Pari Nair,France,Organic Search,309,2,52.4,1,1,1,111,3,Hibernating / One-Time
+10046,Isabella White,United States,Organic Search,38,3,146.21,4,2,2,422,8,Potential Loyalists
+10047,Ava Malhotra,United Kingdom,Organic Search,21,12,4873.94,5,5,5,555,15,Champions
+10048,Logan Anderson,Netherlands,Referral,18,3,144.75,5,2,2,522,9,Potential Loyalists
+10049,Siddharth Williams,Spain,Organic Search,246,2,98.72,1,1,1,111,3,Hibernating / One-Time
+10050,Mason Malhotra,Canada,Organic Search,177,5,822.68,2,4,4,244,10,At Risk
+10051,Ethan Verma,India,Direct,35,8,3832.65,4,5,5,455,14,Champions
+10052,Rohan Reddy,Australia,Direct,37,6,1474.35,4,4,4,444,12,Champions
+10053,Sai Taylor,United Kingdom,Referral,258,5,796.39,1,4,4,144,9,At Risk
+10054,Mia Garcia,United Kingdom,Referral,16,3,279.48,5,2,3,523,10,Potential Loyalists
+10055,Meera Joshi,Canada,Organic Search,24,2,175.66,4,1,2,412,7,Potential Loyalists
+10056,Reyansh Patel,United Kingdom,Organic Search,195,3,551.91,2,2,3,223,7,Hibernating / One-Time
+10057,Meera Moore,Australia,Organic Search,36,6,1556.19,4,4,5,445,13,Champions
+10058,Pari Das,Singapore,Paid Social,67,4,510.09,3,3,3,333,9,Loyal Customers
+10059,Noah Mehta,United Kingdom,Organic Search,28,5,1636.71,4,4,5,445,13,Champions
+10060,Reyansh Sharma,United Kingdom,Paid Social,62,1,116.76,3,1,1,311,5,Needs Attention
+10061,Neha Thompson,Germany,Organic Search,42,1,203.66,3,1,2,312,6,Needs Attention
+10062,Grace Sharma,United States,Organic Search,34,7,2109.24,4,4,5,445,13,Champions
+10063,Noah Nair,Canada,Paid Social,72,5,388.87,3,4,3,343,10,Loyal Customers
+10064,Pari Mehta,France,Direct,42,2,400.75,3,1,3,313,7,Needs Attention
+10065,Ethan Smith,Canada,Organic Search,72,6,1236.83,3,4,4,344,11,Loyal Customers
+10066,Logan Mehta,United Kingdom,Organic Search,256,1,135.55,1,1,2,112,4,Hibernating / One-Time
+10067,Evelyn Garcia,Spain,Email Marketing,306,1,183.35,1,1,2,112,4,Hibernating / One-Time
+10068,Neha Harris,India,Referral,134,4,444.42,2,3,3,233,8,At Risk
+10069,Zoe Sharma,United Kingdom,Referral,329,2,113.09,1,1,1,111,3,Hibernating / One-Time
+10070,Matthew Davis,India,Email Marketing,1,9,4729.81,5,5,5,555,15,Champions
+10071,Neha Bhat,Germany,Paid Social,219,4,695.86,1,3,4,134,8,At Risk
+10072,Meera Bose,France,Referral,23,8,4040.83,4,5,5,455,14,Champions
+10073,Aadhya Davis,United Kingdom,Organic Search,9,3,436.39,5,2,3,523,10,Potential Loyalists
+10074,Evelyn Deshmukh,United Kingdom,Organic Search,83,5,1341.11,2,4,4,244,10,At Risk
+10075,Elijah Moore,United Kingdom,Referral,29,7,3040.59,4,4,5,445,13,Champions
+10076,Pari Bose,Canada,Organic Search,22,3,258.67,5,2,2,522,9,Potential Loyalists
+10077,Ayaan Smith,United Kingdom,Organic Search,53,7,1732.87,3,5,5,355,13,Loyal Customers
+10078,Vivaan Thompson,United Kingdom,Organic Search,58,5,1119.84,3,4,4,344,11,Loyal Customers
+10079,Noah Moore,France,Paid Social,179,1,17.72,2,1,1,211,4,Hibernating / One-Time
+10080,Pari Das,Australia,Referral,33,4,1286.79,4,3,4,434,11,Loyal Customers
+10081,Ethan Verma,United Kingdom,Organic Search,333,2,106.29,1,1,1,111,3,Hibernating / One-Time
+10082,Myra Martin,India,Organic Search,280,1,166.32,1,1,2,112,4,Hibernating / One-Time
+10083,Aarav Jones,India,Organic Search,249,4,360.23,1,3,3,133,7,At Risk
+10084,Chloe Nair,Canada,Organic Search,33,11,5032.69,4,5,5,455,14,Champions
+10085,Chloe Bhat,Canada,Direct,164,3,384.09,2,2,3,223,7,Hibernating / One-Time
+10086,Grace Moore,France,Referral,175,5,699.33,2,4,4,244,10,At Risk
+10087,Harper Mehta,India,Paid Social,78,3,286.03,3,2,3,323,8,Needs Attention
+10088,Zoe Deshmukh,India,Email Marketing,37,3,232.89,4,3,2,432,9,Loyal Customers
+10089,Myra Smith,United Kingdom,Paid Social,322,2,126.52,1,1,2,112,4,Hibernating / One-Time
+10090,Liam Moore,India,Paid Social,4,9,4329.42,5,5,5,555,15,Champions
+10091,Harper Williams,India,Email Marketing,40,4,1340.36,4,3,4,434,11,Loyal Customers
+10092,Saanvi Kulkarni,Canada,Paid Social,28,10,5106.77,4,5,5,455,14,Champions
+10093,Daniel Williams,India,Referral,163,5,929.56,2,4,4,244,10,At Risk
+10094,Isabella Kapoor,India,Email Marketing,136,4,440.88,2,3,3,233,8,At Risk
+10095,Vihaan Smith,United States,Organic Search,38,7,1702.17,4,5,5,455,14,Champions
+10096,Charlotte Taylor,United Kingdom,Email Marketing,183,5,505.38,2,4,3,243,9,At Risk
+10097,Sophia Reddy,United States,Organic Search,92,4,1306.18,2,3,4,234,9,At Risk
+10098,Neha White,Spain,Referral,5,3,478.3,5,3,3,533,11,Loyal Customers
+10099,Liam Moore,United States,Referral,113,1,48.12,2,1,1,211,4,Hibernating / One-Time
+10100,Priya Reddy,Germany,Organic Search,321,2,138.75,1,1,2,112,4,Hibernating / One-Time
+10101,Ethan Jackson,United Kingdom,Email Marketing,80,5,1385.63,2,4,4,244,10,At Risk
+10102,Emma Wilson,India,Referral,261,1,102.76,1,1,1,111,3,Hibernating / One-Time
+10103,Neha Kulkarni,India,Email Marketing,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10104,Neha Bhat,United Kingdom,Organic Search,255,3,239.35,1,3,2,132,6,At Risk
+10105,Lucas Martin,India,Referral,144,4,430.25,2,3,3,233,8,At Risk
+10106,Mia White,Australia,Referral,74,4,940.28,3,3,4,334,10,Loyal Customers
+10107,Sophia Smith,India,Organic Search,140,4,333.63,2,3,3,233,8,At Risk
+10108,Ayaan Sen,Canada,Paid Social,263,1,413.49,1,1,3,113,5,Hibernating / One-Time
+10109,Harper Jones,United States,Paid Social,86,4,746.18,2,3,4,234,9,At Risk
+10110,Neha Brown,India,Paid Social,22,6,1567.31,5,4,5,545,14,Champions
+10111,Isabella Das,France,Direct,241,2,100.21,1,1,1,111,3,Hibernating / One-Time
+10112,Sai Smith,Germany,Organic Search,36,3,344.03,4,3,3,433,10,Loyal Customers
+10113,Elijah Moore,France,Organic Search,39,7,1398.11,4,5,4,454,13,Champions
+10114,Oliver White,United Kingdom,Paid Social,18,7,3924.61,5,5,5,555,15,Champions
+10115,Pari Miller,United Kingdom,Direct,8,10,4046.56,5,5,5,555,15,Champions
+10116,Matthew Anderson,Singapore,Referral,238,2,130.35,1,1,2,112,4,Hibernating / One-Time
+10117,Charlotte Smith,Netherlands,Organic Search,168,3,325.47,2,3,3,233,8,At Risk
+10118,Vikram Sharma,France,Organic Search,41,7,2192.52,3,5,5,355,13,Loyal Customers
+10119,Charlotte Malhotra,United Kingdom,Organic Search,320,1,64.64,1,1,1,111,3,Hibernating / One-Time
+10120,Ayaan Bhat,United Kingdom,Direct,193,1,73.29,2,1,1,211,4,Hibernating / One-Time
+10121,Saanvi Martin,United Kingdom,Organic Search,24,3,210.78,4,3,2,432,9,Loyal Customers
+10122,Aditya Deshmukh,United States,Organic Search,36,1,72.94,4,1,1,411,6,Potential Loyalists
+10123,Saanvi Bhat,United Kingdom,Referral,77,6,1426.96,3,4,4,344,11,Loyal Customers
+10124,Neha Nair,France,Referral,12,8,3270.3,5,5,5,555,15,Champions
+10125,Oliver Verma,United Kingdom,Organic Search,27,2,294.59,4,1,3,413,8,Potential Loyalists
+10126,Mason Anderson,Germany,Referral,49,2,68.64,3,2,1,321,6,Needs Attention
+10127,Oliver Mehta,United States,Organic Search,51,2,160.45,3,2,2,322,7,Needs Attention
+10128,Aadhya Reddy,Singapore,Email Marketing,26,8,3363.1,4,5,5,455,14,Champions
+10129,Mason Patel,Germany,Organic Search,25,11,5634.6,4,5,5,455,14,Champions
+10130,Rohan Davis,United Kingdom,Organic Search,25,7,1693.9,4,5,5,455,14,Champions
+10131,Daniel Gupta,Singapore,Paid Social,16,12,4733.04,5,5,5,555,15,Champions
+10132,Matthew Joshi,Germany,Organic Search,51,4,759.38,3,3,4,334,10,Loyal Customers
+10133,Myra Bose,United Kingdom,Email Marketing,26,6,1630.4,4,4,5,445,13,Champions
+10134,Charlotte Joshi,Spain,Organic Search,203,3,523.95,1,3,3,133,7,At Risk
+10135,Elijah Taylor,India,Paid Social,48,1,98.31,3,1,1,311,5,Needs Attention
+10136,Sai Sen,United Kingdom,Organic Search,34,11,6051.03,4,5,5,455,14,Champions
+10137,Ava Miller,Germany,Email Marketing,16,6,1437.33,5,4,4,544,13,Champions
+10138,Liam Mehta,United Kingdom,Email Marketing,70,5,1679.74,3,4,5,345,12,Loyal Customers
+10139,Ava Williams,United Kingdom,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10140,Elijah Mehta,Germany,Email Marketing,23,2,285.91,4,2,3,423,9,Potential Loyalists
+10141,Olivia Thompson,France,Email Marketing,50,6,1115.68,3,4,4,344,11,Loyal Customers
+10142,Pari Joshi,Germany,Paid Social,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10143,Ethan Jackson,India,Paid Social,18,10,4717.12,5,5,5,555,15,Champions
+10144,Harper Thomas,Canada,Paid Social,23,9,2922.08,4,5,5,455,14,Champions
+10145,Harper Taylor,United States,Organic Search,45,2,297.96,3,2,3,323,8,Needs Attention
+10146,Chloe Jones,United Kingdom,Organic Search,25,5,1035.14,4,4,4,444,12,Champions
+10147,Hannah Deshmukh,United Kingdom,Organic Search,42,6,1044.64,3,4,4,344,11,Loyal Customers
+10148,Kavya Wilson,United Kingdom,Referral,18,12,5083.16,5,5,5,555,15,Champions
+10149,Kabir Sharma,Netherlands,Referral,210,3,278.44,1,3,3,133,7,At Risk
+10150,Meera Thompson,Germany,Organic Search,216,5,483.77,1,4,3,143,8,At Risk
+10151,Mason Brown,Spain,Direct,51,7,2291.74,3,5,5,355,13,Loyal Customers
+10152,Daniel Miller,France,Email Marketing,54,2,227.99,3,2,2,322,7,Needs Attention
+10153,Evelyn Jones,France,Organic Search,30,1,30.46,4,1,1,411,6,Potential Loyalists
+10154,Ananya Harris,United Kingdom,Organic Search,1,7,3381.47,5,5,5,555,15,Champions
+10155,Liam Deshmukh,Singapore,Paid Social,26,7,3088.7,4,5,5,455,14,Champions
+10156,Chloe Kulkarni,United Kingdom,Paid Social,55,1,48.12,3,1,1,311,5,Needs Attention
+10157,Zoe Jones,United Kingdom,Referral,18,2,260.66,5,2,2,522,9,Potential Loyalists
+10158,Noah Wilson,United Kingdom,Organic Search,59,4,569.57,3,3,3,333,9,Loyal Customers
+10159,Myra Malhotra,United Kingdom,Organic Search,227,2,205.44,1,2,2,122,5,Hibernating / One-Time
+10160,Saanvi Kapoor,Germany,Paid Social,301,2,79.18,1,2,1,121,4,Hibernating / One-Time
+10161,Aarav Reddy,United Kingdom,Referral,190,3,255.5,2,3,2,232,7,At Risk
+10162,Sophia Thomas,France,Referral,278,2,118.05,1,2,1,121,4,Hibernating / One-Time
+10163,Ava Patel,India,Paid Social,163,1,114.29,2,1,1,211,4,Hibernating / One-Time
+10164,Kavya Bose,India,Referral,199,3,730.23,2,3,4,234,9,At Risk
+10165,Charlotte Bhat,India,Direct,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10166,Olivia Nair,India,Paid Social,194,4,459.22,2,3,3,233,8,At Risk
+10167,Zoe Anderson,United Kingdom,Paid Social,47,2,103.12,3,2,1,321,6,Needs Attention
+10168,Kabir Jackson,United Kingdom,Paid Social,5,7,2557.95,5,5,5,555,15,Champions
+10169,Pari Kapoor,United Kingdom,Direct,16,1,163.36,5,1,2,512,8,Potential Loyalists
+10170,Oliver Garcia,Germany,Organic Search,174,3,513.86,2,3,3,233,8,At Risk
+10171,Liam Smith,France,Email Marketing,329,2,67.51,1,2,1,121,4,Hibernating / One-Time
+10172,Vikram Kulkarni,India,Referral,7,11,5646.52,5,5,5,555,15,Champions
+10173,Isabella Malhotra,United States,Direct,46,6,1408.51,3,4,4,344,11,Loyal Customers
+10174,Matthew Davis,United Kingdom,Email Marketing,65,1,229.46,3,1,2,312,6,Needs Attention
+10175,Grace Miller,Germany,Email Marketing,70,4,710.14,3,3,4,334,10,Loyal Customers
+10176,Siddharth Nair,United Kingdom,Email Marketing,61,5,838.59,3,4,4,344,11,Loyal Customers
+10177,Siddharth Harris,India,Organic Search,63,6,1413.56,3,4,4,344,11,Loyal Customers
+10178,Aditya Taylor,India,Direct,40,3,308.49,4,3,3,433,10,Loyal Customers
+10179,Zoe Davis,Singapore,Paid Social,25,12,3994.9,4,5,5,455,14,Champions
+10180,Matthew Martin,Germany,Referral,94,5,1219.59,2,4,4,244,10,At Risk
+10181,Aadhya Bose,Netherlands,Organic Search,80,6,1226.13,2,4,4,244,10,At Risk
+10182,Meera Sen,United Kingdom,Email Marketing,38,3,290.69,4,3,3,433,10,Loyal Customers
+10183,Daniel White,United States,Referral,29,7,2030.59,4,5,5,455,14,Champions
+10184,Harper Jones,United Kingdom,Organic Search,41,2,259.52,3,2,2,322,7,Needs Attention
+10185,Sai Jackson,Netherlands,Organic Search,32,8,4319.08,4,5,5,455,14,Champions
+10186,Mason Joshi,United Kingdom,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10187,Charlotte Malhotra,France,Organic Search,26,6,1051.93,4,4,4,444,12,Champions
+10188,Zoe Taylor,Netherlands,Organic Search,169,1,34.34,2,1,1,211,4,Hibernating / One-Time
+10189,Amelia Moore,India,Organic Search,145,3,398.92,2,3,3,233,8,At Risk
+10190,Rohan Bhat,United Kingdom,Paid Social,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10191,Oliver White,United States,Direct,10,12,5462.91,5,5,5,555,15,Champions
+10192,Saanvi Clark,United Kingdom,Email Marketing,197,1,132.88,2,1,2,212,5,Hibernating / One-Time
+10193,Ishaan Das,France,Email Marketing,9,9,4793.14,5,5,5,555,15,Champions
+10194,Nisha Wilson,India,Organic Search,55,2,251.83,3,2,2,322,7,Needs Attention
+10195,Sai Brown,United Kingdom,Organic Search,65,7,2217.54,3,5,5,355,13,Loyal Customers
+10196,Aarav Johnson,Germany,Paid Social,146,5,721.56,2,4,4,244,10,At Risk
+10197,Oliver Garcia,Spain,Referral,8,7,4283.71,5,5,5,555,15,Champions
+10198,Logan Das,Australia,Organic Search,311,2,169.94,1,2,2,122,5,Hibernating / One-Time
+10199,Emma Williams,Canada,Paid Social,49,7,1338.64,3,5,4,354,12,Loyal Customers
+10200,Evelyn Iyer,France,Organic Search,32,2,170.73,4,2,2,422,8,Potential Loyalists
+10201,Zoe Joshi,United Kingdom,Organic Search,73,5,899.37,3,4,4,344,11,Loyal Customers
+10202,Hannah Sharma,Germany,Referral,242,1,125.64,1,1,1,111,3,Hibernating / One-Time
+10203,Olivia Clark,India,Paid Social,95,1,73.52,2,1,1,211,4,Hibernating / One-Time
+10204,Vikram Moore,United States,Direct,35,11,3884.43,4,5,5,455,14,Champions
+10205,Aadhya Clark,United Kingdom,Email Marketing,146,3,733.27,2,3,4,234,9,At Risk
+10206,Sai Miller,Spain,Paid Social,64,1,111.99,3,1,1,311,5,Needs Attention
+10207,Neha Miller,United Kingdom,Direct,52,4,1021.82,3,3,4,334,10,Loyal Customers
+10208,Sai Johnson,United Kingdom,Organic Search,92,5,1142.15,2,4,4,244,10,At Risk
+10209,Vikram Davis,India,Organic Search,30,3,296.22,4,3,3,433,10,Loyal Customers
+10210,Aditya Bhat,India,Organic Search,153,5,572.62,2,4,3,243,9,At Risk
+10211,Rohan Thompson,United Kingdom,Organic Search,52,1,33.58,3,1,1,311,5,Needs Attention
+10212,Nisha Iyer,United Kingdom,Organic Search,54,6,1373.54,3,4,4,344,11,Loyal Customers
+10213,Liam Bhat,United Kingdom,Paid Social,211,3,265.79,1,3,2,132,6,At Risk
+10214,Lucas Verma,India,Referral,86,7,1128.01,2,5,4,254,11,At Risk
+10215,Elijah Deshmukh,United Kingdom,Paid Social,199,3,387.46,2,3,3,233,8,At Risk
+10216,Myra Malhotra,France,Organic Search,302,1,109.11,1,1,1,111,3,Hibernating / One-Time
+10217,Evelyn Williams,Canada,Organic Search,244,5,724.73,1,4,4,144,9,At Risk
+10218,Elijah Bhat,United Kingdom,Organic Search,183,4,824.52,2,3,4,234,9,At Risk
+10219,Pari Mehta,Canada,Organic Search,18,10,3414.09,5,5,5,555,15,Champions
+10220,Ishaan Deshmukh,United Kingdom,Email Marketing,21,3,269.19,5,3,2,532,10,Loyal Customers
+10221,Elijah Joshi,Germany,Email Marketing,239,5,448.11,1,4,3,143,8,At Risk
+10222,Zoe Wilson,Netherlands,Email Marketing,11,1,98.91,5,1,1,511,7,Potential Loyalists
+10223,Oliver Gupta,United States,Referral,178,4,474.46,2,3,3,233,8,At Risk
+10224,Myra Joshi,India,Email Marketing,79,7,2473.89,2,5,5,255,12,At Risk
+10225,Kabir Das,India,Referral,233,2,299.6,1,2,3,123,6,Hibernating / One-Time
+10226,Pari Anderson,Germany,Organic Search,42,5,1076.99,3,4,4,344,11,Loyal Customers
+10227,Mason Garcia,United Kingdom,Organic Search,7,3,395.78,5,3,3,533,11,Loyal Customers
+10228,Vivaan White,United Kingdom,Organic Search,239,5,983.57,1,4,4,144,9,At Risk
+10229,Isabella White,France,Email Marketing,79,1,92.3,2,1,1,211,4,Hibernating / One-Time
+10230,Pari Nair,Germany,Organic Search,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10231,Daniel Mehta,France,Organic Search,13,2,143.18,5,2,2,522,9,Potential Loyalists
+10232,Mason Nair,United Kingdom,Organic Search,54,5,525.28,3,4,3,343,10,Loyal Customers
+10233,Logan Das,Germany,Organic Search,159,5,704.93,2,4,4,244,10,At Risk
+10234,Rohan Reddy,India,Email Marketing,36,10,6058.21,4,5,5,455,14,Champions
+10235,Ishaan Smith,United Kingdom,Email Marketing,233,1,130.78,1,1,2,112,4,Hibernating / One-Time
+10236,Saanvi Brown,Netherlands,Organic Search,74,4,1101.41,3,3,4,334,10,Loyal Customers
+10237,Aditya Moore,United Kingdom,Referral,205,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10238,Myra Jackson,Germany,Paid Social,232,2,202.7,1,2,2,122,5,Hibernating / One-Time
+10239,Evelyn Lee,United States,Email Marketing,4,3,365.66,5,3,3,533,11,Loyal Customers
+10240,Evelyn White,India,Paid Social,62,2,33.37,3,2,1,321,6,Needs Attention
+10241,Priya Sharma,United States,Paid Social,21,4,944.36,5,3,4,534,12,Loyal Customers
+10242,Liam Bose,Australia,Paid Social,82,1,78.84,2,1,1,211,4,Hibernating / One-Time
+10243,Krishna Lee,United Kingdom,Direct,324,2,96.66,1,2,1,121,4,Hibernating / One-Time
+10244,Krishna Lee,Netherlands,Direct,191,4,225.17,2,3,2,232,7,At Risk
+10245,Myra Iyer,India,Email Marketing,95,4,641.36,2,3,4,234,9,At Risk
+10246,Hannah Martin,India,Referral,4,2,307.07,5,2,3,523,10,Potential Loyalists
+10247,Isabella White,United States,Email Marketing,10,2,239.95,5,2,2,522,9,Potential Loyalists
+10248,Sai Clark,Australia,Referral,48,4,861.49,3,3,4,334,10,Loyal Customers
+10249,Mason Reddy,United Kingdom,Referral,78,1,79.7,3,1,1,311,5,Needs Attention
+10250,Vivaan Kapoor,India,Email Marketing,66,4,556.79,3,3,3,333,9,Loyal Customers
+10251,Neha Rao,India,Organic Search,1,12,6235.65,5,5,5,555,15,Champions
+10252,Ava Thomas,India,Email Marketing,42,2,145.41,3,2,2,322,7,Needs Attention
+10253,Emma Bose,India,Organic Search,265,2,64.73,1,2,1,121,4,Hibernating / One-Time
+10254,Meera Brown,United Kingdom,Organic Search,30,3,297.48,4,3,3,433,10,Loyal Customers
+10255,Pari Thompson,United Kingdom,Direct,20,7,3728.77,5,5,5,555,15,Champions
+10256,Myra Kapoor,United States,Direct,82,4,723.36,2,3,4,234,9,At Risk
+10257,Riya Smith,United Kingdom,Organic Search,76,1,31.2,3,1,1,311,5,Needs Attention
+10258,Ethan Patel,United Kingdom,Organic Search,7,2,212.18,5,2,2,522,9,Potential Loyalists
+10259,Aarav Wilson,Spain,Email Marketing,154,4,797.31,2,3,4,234,9,At Risk
+10260,Lucas Rao,United Kingdom,Organic Search,69,1,106.54,3,1,1,311,5,Needs Attention
+10261,Pari Clark,Australia,Direct,49,5,846.11,3,4,4,344,11,Loyal Customers
+10262,Vikram Jackson,Spain,Organic Search,7,7,3155.61,5,5,5,555,15,Champions
+10263,Liam Mehta,United Kingdom,Paid Social,39,5,1319.01,4,4,4,444,12,Champions
+10264,Arjun Deshmukh,Germany,Paid Social,198,2,184.49,2,2,2,222,6,Hibernating / One-Time
+10265,Ethan Gupta,United Kingdom,Organic Search,49,3,220.59,3,3,2,332,8,Loyal Customers
+10266,Zoe Jones,United States,Organic Search,179,1,84.79,2,1,1,211,4,Hibernating / One-Time
+10267,Zoe Jones,India,Referral,305,2,274.91,1,2,3,123,6,Hibernating / One-Time
+10268,Daniel Verma,Spain,Organic Search,42,2,183.39,3,2,2,322,7,Needs Attention
+10269,Diya Malhotra,United Kingdom,Organic Search,313,2,57.58,1,2,1,121,4,Hibernating / One-Time
+10270,Zoe Jackson,India,Paid Social,3,3,179.25,5,3,2,532,10,Loyal Customers
+10271,Ishaan Joshi,France,Referral,140,5,434.4,2,4,3,243,9,At Risk
+10272,Hannah Harris,India,Organic Search,91,6,2257.0,2,4,5,245,11,At Risk
+10273,Kavya Joshi,United Kingdom,Direct,171,3,437.82,2,3,3,233,8,At Risk
+10274,Rohan Sharma,India,Paid Social,34,5,834.9,4,4,4,444,12,Champions
+10275,Oliver Anderson,India,Paid Social,252,2,225.24,1,2,2,122,5,Hibernating / One-Time
+10276,Reyansh Brown,Spain,Paid Social,298,1,96.92,1,1,1,111,3,Hibernating / One-Time
+10277,Chloe Sen,United Kingdom,Paid Social,28,10,4746.03,4,5,5,455,14,Champions
+10278,Ananya Gupta,United Kingdom,Organic Search,276,2,144.71,1,2,2,122,5,Hibernating / One-Time
+10279,Ayaan Malhotra,United Kingdom,Email Marketing,90,7,2020.11,2,5,5,255,12,At Risk
+10280,Elijah Sen,India,Organic Search,324,2,88.97,1,2,1,121,4,Hibernating / One-Time
+10281,Chloe Das,United States,Referral,252,4,406.21,1,3,3,133,7,At Risk
+10282,Elijah Deshmukh,Canada,Paid Social,51,7,1796.34,3,5,5,355,13,Loyal Customers
+10283,Logan Verma,India,Referral,69,5,1482.11,3,4,4,344,11,Loyal Customers
+10284,Sophia Patel,United States,Organic Search,53,5,1568.27,3,4,5,345,12,Loyal Customers
+10285,Ananya Bose,India,Email Marketing,218,5,630.51,1,4,3,143,8,At Risk
+10286,Aarav Thomas,United Kingdom,Organic Search,49,6,1888.98,3,4,5,345,12,Loyal Customers
+10287,Nisha Davis,United Kingdom,Organic Search,96,6,1359.63,2,4,4,244,10,At Risk
+10288,Sophia Wilson,Canada,Organic Search,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10289,Liam White,India,Email Marketing,264,2,164.26,1,2,2,122,5,Hibernating / One-Time
+10290,Olivia Patel,Spain,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10291,Logan Gupta,France,Referral,203,1,217.76,2,1,2,212,5,Hibernating / One-Time
+10292,Aditya Das,Australia,Referral,4,3,504.78,5,3,3,533,11,Loyal Customers
+10293,Aadhya Das,India,Email Marketing,346,2,91.85,1,2,1,121,4,Hibernating / One-Time
+10294,Pari Brown,India,Email Marketing,37,2,339.64,4,2,3,423,9,Potential Loyalists
+10295,Nisha Garcia,Germany,Email Marketing,50,6,1668.04,3,4,5,345,12,Loyal Customers
+10296,Mason White,India,Email Marketing,137,1,240.28,2,1,2,212,5,Hibernating / One-Time
+10297,Liam Brown,India,Paid Social,41,6,1495.53,3,4,4,344,11,Loyal Customers
+10298,Reyansh Deshmukh,France,Email Marketing,65,1,45.46,3,1,1,311,5,Needs Attention
+10299,Harper Lee,United Kingdom,Paid Social,35,8,3013.04,4,5,5,455,14,Champions
+10300,Ishaan Gupta,Australia,Organic Search,3,3,442.76,5,3,3,533,11,Loyal Customers
+10301,Kabir Lee,United Kingdom,Organic Search,6,2,381.68,5,2,3,523,10,Potential Loyalists
+10302,Reyansh Smith,France,Direct,51,1,71.12,3,1,1,311,5,Needs Attention
+10303,Evelyn Kapoor,Germany,Email Marketing,82,1,32.96,2,1,1,211,4,Hibernating / One-Time
+10304,Priya Moore,United Kingdom,Email Marketing,3,3,314.72,5,3,3,533,11,Loyal Customers
+10305,Vihaan Williams,Singapore,Paid Social,311,2,151.74,1,2,2,122,5,Hibernating / One-Time
+10306,Charlotte Anderson,India,Referral,87,7,1379.97,2,5,4,254,11,At Risk
+10307,Siddharth Jackson,India,Direct,30,4,1150.47,4,3,4,434,11,Loyal Customers
+10308,Zoe Williams,Germany,Paid Social,196,4,432.98,2,3,3,233,8,At Risk
+10309,Oliver Martin,United Kingdom,Organic Search,46,3,402.36,3,3,3,333,9,Loyal Customers
+10310,Kabir Sen,Netherlands,Direct,121,3,388.87,2,3,3,233,8,At Risk
+10311,Vivaan Harris,United States,Referral,31,6,1118.77,4,4,4,444,12,Champions
+10312,Lucas Jackson,United Kingdom,Email Marketing,19,2,146.92,5,2,2,522,9,Potential Loyalists
+10313,Sophia Smith,United Kingdom,Email Marketing,236,2,53.75,1,2,1,121,4,Hibernating / One-Time
+10314,Liam Smith,United States,Referral,257,1,60.48,1,1,1,111,3,Hibernating / One-Time
+10315,Emma Gupta,United Kingdom,Paid Social,199,3,310.56,2,3,3,233,8,At Risk
+10316,Matthew Mehta,United Kingdom,Referral,54,1,36.64,3,1,1,311,5,Needs Attention
+10317,Ava Nair,India,Direct,223,2,144.35,1,2,2,122,5,Hibernating / One-Time
+10318,Ishaan Bose,India,Email Marketing,4,8,4307.99,5,5,5,555,15,Champions
+10319,Hannah Bose,Singapore,Organic Search,9,7,2953.88,5,5,5,555,15,Champions
+10320,Reyansh Moore,United Kingdom,Direct,94,6,1334.12,2,4,4,244,10,At Risk
+10321,Diya Lee,United Kingdom,Referral,55,2,229.56,3,2,2,322,7,Needs Attention
+10322,Krishna Mehta,Germany,Paid Social,25,3,311.4,4,3,3,433,10,Loyal Customers
+10323,Saanvi Thompson,France,Direct,36,2,147.39,4,2,2,422,8,Potential Loyalists
+10324,Vikram Verma,United Kingdom,Email Marketing,291,2,160.8,1,2,2,122,5,Hibernating / One-Time
+10325,Sai Das,United Kingdom,Paid Social,293,2,101.48,1,2,1,121,4,Hibernating / One-Time
+10326,Noah Kapoor,France,Paid Social,246,2,129.58,1,2,2,122,5,Hibernating / One-Time
+10327,Kavya Clark,Netherlands,Referral,108,1,196.93,2,1,2,212,5,Hibernating / One-Time
+10328,Liam Jones,United States,Referral,260,3,391.71,1,3,3,133,7,At Risk
+10329,Krishna Wilson,Australia,Organic Search,200,4,658.36,2,3,4,234,9,At Risk
+10330,Hannah Malhotra,United Kingdom,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10331,Saanvi Patel,United Kingdom,Organic Search,217,5,360.2,1,4,3,143,8,At Risk
+10332,Noah Bhat,United Kingdom,Email Marketing,219,3,746.15,1,3,4,134,8,At Risk
+10333,Evelyn Deshmukh,United Kingdom,Organic Search,58,6,1554.53,3,4,5,345,12,Loyal Customers
+10334,Hannah Smith,India,Referral,220,1,13.57,1,1,1,111,3,Hibernating / One-Time
+10335,Aditya Reddy,India,Email Marketing,158,1,56.16,2,1,1,211,4,Hibernating / One-Time
+10336,Myra Williams,India,Referral,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10337,Amelia Davis,India,Organic Search,157,1,42.33,2,1,1,211,4,Hibernating / One-Time
+10338,Ananya Martin,United Kingdom,Organic Search,48,4,997.13,3,3,4,334,10,Loyal Customers
+10339,Kavya Gupta,United Kingdom,Referral,34,3,342.52,4,3,3,433,10,Loyal Customers
+10340,Nisha Thompson,United Kingdom,Email Marketing,55,1,79.53,3,1,1,311,5,Needs Attention
+10341,Krishna Davis,India,Referral,24,11,4776.01,4,5,5,455,14,Champions
+10342,Siddharth Sen,United Kingdom,Organic Search,171,2,103.35,2,2,1,221,5,Hibernating / One-Time
+10343,Elijah Martin,United Kingdom,Email Marketing,146,3,130.16,2,3,2,232,7,At Risk
+10344,Emma Harris,Netherlands,Email Marketing,198,4,585.5,2,3,3,233,8,At Risk
+10345,Elijah Verma,United Kingdom,Email Marketing,330,2,133.74,1,2,2,122,5,Hibernating / One-Time
+10346,Lucas Jackson,India,Referral,9,2,151.8,5,2,2,522,9,Potential Loyalists
+10347,Sai Deshmukh,Germany,Paid Social,19,12,5075.81,5,5,5,555,15,Champions
+10348,Aadhya Mehta,United Kingdom,Email Marketing,92,4,806.43,2,3,4,234,9,At Risk
+10349,Sophia Lee,United Kingdom,Organic Search,254,2,94.07,1,2,1,121,4,Hibernating / One-Time
+10350,Ananya Moore,France,Organic Search,69,5,944.97,3,4,4,344,11,Loyal Customers
+10351,Chloe Rao,India,Paid Social,203,2,172.7,2,2,2,222,6,Hibernating / One-Time
+10352,Neha Wilson,United Kingdom,Email Marketing,310,2,39.95,1,2,1,121,4,Hibernating / One-Time
+10353,Elijah Kapoor,France,Organic Search,56,2,179.7,3,2,2,322,7,Needs Attention
+10354,Arjun Garcia,India,Organic Search,30,3,355.42,4,3,3,433,10,Loyal Customers
+10355,Vihaan Mehta,Australia,Paid Social,25,7,1735.38,4,5,5,455,14,Champions
+10356,Meera Joshi,India,Organic Search,55,2,244.74,3,2,2,322,7,Needs Attention
+10357,Neha Jackson,United Kingdom,Direct,79,5,1107.03,3,4,4,344,11,Loyal Customers
+10358,Neha Thompson,United Kingdom,Organic Search,24,9,4355.59,4,5,5,455,14,Champions
+10359,Oliver Jackson,United Kingdom,Referral,82,4,158.43,2,3,2,232,7,At Risk
+10360,Evelyn Reddy,India,Direct,224,1,141.75,1,1,2,112,4,Hibernating / One-Time
+10361,Oliver Verma,India,Paid Social,23,7,1493.19,4,5,4,454,13,Champions
+10362,Priya Reddy,United States,Organic Search,279,2,105.44,1,2,1,121,4,Hibernating / One-Time
+10363,Grace Das,India,Paid Social,18,4,1237.22,5,3,4,534,12,Loyal Customers
+10364,Siddharth Sen,India,Email Marketing,41,3,138.32,3,3,2,332,8,Loyal Customers
+10365,Elijah Nair,United Kingdom,Organic Search,44,3,427.07,3,3,3,333,9,Loyal Customers
+10366,Sai Kulkarni,Germany,Paid Social,147,4,579.26,2,3,3,233,8,At Risk
+10367,Mia Garcia,India,Email Marketing,251,2,300.33,1,2,3,123,6,Hibernating / One-Time
+10368,Neha Kulkarni,India,Paid Social,112,1,61.8,2,1,1,211,4,Hibernating / One-Time
+10369,Aadhya Davis,Germany,Paid Social,10,3,246.64,5,3,2,532,10,Loyal Customers
+10370,Isabella Brown,United Kingdom,Paid Social,5,2,391.31,5,2,3,523,10,Potential Loyalists
+10371,Vihaan Jones,United Kingdom,Organic Search,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10372,Harper Sen,United Kingdom,Email Marketing,68,7,1607.85,3,5,5,355,13,Loyal Customers
+10373,Evelyn Harris,United Kingdom,Referral,35,8,4022.94,4,5,5,455,14,Champions
+10374,Neha Gupta,France,Organic Search,49,4,663.2,3,3,4,334,10,Loyal Customers
+10375,Isabella Bose,India,Direct,123,2,89.12,2,2,1,221,5,Hibernating / One-Time
+10376,Emma Das,United Kingdom,Email Marketing,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10377,Kabir Thomas,United Kingdom,Referral,53,3,393.43,3,3,3,333,9,Loyal Customers
+10378,Zoe Joshi,India,Organic Search,346,2,147.25,1,2,2,122,5,Hibernating / One-Time
+10379,Emma Clark,United Kingdom,Referral,31,10,5003.73,4,5,5,455,14,Champions
+10380,Meera Bhat,United Kingdom,Organic Search,54,5,953.89,3,4,4,344,11,Loyal Customers
+10381,Noah Clark,India,Paid Social,184,4,394.6,2,3,3,233,8,At Risk
+10382,Siddharth Patel,Netherlands,Organic Search,15,2,208.47,5,2,2,522,9,Potential Loyalists
+10383,Neha Moore,Australia,Paid Social,255,2,109.64,1,2,1,121,4,Hibernating / One-Time
+10384,Sai Jones,India,Email Marketing,4,10,4612.75,5,5,5,555,15,Champions
+10385,Sophia Das,Germany,Paid Social,21,5,1550.92,5,4,5,545,14,Champions
+10386,Meera Nair,United Kingdom,Referral,59,4,794.43,3,3,4,334,10,Loyal Customers
+10387,Diya Deshmukh,United Kingdom,Organic Search,71,7,1183.41,3,5,4,354,12,Loyal Customers
+10388,Hannah Patel,India,Paid Social,28,1,224.8,4,1,2,412,7,Potential Loyalists
+10389,Noah Thompson,United Kingdom,Email Marketing,226,1,96.4,1,1,1,111,3,Hibernating / One-Time
+10390,Meera Kulkarni,United Kingdom,Paid Social,18,5,1773.0,5,4,5,545,14,Champions
+10391,Siddharth Taylor,United Kingdom,Organic Search,87,4,964.76,2,3,4,234,9,At Risk
+10392,Ishaan Wilson,United Kingdom,Direct,45,2,238.34,3,2,2,322,7,Needs Attention
+10393,Ishaan Garcia,United States,Direct,89,7,1943.1,2,5,5,255,12,At Risk
+10394,Arjun Moore,Australia,Email Marketing,282,1,65.04,1,1,1,111,3,Hibernating / One-Time
+10395,Riya Miller,India,Organic Search,95,6,1404.2,2,4,4,244,10,At Risk
+10396,Ethan Jones,Spain,Organic Search,52,1,17.74,3,1,1,311,5,Needs Attention
+10397,Ananya Thompson,United Kingdom,Direct,229,5,630.6,1,4,3,143,8,At Risk
+10398,Aditya Johnson,Netherlands,Organic Search,109,3,307.52,2,3,3,233,8,At Risk
+10399,Saanvi Patel,Netherlands,Organic Search,229,4,447.13,1,3,3,133,7,At Risk
+10400,Ethan Patel,Germany,Paid Social,12,12,4783.16,5,5,5,555,15,Champions
+10401,Matthew Miller,United Kingdom,Direct,10,9,4674.53,5,5,5,555,15,Champions
+10402,Pari Kulkarni,United Kingdom,Direct,11,9,2629.58,5,5,5,555,15,Champions
+10403,Ishaan Reddy,Australia,Email Marketing,7,3,261.6,5,3,2,532,10,Loyal Customers
+10404,Chloe Nair,Netherlands,Direct,32,12,5737.03,4,5,5,455,14,Champions
+10405,Sophia Nair,United States,Paid Social,96,7,1366.82,2,5,4,254,11,At Risk
+10406,Logan Sen,Singapore,Email Marketing,145,1,114.81,2,1,1,211,4,Hibernating / One-Time
+10407,Daniel Wilson,India,Paid Social,31,4,1201.69,4,3,4,434,11,Loyal Customers
+10408,Meera Kapoor,United Kingdom,Organic Search,29,12,7027.14,4,5,5,455,14,Champions
+10409,Emma Clark,India,Direct,6,2,203.63,5,2,2,522,9,Potential Loyalists
+10410,Ava Reddy,United Kingdom,Organic Search,3,8,3053.31,5,5,5,555,15,Champions
+10411,Saanvi Das,United Kingdom,Paid Social,180,3,304.95,2,3,3,233,8,At Risk
+10412,Neha Rao,United Kingdom,Organic Search,16,7,2185.52,5,5,5,555,15,Champions
+10413,Riya Mehta,United Kingdom,Organic Search,94,4,910.03,2,3,4,234,9,At Risk
+10414,Emma Brown,India,Email Marketing,132,5,530.42,2,4,3,243,9,At Risk
+10415,Matthew Kapoor,United States,Email Marketing,40,2,286.77,4,2,3,423,9,Potential Loyalists
+10416,Hannah Jackson,India,Organic Search,96,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10417,Elijah Iyer,India,Direct,55,3,627.23,3,3,3,333,9,Loyal Customers
+10418,Meera Williams,Germany,Organic Search,62,1,67.04,3,1,1,311,5,Needs Attention
+10419,Ava Williams,France,Email Marketing,44,6,1824.41,3,4,5,345,12,Loyal Customers
+10420,Noah Kulkarni,United States,Organic Search,34,2,104.26,4,2,1,421,7,Potential Loyalists
+10421,Amelia Bose,United Kingdom,Organic Search,53,5,1006.23,3,4,4,344,11,Loyal Customers
+10422,Lucas Anderson,India,Paid Social,187,3,137.16,2,3,2,232,7,At Risk
+10423,Aadhya Das,India,Paid Social,29,7,4067.3,4,5,5,455,14,Champions
+10424,Noah Sen,Germany,Organic Search,25,2,87.58,4,2,1,421,7,Potential Loyalists
+10425,Amelia Martin,United Kingdom,Direct,332,2,135.2,1,2,2,122,5,Hibernating / One-Time
+10426,Elijah Wilson,India,Organic Search,9,9,3753.4,5,5,5,555,15,Champions
+10427,Grace Deshmukh,France,Referral,141,1,134.36,2,1,2,212,5,Hibernating / One-Time
+10428,Noah Davis,Netherlands,Email Marketing,62,1,104.24,3,1,1,311,5,Needs Attention
+10429,Pari Brown,France,Email Marketing,46,6,1497.27,3,4,4,344,11,Loyal Customers
+10430,Siddharth Thompson,India,Referral,320,2,156.23,1,2,2,122,5,Hibernating / One-Time
+10431,Meera Taylor,United States,Paid Social,31,7,5122.77,4,5,5,455,14,Champions
+10432,Ananya Moore,United Kingdom,Organic Search,55,3,121.92,3,3,1,331,7,Loyal Customers
+10433,Meera Jackson,United States,Direct,19,8,3435.96,5,5,5,555,15,Champions
+10434,Aadhya Thomas,Spain,Organic Search,297,2,176.22,1,2,2,122,5,Hibernating / One-Time
+10435,Saanvi Kapoor,United Kingdom,Paid Social,90,5,1440.83,2,4,4,244,10,At Risk
+10436,Rohan White,France,Organic Search,11,12,6568.03,5,5,5,555,15,Champions
+10437,Evelyn Brown,India,Organic Search,22,10,4792.01,5,5,5,555,15,Champions
+10438,Aadhya Joshi,United Kingdom,Paid Social,39,3,231.96,4,3,2,432,9,Loyal Customers
+10439,Chloe Thompson,United Kingdom,Paid Social,335,2,143.21,1,2,2,122,5,Hibernating / One-Time
+10440,Matthew Moore,United States,Paid Social,60,1,131.4,3,1,2,312,6,Needs Attention
+10441,Noah Deshmukh,United Kingdom,Paid Social,217,3,646.77,1,3,4,134,8,At Risk
+10442,Krishna Iyer,India,Organic Search,27,3,341.32,4,3,3,433,10,Loyal Customers
+10443,Kabir Harris,United Kingdom,Organic Search,44,7,1758.88,3,5,5,355,13,Loyal Customers
+10444,Reyansh Sharma,United Kingdom,Paid Social,283,2,103.1,1,2,1,121,4,Hibernating / One-Time
+10445,Kabir Iyer,United States,Direct,93,5,963.87,2,4,4,244,10,At Risk
+10446,Lucas Jackson,Australia,Direct,25,3,215.58,4,3,2,432,9,Loyal Customers
+10447,Elijah Jackson,Australia,Direct,10,7,2738.45,5,5,5,555,15,Champions
+10448,Matthew Brown,United Kingdom,Organic Search,42,3,582.08,3,3,3,333,9,Loyal Customers
+10449,Olivia Wilson,India,Paid Social,45,2,224.88,3,2,2,322,7,Needs Attention
+10450,Emma Clark,Netherlands,Organic Search,60,6,1528.21,3,4,4,344,11,Loyal Customers
+10451,Amelia Iyer,United States,Referral,182,4,519.11,2,3,3,233,8,At Risk
+10452,Vikram Lee,Australia,Organic Search,171,3,327.62,2,3,3,233,8,At Risk
+10453,Reyansh Garcia,United Kingdom,Email Marketing,284,2,103.39,1,2,1,121,4,Hibernating / One-Time
+10454,Neha Miller,Germany,Organic Search,241,3,649.65,1,3,4,134,8,At Risk
+10455,Ananya Gupta,United Kingdom,Organic Search,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10456,Priya Clark,Netherlands,Email Marketing,186,3,445.48,2,3,3,233,8,At Risk
+10457,Mia Kapoor,United Kingdom,Referral,52,1,33.58,3,1,1,311,5,Needs Attention
+10458,Aadhya Bose,United Kingdom,Email Marketing,21,3,549.44,5,3,3,533,11,Loyal Customers
+10459,Vikram Kulkarni,United Kingdom,Organic Search,96,7,1621.78,2,5,5,255,12,At Risk
+10460,Siddharth Thomas,India,Paid Social,227,1,24.27,1,1,1,111,3,Hibernating / One-Time
+10461,Charlotte Joshi,United States,Referral,35,10,5985.42,4,5,5,455,14,Champions
+10462,Meera Harris,United Kingdom,Organic Search,28,3,417.03,4,3,3,433,10,Loyal Customers
+10463,Emma Thomas,Singapore,Organic Search,80,6,1618.61,2,4,5,245,11,At Risk
+10464,Ananya Malhotra,United States,Organic Search,6,1,128.08,5,1,2,512,8,Potential Loyalists
+10465,Ayaan Garcia,United States,Paid Social,6,2,199.33,5,2,2,522,9,Potential Loyalists
+10466,Ishaan Gupta,India,Paid Social,13,8,4756.16,5,5,5,555,15,Champions
+10467,Evelyn Bhat,France,Email Marketing,314,1,71.02,1,1,1,111,3,Hibernating / One-Time
+10468,Vikram Gupta,India,Direct,23,7,1832.15,4,5,5,455,14,Champions
+10469,Vihaan Joshi,United States,Referral,76,2,117.93,3,2,1,321,6,Needs Attention
+10470,Arjun Garcia,United Kingdom,Organic Search,49,6,1707.77,3,4,5,345,12,Loyal Customers
+10471,Liam Davis,United Kingdom,Referral,261,5,412.03,1,4,3,143,8,At Risk
+10472,Kabir Anderson,United Kingdom,Organic Search,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10473,Sai Joshi,United Kingdom,Direct,274,2,123.45,1,2,1,121,4,Hibernating / One-Time
+10474,Liam Bose,Netherlands,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10475,Myra Verma,United Kingdom,Email Marketing,257,3,766.35,1,3,4,134,8,At Risk
+10476,Matthew Gupta,Canada,Referral,79,7,1520.6,3,5,4,354,12,Loyal Customers
+10477,Myra Bhat,United Kingdom,Organic Search,4,2,151.68,5,2,2,522,9,Potential Loyalists
+10478,Hannah Anderson,Germany,Referral,24,1,128.47,4,1,2,412,7,Potential Loyalists
+10479,Ava Nair,United States,Direct,10,12,4618.4,5,5,5,555,15,Champions
+10480,Harper Das,Australia,Paid Social,43,2,384.02,3,2,3,323,8,Needs Attention
+10481,Vikram Harris,Netherlands,Referral,275,2,193.69,1,2,2,122,5,Hibernating / One-Time
+10482,Saanvi Miller,United Kingdom,Paid Social,87,5,1514.41,2,4,4,244,10,At Risk
+10483,Mia Taylor,Germany,Paid Social,38,5,1549.13,4,4,4,444,12,Champions
+10484,Matthew Sen,United Kingdom,Email Marketing,41,2,100.03,4,2,1,421,7,Potential Loyalists
+10485,Saanvi Lee,India,Organic Search,27,12,5278.76,4,5,5,455,14,Champions
+10486,Matthew Davis,United States,Direct,84,5,425.25,2,4,3,243,9,At Risk
+10487,Ayaan Das,India,Email Marketing,241,1,160.18,1,1,2,112,4,Hibernating / One-Time
+10488,Elijah Patel,United Kingdom,Paid Social,32,6,1026.01,4,4,4,444,12,Champions
+10489,Ava Rao,United Kingdom,Referral,201,1,11.53,2,1,1,211,4,Hibernating / One-Time
+10490,Nisha Jackson,Australia,Organic Search,36,12,5006.59,4,5,5,455,14,Champions
+10491,Myra Clark,United Kingdom,Email Marketing,320,2,165.21,1,2,2,122,5,Hibernating / One-Time
+10492,Isabella Bose,United Kingdom,Organic Search,214,2,103.96,1,2,1,121,4,Hibernating / One-Time
+10493,Kabir White,Germany,Paid Social,163,4,585.77,2,3,3,233,8,At Risk
+10494,Aditya Davis,Australia,Organic Search,31,3,492.83,4,3,3,433,10,Loyal Customers
+10495,Zoe Garcia,Spain,Organic Search,31,7,2928.05,4,5,5,455,14,Champions
+10496,Evelyn Anderson,Australia,Referral,36,4,943.2,4,3,4,434,11,Loyal Customers
+10497,Harper Rao,United Kingdom,Paid Social,22,6,1050.64,5,4,4,544,13,Champions
+10498,Daniel Kulkarni,United Kingdom,Organic Search,69,7,1866.65,3,5,5,355,13,Loyal Customers
+10499,Riya Sen,France,Email Marketing,171,1,195.66,2,1,2,212,5,Hibernating / One-Time
+10500,Evelyn Bose,India,Paid Social,188,3,264.19,2,3,2,232,7,At Risk
+10501,Vihaan Martin,United Kingdom,Direct,207,2,30.42,1,2,1,121,4,Hibernating / One-Time
+10502,Grace Patel,Germany,Organic Search,52,2,166.68,3,2,2,322,7,Needs Attention
+10503,Aadhya Sen,Canada,Direct,218,2,66.9,1,2,1,121,4,Hibernating / One-Time
+10504,Kavya Deshmukh,United Kingdom,Organic Search,235,5,638.47,1,4,3,143,8,At Risk
+10505,Ishaan Nair,United Kingdom,Direct,284,2,94.58,1,2,1,121,4,Hibernating / One-Time
+10506,Vihaan Verma,Netherlands,Email Marketing,27,4,1390.01,4,3,4,434,11,Loyal Customers
+10507,Arjun Clark,Germany,Direct,27,7,3191.57,4,5,5,455,14,Champions
+10508,Sophia Miller,France,Paid Social,1,10,4587.6,5,5,5,555,15,Champions
+10509,Amelia Brown,India,Organic Search,41,3,202.61,4,3,2,432,9,Loyal Customers
+10510,Matthew Clark,United Kingdom,Organic Search,20,5,878.44,5,4,4,544,13,Champions
+10511,Matthew Deshmukh,United Kingdom,Email Marketing,85,1,85.68,2,1,1,211,4,Hibernating / One-Time
+10512,Zoe Rao,United States,Organic Search,171,4,294.2,2,3,3,233,8,At Risk
+10513,Evelyn Iyer,France,Direct,17,6,1132.72,5,4,4,544,13,Champions
+10514,Saanvi Das,United Kingdom,Paid Social,225,5,605.26,1,4,3,143,8,At Risk
+10515,Saanvi Jackson,Germany,Email Marketing,83,1,51.52,2,1,1,211,4,Hibernating / One-Time
+10516,Reyansh Williams,France,Email Marketing,42,3,620.13,3,3,3,333,9,Loyal Customers
+10517,Ava Patel,India,Paid Social,332,2,48.33,1,2,1,121,4,Hibernating / One-Time
+10518,Arjun Das,India,Referral,52,1,33.58,3,1,1,311,5,Needs Attention
+10519,Daniel Joshi,Netherlands,Paid Social,132,4,609.53,2,3,3,233,8,At Risk
+10520,Daniel Sen,India,Email Marketing,159,5,658.99,2,4,4,244,10,At Risk
+10521,Harper Bose,India,Paid Social,16,3,272.56,5,3,2,532,10,Loyal Customers
+10522,Ava Das,United Kingdom,Paid Social,31,2,232.4,4,2,2,422,8,Potential Loyalists
+10523,Mia Wilson,Canada,Paid Social,85,6,1397.36,2,4,4,244,10,At Risk
+10524,Elijah Sen,India,Organic Search,10,12,6936.37,5,5,5,555,15,Champions
+10525,Noah Iyer,United Kingdom,Organic Search,196,5,291.57,2,4,3,243,9,At Risk
+10526,Noah Brown,United States,Organic Search,69,5,897.12,3,4,4,344,11,Loyal Customers
+10527,Ananya Thomas,United Kingdom,Direct,61,5,1102.31,3,4,4,344,11,Loyal Customers
+10528,Krishna Garcia,United Kingdom,Email Marketing,193,3,613.19,2,3,3,233,8,At Risk
+10529,Pari Garcia,United States,Organic Search,13,2,337.24,5,2,3,523,10,Potential Loyalists
+10530,Kabir Bose,United States,Referral,6,7,1795.92,5,5,5,555,15,Champions
+10531,Riya Das,United Kingdom,Organic Search,32,1,153.84,4,1,2,412,7,Potential Loyalists
+10532,Myra Lee,Germany,Direct,5,12,5257.51,5,5,5,555,15,Champions
+10533,Aarav Das,India,Email Marketing,264,2,148.74,1,2,2,122,5,Hibernating / One-Time
+10534,Zoe Garcia,United Kingdom,Paid Social,112,1,73.24,2,1,1,211,4,Hibernating / One-Time
+10535,Mia Deshmukh,United Kingdom,Paid Social,16,1,99.24,5,1,1,511,7,Potential Loyalists
+10536,Vikram Davis,Canada,Referral,11,2,292.71,5,2,3,523,10,Potential Loyalists
+10537,Siddharth Smith,United Kingdom,Paid Social,155,5,584.06,2,4,3,243,9,At Risk
+10538,Emma Gupta,Germany,Paid Social,82,6,1509.28,2,4,4,244,10,At Risk
+10539,Mia Harris,United Kingdom,Paid Social,40,4,628.37,4,3,3,433,10,Loyal Customers
+10540,Reyansh Miller,Netherlands,Paid Social,3,8,3465.46,5,5,5,555,15,Champions
+10541,Aditya Iyer,United States,Paid Social,35,2,312.14,4,2,3,423,9,Potential Loyalists
+10542,Vivaan Das,United Kingdom,Email Marketing,225,2,206.51,1,2,2,122,5,Hibernating / One-Time
+10543,Rohan Smith,United Kingdom,Organic Search,122,1,30.36,2,1,1,211,4,Hibernating / One-Time
+10544,Olivia Kulkarni,Netherlands,Organic Search,34,6,1493.33,4,4,4,444,12,Champions
+10545,Mason Jackson,India,Paid Social,41,5,945.1,4,4,4,444,12,Champions
+10546,Vihaan Davis,Australia,Organic Search,36,1,75.7,4,1,1,411,6,Potential Loyalists
+10547,Logan Gupta,Canada,Paid Social,3,12,5435.81,5,5,5,555,15,Champions
+10548,Ayaan Malhotra,France,Email Marketing,94,4,1069.71,2,3,4,234,9,At Risk
+10549,Ishaan Moore,Spain,Paid Social,87,7,1613.47,2,5,5,255,12,At Risk
+10550,Pari Malhotra,India,Organic Search,183,4,429.22,2,3,3,233,8,At Risk
+10551,Harper Verma,India,Email Marketing,44,2,175.83,3,2,2,322,7,Needs Attention
+10552,Aarav Williams,France,Email Marketing,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10553,Sophia Clark,United States,Email Marketing,26,3,411.31,4,3,3,433,10,Loyal Customers
+10554,Sai Bhat,Germany,Organic Search,21,6,1083.24,5,4,4,544,13,Champions
+10555,Krishna Verma,United Kingdom,Paid Social,81,1,102.96,2,1,1,211,4,Hibernating / One-Time
+10556,Liam Reddy,Netherlands,Direct,53,2,190.49,3,2,2,322,7,Needs Attention
+10557,Noah Kapoor,Canada,Organic Search,224,2,134.56,1,2,2,122,5,Hibernating / One-Time
+10558,Neha Taylor,United Kingdom,Referral,93,5,746.84,2,4,4,244,10,At Risk
+10559,Amelia Sen,Canada,Direct,50,4,1197.45,3,3,4,334,10,Loyal Customers
+10560,Logan Clark,Netherlands,Email Marketing,31,7,962.13,4,5,4,454,13,Champions
+10561,Neha Jackson,India,Email Marketing,215,4,494.89,1,3,3,133,7,At Risk
+10562,Ayaan Lee,United Kingdom,Email Marketing,73,1,66.8,3,1,1,311,5,Needs Attention
+10563,Ishaan Bhat,India,Paid Social,180,5,612.23,2,4,3,243,9,At Risk
+10564,Pari Bose,United States,Paid Social,9,10,4134.66,5,5,5,555,15,Champions
+10565,Siddharth Gupta,United Kingdom,Paid Social,71,1,100.84,3,1,1,311,5,Needs Attention
+10566,Priya Taylor,United Kingdom,Referral,1,10,4798.57,5,5,5,555,15,Champions
+10567,Isabella Jones,Netherlands,Organic Search,320,2,224.99,1,2,2,122,5,Hibernating / One-Time
+10568,Ava Wilson,United Kingdom,Email Marketing,4,8,3587.62,5,5,5,555,15,Champions
+10569,Isabella Das,United Kingdom,Organic Search,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10570,Mia Bhat,United Kingdom,Paid Social,208,5,377.42,1,4,3,143,8,At Risk
+10571,Evelyn Harris,United Kingdom,Paid Social,74,5,588.4,3,4,3,343,10,Loyal Customers
+10572,Zoe White,Netherlands,Paid Social,8,9,4439.55,5,5,5,555,15,Champions
+10573,Grace Sen,France,Organic Search,46,7,1966.48,3,5,5,355,13,Loyal Customers
+10574,Rohan Thompson,United Kingdom,Organic Search,92,4,904.42,2,3,4,234,9,At Risk
+10575,Ishaan Thompson,United Kingdom,Organic Search,53,3,380.86,3,3,3,333,9,Loyal Customers
+10576,Reyansh Kapoor,India,Paid Social,28,2,289.85,4,2,3,423,9,Potential Loyalists
+10577,Aadhya Smith,United Kingdom,Email Marketing,144,4,556.22,2,3,3,233,8,At Risk
+10578,Meera Williams,United Kingdom,Organic Search,264,1,15.6,1,1,1,111,3,Hibernating / One-Time
+10579,Oliver Joshi,India,Paid Social,77,6,1245.54,3,4,4,344,11,Loyal Customers
+10580,Grace Sharma,India,Email Marketing,37,2,224.05,4,2,2,422,8,Potential Loyalists
+10581,Ayaan Sharma,India,Paid Social,190,2,251.95,2,2,2,222,6,Hibernating / One-Time
+10582,Noah Harris,United States,Direct,68,5,1306.92,3,4,4,344,11,Loyal Customers
+10583,Kavya Sharma,Germany,Referral,95,4,721.74,2,3,4,234,9,At Risk
+10584,Saanvi Clark,Germany,Direct,40,5,846.74,4,4,4,444,12,Champions
+10585,Vikram Das,United Kingdom,Paid Social,85,2,128.42,2,2,2,222,6,Hibernating / One-Time
+10586,Logan Anderson,United Kingdom,Direct,45,7,1203.38,3,5,4,354,12,Loyal Customers
+10587,Ishaan Sharma,India,Referral,168,3,556.52,2,3,3,233,8,At Risk
+10588,Kavya Sharma,Singapore,Paid Social,93,6,1004.41,2,4,4,244,10,At Risk
+10589,Aarav Nair,United Kingdom,Direct,26,3,406.02,4,3,3,433,10,Loyal Customers
+10590,Aadhya Clark,United Kingdom,Paid Social,27,9,3619.81,4,5,5,455,14,Champions
+10591,Aarav Bose,India,Direct,27,6,1333.2,4,4,4,444,12,Champions
+10592,Myra Rao,Netherlands,Paid Social,17,7,2103.85,5,5,5,555,15,Champions
+10593,Reyansh Smith,Netherlands,Paid Social,240,2,20.22,1,2,1,121,4,Hibernating / One-Time
+10594,Ethan Malhotra,United Kingdom,Organic Search,25,3,403.23,4,3,3,433,10,Loyal Customers
+10595,Ishaan Verma,India,Organic Search,93,5,1008.73,2,4,4,244,10,At Risk
+10596,Charlotte Davis,France,Organic Search,37,2,279.06,4,2,3,423,9,Potential Loyalists
+10597,Mason Brown,India,Email Marketing,3,9,4657.99,5,5,5,555,15,Champions
+10598,Elijah Martin,Netherlands,Email Marketing,31,9,4887.58,4,5,5,455,14,Champions
+10599,Aadhya Iyer,Canada,Paid Social,35,3,296.97,4,3,3,433,10,Loyal Customers
+10600,Vivaan Thomas,United Kingdom,Organic Search,297,2,193.51,1,2,2,122,5,Hibernating / One-Time
+10601,Mia Harris,United Kingdom,Referral,17,8,3547.01,5,5,5,555,15,Champions
+10602,Neha Iyer,France,Email Marketing,29,3,240.84,4,3,2,432,9,Loyal Customers
+10603,Charlotte Das,India,Organic Search,37,3,379.63,4,3,3,433,10,Loyal Customers
+10604,Mason Deshmukh,United Kingdom,Email Marketing,48,5,1286.51,3,4,4,344,11,Loyal Customers
+10605,Riya Sharma,Canada,Organic Search,23,5,518.34,5,4,3,543,12,Loyal Customers
+10606,Vivaan Bose,United Kingdom,Organic Search,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10607,Chloe Verma,United Kingdom,Organic Search,20,7,1926.55,5,5,5,555,15,Champions
+10608,Meera Garcia,United Kingdom,Paid Social,156,3,452.32,2,3,3,233,8,At Risk
+10609,Kavya Reddy,United Kingdom,Organic Search,27,1,149.55,4,1,2,412,7,Potential Loyalists
+10610,Evelyn Moore,Canada,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10611,Matthew Anderson,United Kingdom,Referral,33,10,3413.24,4,5,5,455,14,Champions
+10612,Daniel White,Australia,Paid Social,16,2,252.27,5,2,2,522,9,Potential Loyalists
+10613,Reyansh Clark,United States,Organic Search,58,7,1266.85,3,5,4,354,12,Loyal Customers
+10614,Neha Wilson,Singapore,Referral,35,10,5610.81,4,5,5,455,14,Champions
+10615,Vivaan Reddy,France,Organic Search,21,8,3857.58,5,5,5,555,15,Champions
+10616,Daniel Harris,Germany,Referral,50,6,1379.97,3,4,4,344,11,Loyal Customers
+10617,Riya Reddy,United Kingdom,Paid Social,52,1,33.58,3,1,1,311,5,Needs Attention
+10618,Aditya Lee,United Kingdom,Paid Social,48,6,1751.97,3,4,5,345,12,Loyal Customers
+10619,Zoe Miller,Australia,Organic Search,58,6,1043.98,3,4,4,344,11,Loyal Customers
+10620,Rohan Malhotra,United Kingdom,Paid Social,41,1,92.94,4,1,1,411,6,Potential Loyalists
+10621,Aditya Garcia,United Kingdom,Paid Social,240,5,505.2,1,4,3,143,8,At Risk
+10622,Ayaan Clark,Germany,Paid Social,23,9,4946.91,5,5,5,555,15,Champions
+10623,Lucas Deshmukh,United Kingdom,Direct,59,7,2002.86,3,5,5,355,13,Loyal Customers
+10624,Matthew Wilson,Netherlands,Organic Search,78,2,128.96,3,2,2,322,7,Needs Attention
+10625,Neha Anderson,United Kingdom,Referral,264,2,72.15,1,2,1,121,4,Hibernating / One-Time
+10626,Olivia Williams,Canada,Organic Search,87,5,1418.06,2,4,4,244,10,At Risk
+10627,Riya Thomas,United States,Organic Search,30,8,3696.7,4,5,5,455,14,Champions
+10628,Olivia Gupta,United Kingdom,Paid Social,74,4,696.39,3,3,4,334,10,Loyal Customers
+10629,Saanvi Joshi,France,Organic Search,55,3,218.56,3,3,2,332,8,Loyal Customers
+10630,Neha Joshi,United Kingdom,Paid Social,33,4,1043.6,4,3,4,434,11,Loyal Customers
+10631,Reyansh Moore,France,Paid Social,254,5,731.29,1,4,4,144,9,At Risk
+10632,Ayaan White,Singapore,Paid Social,36,6,2028.08,4,4,5,445,13,Champions
+10633,Pari Rao,India,Direct,124,2,81.25,2,2,1,221,5,Hibernating / One-Time
+10634,Arjun Malhotra,Canada,Direct,55,5,1262.59,3,4,4,344,11,Loyal Customers
+10635,Riya Johnson,India,Paid Social,242,4,708.0,1,3,4,134,8,At Risk
+10636,Liam Johnson,Australia,Organic Search,28,3,272.91,4,3,3,433,10,Loyal Customers
+10637,Elijah Thompson,United Kingdom,Organic Search,259,5,642.02,1,4,4,144,9,At Risk
+10638,Isabella Reddy,France,Organic Search,35,8,3745.79,4,5,5,455,14,Champions
+10639,Matthew Sen,United States,Referral,220,1,100.44,1,1,1,111,3,Hibernating / One-Time
+10640,Reyansh Bhat,India,Paid Social,293,2,150.62,1,2,2,122,5,Hibernating / One-Time
+10641,Elijah Johnson,United Kingdom,Paid Social,17,8,4142.83,5,5,5,555,15,Champions
+10642,Myra Lee,United Kingdom,Organic Search,42,4,887.23,3,3,4,334,10,Loyal Customers
+10643,Pari Jackson,India,Paid Social,301,2,178.96,1,2,2,122,5,Hibernating / One-Time
+10644,Ethan Das,India,Email Marketing,258,5,603.67,1,4,3,143,8,At Risk
+10645,Aadhya Sen,India,Direct,19,3,384.67,5,3,3,533,11,Loyal Customers
+10646,Matthew Brown,India,Email Marketing,56,6,1315.68,3,4,4,344,11,Loyal Customers
+10647,Ethan Das,India,Organic Search,30,7,1308.89,4,5,4,454,13,Champions
+10648,Emma Verma,United States,Paid Social,19,1,68.29,5,1,1,511,7,Potential Loyalists
+10649,Arjun White,Australia,Email Marketing,118,2,124.83,2,2,1,221,5,Hibernating / One-Time
+10650,Ava Miller,Netherlands,Referral,27,5,1172.95,4,4,4,444,12,Champions
+10651,Aditya Verma,Germany,Organic Search,329,2,85.43,1,2,1,121,4,Hibernating / One-Time
+10652,Hannah Harris,India,Organic Search,169,1,165.97,2,1,2,212,5,Hibernating / One-Time
+10653,Rohan Williams,France,Organic Search,258,5,541.98,1,4,3,143,8,At Risk
+10654,Arjun Wilson,United States,Organic Search,156,2,99.49,2,2,1,221,5,Hibernating / One-Time
+10655,Aadhya Johnson,Singapore,Email Marketing,21,11,4879.53,5,5,5,555,15,Champions
+10656,Ava Iyer,United Kingdom,Organic Search,148,5,533.33,2,4,3,243,9,At Risk
+10657,Vihaan White,United Kingdom,Organic Search,8,1,79.94,5,1,1,511,7,Potential Loyalists
+10658,Harper Das,United States,Paid Social,96,1,48.12,2,1,1,211,4,Hibernating / One-Time
+10659,Myra Wilson,India,Paid Social,30,3,297.27,4,3,3,433,10,Loyal Customers
+10660,Ethan Thomas,Germany,Direct,193,3,703.54,2,3,4,234,9,At Risk
+10661,Ava Das,United Kingdom,Paid Social,331,2,123.16,1,2,1,121,4,Hibernating / One-Time
+10662,Ishaan Harris,United Kingdom,Organic Search,41,2,424.48,4,2,3,423,9,Potential Loyalists
+10663,Sai Clark,India,Direct,43,1,57.68,3,1,1,311,5,Needs Attention
+10664,Vivaan Sen,India,Organic Search,27,10,5206.16,4,5,5,455,14,Champions
+10665,Saanvi Joshi,Singapore,Organic Search,77,6,799.87,3,4,4,344,11,Loyal Customers
+10666,Ishaan Mehta,India,Email Marketing,231,5,637.27,1,4,3,143,8,At Risk
+10667,Ayaan Jones,Netherlands,Organic Search,3,3,283.62,5,3,3,533,11,Loyal Customers
+10668,Noah Reddy,Australia,Paid Social,186,4,280.04,2,3,3,233,8,At Risk
+10669,Logan Thomas,United Kingdom,Organic Search,8,12,4785.76,5,5,5,555,15,Champions
+10670,Vihaan Taylor,United Kingdom,Email Marketing,299,2,174.11,1,2,2,122,5,Hibernating / One-Time
+10671,Aarav Patel,Australia,Referral,87,4,1072.96,2,3,4,234,9,At Risk
+10672,Arjun Johnson,United Kingdom,Referral,216,3,277.73,1,3,3,133,7,At Risk
+10673,Harper Iyer,Germany,Paid Social,234,1,207.07,1,1,2,112,4,Hibernating / One-Time
+10674,Matthew Rao,India,Direct,77,1,209.76,3,1,2,312,6,Needs Attention
+10675,Liam Mehta,Netherlands,Organic Search,37,6,1725.39,4,4,5,445,13,Champions
+10676,Elijah Reddy,France,Email Marketing,14,11,5210.21,5,5,5,555,15,Champions
+10677,Daniel Smith,India,Paid Social,268,2,254.04,1,2,2,122,5,Hibernating / One-Time
+10678,Ethan Smith,United Kingdom,Organic Search,46,4,500.48,3,3,3,333,9,Loyal Customers
+10679,Daniel Joshi,India,Organic Search,237,1,95.78,1,1,1,111,3,Hibernating / One-Time
+10680,Hannah Iyer,United Kingdom,Email Marketing,81,6,1548.13,2,4,4,244,10,At Risk
+10681,Siddharth Bhat,United Kingdom,Organic Search,6,8,4348.59,5,5,5,555,15,Champions
+10682,Aarav Nair,United States,Direct,43,1,55.6,3,1,1,311,5,Needs Attention
+10683,Aadhya Verma,United States,Organic Search,194,2,85.5,2,2,1,221,5,Hibernating / One-Time
+10684,Olivia Brown,India,Organic Search,194,3,468.59,2,3,3,233,8,At Risk
+10685,Pari Moore,Singapore,Organic Search,5,10,6417.97,5,5,5,555,15,Champions
+10686,Ishaan Taylor,Germany,Email Marketing,75,7,1362.86,3,5,4,354,12,Loyal Customers
+10687,Diya Kulkarni,United States,Direct,30,3,368.91,4,3,3,433,10,Loyal Customers
+10688,Grace Kapoor,Germany,Organic Search,79,1,42.88,3,1,1,311,5,Needs Attention
+10689,Hannah Williams,Canada,Email Marketing,96,6,1271.16,2,4,4,244,10,At Risk
+10690,Siddharth Wilson,India,Paid Social,181,1,162.92,2,1,2,212,5,Hibernating / One-Time
+10691,Riya Nair,United Kingdom,Paid Social,203,4,599.07,2,3,3,233,8,At Risk
+10692,Vihaan Bhat,United Kingdom,Organic Search,78,6,1657.76,3,4,5,345,12,Loyal Customers
+10693,Evelyn Clark,United Kingdom,Direct,116,2,157.31,2,2,2,222,6,Hibernating / One-Time
+10694,Harper Nair,France,Email Marketing,16,2,238.96,5,2,2,522,9,Potential Loyalists
+10695,Aadhya Harris,Netherlands,Email Marketing,84,7,1723.16,2,5,5,255,12,At Risk
+10696,Olivia Davis,France,Direct,90,6,2026.86,2,4,5,245,11,At Risk
+10697,Aditya Moore,France,Paid Social,51,3,418.38,3,3,3,333,9,Loyal Customers
+10698,Evelyn Jones,United Kingdom,Organic Search,38,2,220.95,4,2,2,422,8,Potential Loyalists
+10699,Charlotte Anderson,India,Email Marketing,29,2,165.41,4,2,2,422,8,Potential Loyalists
+10700,Aditya Wilson,Germany,Email Marketing,240,5,883.02,1,4,4,144,9,At Risk
+10701,Riya Martin,United States,Email Marketing,36,7,1708.47,4,5,5,455,14,Champions
+10702,Matthew Kulkarni,India,Email Marketing,230,2,51.5,1,2,1,121,4,Hibernating / One-Time
+10703,Daniel Reddy,United Kingdom,Paid Social,53,5,1057.65,3,4,4,344,11,Loyal Customers
+10704,Hannah Thomas,United Kingdom,Email Marketing,56,3,281.75,3,3,3,333,9,Loyal Customers
+10705,Ishaan Iyer,United States,Referral,16,3,229.3,5,3,2,532,10,Loyal Customers
+10706,Olivia Sen,United Kingdom,Paid Social,14,2,96.22,5,2,1,521,8,Potential Loyalists
+10707,Chloe Bhat,United States,Paid Social,35,6,907.7,4,4,4,444,12,Champions
+10708,Meera Williams,United Kingdom,Organic Search,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10709,Krishna Jones,Spain,Paid Social,60,3,187.12,3,3,2,332,8,Loyal Customers
+10710,Diya Bose,United Kingdom,Referral,27,6,1580.6,4,4,5,445,13,Champions
+10711,Zoe Jones,United States,Referral,278,1,119.88,1,1,1,111,3,Hibernating / One-Time
+10712,Sai Bose,Spain,Paid Social,252,4,460.75,1,3,3,133,7,At Risk
+10713,Ishaan Verma,Canada,Direct,12,2,192.68,5,2,2,522,9,Potential Loyalists
+10714,Ethan Das,United Kingdom,Referral,2,3,452.29,5,3,3,533,11,Loyal Customers
+10715,Mia Wilson,United Kingdom,Email Marketing,195,1,169.04,2,1,2,212,5,Hibernating / One-Time
+10716,Priya Wilson,United Kingdom,Organic Search,214,2,164.57,1,2,2,122,5,Hibernating / One-Time
+10717,Olivia Bose,Canada,Paid Social,36,1,121.69,4,1,1,411,6,Potential Loyalists
+10718,Isabella Rao,India,Organic Search,53,4,978.86,3,3,4,334,10,Loyal Customers
+10719,Myra Reddy,United Kingdom,Referral,306,2,185.71,1,2,2,122,5,Hibernating / One-Time
+10720,Ayaan Sharma,Germany,Organic Search,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10721,Riya Gupta,Germany,Paid Social,216,1,100.11,1,1,1,111,3,Hibernating / One-Time
+10722,Sophia Johnson,United Kingdom,Direct,18,7,1535.54,5,5,4,554,14,Champions
+10723,Aditya Malhotra,Netherlands,Email Marketing,5,7,3592.3,5,5,5,555,15,Champions
+10724,Sophia Jackson,France,Organic Search,226,1,145.71,1,1,2,112,4,Hibernating / One-Time
+10725,Vivaan Sen,Germany,Referral,249,2,202.56,1,2,2,122,5,Hibernating / One-Time
+10726,Meera Williams,India,Paid Social,197,1,87.42,2,1,1,211,4,Hibernating / One-Time
+10727,Aarav Miller,United Kingdom,Organic Search,240,2,166.49,1,2,2,122,5,Hibernating / One-Time
+10728,Ethan Rao,Spain,Organic Search,35,5,1070.32,4,4,4,444,12,Champions
+10729,Ava Williams,United Kingdom,Paid Social,247,2,223.22,1,2,2,122,5,Hibernating / One-Time
+10730,Lucas Nair,Spain,Organic Search,225,1,38.54,1,1,1,111,3,Hibernating / One-Time
+10731,Logan Thompson,United Kingdom,Organic Search,58,6,1990.27,3,4,5,345,12,Loyal Customers
+10732,Elijah Rao,Germany,Email Marketing,233,4,492.43,1,3,3,133,7,At Risk
+10733,Sai Harris,India,Email Marketing,170,1,212.43,2,1,2,212,5,Hibernating / One-Time
+10734,Nisha Wilson,United Kingdom,Email Marketing,322,2,50.05,1,2,1,121,4,Hibernating / One-Time
+10735,Arjun Das,United Kingdom,Paid Social,233,1,111.28,1,1,1,111,3,Hibernating / One-Time
+10736,Evelyn Wilson,Germany,Email Marketing,217,2,156.84,1,2,2,122,5,Hibernating / One-Time
+10737,Aadhya Thompson,Netherlands,Organic Search,28,3,247.21,4,3,2,432,9,Loyal Customers
+10738,Neha Jones,Netherlands,Organic Search,20,1,72.0,5,1,1,511,7,Potential Loyalists
+10739,Harper Kapoor,United Kingdom,Paid Social,20,12,6406.31,5,5,5,555,15,Champions
+10740,Kavya Kapoor,India,Paid Social,36,3,600.78,4,3,3,433,10,Loyal Customers
+10741,Zoe Clark,Australia,Email Marketing,9,10,3851.24,5,5,5,555,15,Champions
+10742,Reyansh Deshmukh,Canada,Organic Search,153,4,496.7,2,3,3,233,8,At Risk
+10743,Meera Garcia,Spain,Direct,284,2,227.39,1,2,2,122,5,Hibernating / One-Time
+10744,Liam Deshmukh,India,Referral,21,5,942.31,5,4,4,544,13,Champions
+10745,Lucas Verma,United Kingdom,Email Marketing,174,5,1062.79,2,4,4,244,10,At Risk
+10746,Diya Clark,India,Direct,225,3,638.52,1,3,3,133,7,At Risk
+10747,Neha Deshmukh,India,Referral,56,7,1238.76,3,5,4,354,12,Loyal Customers
+10748,Aadhya Mehta,United Kingdom,Referral,188,1,54.4,2,1,1,211,4,Hibernating / One-Time
+10749,Logan Deshmukh,Canada,Referral,2,2,382.34,5,2,3,523,10,Potential Loyalists
+10750,Priya Brown,Canada,Email Marketing,26,1,60.48,4,1,1,411,6,Potential Loyalists
+10751,Ayaan Miller,Germany,Paid Social,332,2,63.64,1,2,1,121,4,Hibernating / One-Time
+10752,Saanvi Lee,United Kingdom,Paid Social,45,7,1086.61,3,5,4,354,12,Loyal Customers
+10753,Chloe Rao,Germany,Paid Social,37,6,1778.22,4,4,5,445,13,Champions
+10754,Noah Joshi,United Kingdom,Referral,17,2,94.48,5,2,1,521,8,Potential Loyalists
+10755,Meera Kapoor,France,Referral,53,5,1298.7,3,4,4,344,11,Loyal Customers
+10756,Emma Smith,United Kingdom,Direct,21,4,909.55,5,3,4,534,12,Loyal Customers
+10757,Kavya White,United States,Email Marketing,231,2,104.06,1,2,1,121,4,Hibernating / One-Time
+10758,Zoe Patel,India,Referral,8,9,4881.27,5,5,5,555,15,Champions
+10759,Nisha Harris,India,Direct,245,1,99.35,1,1,1,111,3,Hibernating / One-Time
+10760,Nisha Garcia,United Kingdom,Organic Search,30,1,193.82,4,1,2,412,7,Potential Loyalists
+10761,Pari Deshmukh,India,Paid Social,186,3,426.76,2,3,3,233,8,At Risk
+10762,Myra Gupta,United States,Direct,185,1,20.95,2,1,1,211,4,Hibernating / One-Time
+10763,Ava Patel,Germany,Paid Social,42,5,1213.14,3,4,4,344,11,Loyal Customers
+10764,Ava Thomas,India,Paid Social,93,5,1246.8,2,4,4,244,10,At Risk
+10765,Pari Moore,India,Paid Social,28,7,966.32,4,5,4,454,13,Champions
+10766,Grace Thompson,India,Referral,67,6,1284.27,3,4,4,344,11,Loyal Customers
+10767,Olivia Bhat,United Kingdom,Email Marketing,304,2,155.19,1,2,2,122,5,Hibernating / One-Time
+10768,Saanvi Clark,United Kingdom,Email Marketing,303,2,315.22,1,2,3,123,6,Hibernating / One-Time
+10769,Krishna Joshi,India,Direct,16,2,52.1,5,2,1,521,8,Potential Loyalists
+10770,Nisha Patel,Singapore,Referral,36,12,6348.33,4,5,5,455,14,Champions
+10771,Krishna Gupta,United States,Organic Search,101,2,200.29,2,2,2,222,6,Hibernating / One-Time
+10772,Nisha Bose,France,Paid Social,53,1,45.86,3,1,1,311,5,Needs Attention
+10773,Vivaan Jones,United States,Email Marketing,36,12,6378.75,4,5,5,455,14,Champions
+10774,Elijah Taylor,United Kingdom,Organic Search,40,3,349.18,4,3,3,433,10,Loyal Customers
+10775,Logan Martin,Singapore,Organic Search,92,5,1151.34,2,4,4,244,10,At Risk
+10776,Myra Deshmukh,Australia,Organic Search,46,3,349.77,3,3,3,333,9,Loyal Customers
+10777,Kavya Taylor,Singapore,Organic Search,261,2,136.47,1,2,2,122,5,Hibernating / One-Time
+10778,Logan Taylor,United States,Paid Social,146,5,584.47,2,4,3,243,9,At Risk
+10779,Mia Garcia,United Kingdom,Referral,31,5,1198.92,4,4,4,444,12,Champions
+10780,Matthew Johnson,India,Direct,49,3,580.16,3,3,3,333,9,Loyal Customers
+10781,Rohan Sharma,United Kingdom,Paid Social,133,4,503.91,2,3,3,233,8,At Risk
+10782,Kavya Anderson,India,Organic Search,31,7,3339.32,4,5,5,455,14,Champions
+10783,Aditya Anderson,France,Email Marketing,16,3,433.03,5,3,3,533,11,Loyal Customers
+10784,Arjun Johnson,United Kingdom,Referral,32,2,343.05,4,2,3,423,9,Potential Loyalists
+10785,Hannah Brown,United States,Organic Search,22,8,3474.41,5,5,5,555,15,Champions
+10786,Ishaan Clark,United Kingdom,Organic Search,332,2,91.09,1,2,1,121,4,Hibernating / One-Time
+10787,Vivaan White,Netherlands,Organic Search,28,4,689.92,4,3,4,434,11,Loyal Customers
+10788,Rohan Garcia,Australia,Email Marketing,246,4,589.24,1,3,3,133,7,At Risk
+10789,Ethan Lee,India,Email Marketing,11,10,5977.22,5,5,5,555,15,Champions
+10790,Kabir Jackson,United Kingdom,Organic Search,23,7,3675.72,5,5,5,555,15,Champions
+10791,Olivia Bose,India,Email Marketing,27,12,7053.74,4,5,5,455,14,Champions
+10792,Zoe Deshmukh,United Kingdom,Referral,48,1,119.64,3,1,1,311,5,Needs Attention
+10793,Ananya Rao,United Kingdom,Referral,52,6,1134.65,3,4,4,344,11,Loyal Customers
+10794,Riya Martin,India,Organic Search,238,3,416.06,1,3,3,133,7,At Risk
+10795,Ethan Mehta,United Kingdom,Organic Search,23,10,5649.16,5,5,5,555,15,Champions
+10796,Sophia Iyer,United Kingdom,Email Marketing,71,5,1274.15,3,4,4,344,11,Loyal Customers
+10797,Diya Thompson,India,Direct,212,1,274.54,1,1,3,113,5,Hibernating / One-Time
+10798,Nisha Anderson,United Kingdom,Email Marketing,208,2,70.03,1,2,1,121,4,Hibernating / One-Time
+10799,Diya Das,Netherlands,Email Marketing,54,3,255.64,3,3,2,332,8,Loyal Customers
+10800,Sophia Bhat,France,Referral,36,2,32.58,4,2,1,421,7,Potential Loyalists
+10801,Kavya Das,India,Organic Search,4,2,170.36,5,2,2,522,9,Potential Loyalists
+10802,Olivia Jackson,United Kingdom,Paid Social,242,2,156.48,1,2,2,122,5,Hibernating / One-Time
+10803,Emma White,United Kingdom,Organic Search,52,3,201.18,3,3,2,332,8,Loyal Customers
+10804,Aditya Kapoor,France,Organic Search,81,6,1303.33,2,4,4,244,10,At Risk
+10805,Oliver Verma,Germany,Organic Search,28,11,6259.6,4,5,5,455,14,Champions
+10806,Olivia Joshi,Canada,Organic Search,13,11,4293.04,5,5,5,555,15,Champions
+10807,Mia Lee,United Kingdom,Direct,34,12,5898.52,4,5,5,455,14,Champions
+10808,Vikram Bose,India,Organic Search,54,7,1787.59,3,5,5,355,13,Loyal Customers
+10809,Chloe Kulkarni,United States,Organic Search,29,3,251.35,4,3,2,432,9,Loyal Customers
+10810,Oliver Anderson,Netherlands,Email Marketing,262,2,147.31,1,2,2,122,5,Hibernating / One-Time
+10811,Riya Martin,France,Organic Search,32,7,2232.14,4,5,5,455,14,Champions
+10812,Meera Jackson,United States,Paid Social,18,4,575.12,5,3,3,533,11,Loyal Customers
+10813,Logan Miller,United Kingdom,Organic Search,34,2,269.85,4,2,2,422,8,Potential Loyalists
+10814,Olivia Rao,United Kingdom,Referral,217,4,487.27,1,3,3,133,7,At Risk
+10815,Amelia Jones,India,Paid Social,28,12,5611.6,4,5,5,455,14,Champions
+10816,Grace Garcia,United States,Direct,29,12,5031.75,4,5,5,455,14,Champions
+10817,Elijah Lee,India,Referral,14,9,4758.98,5,5,5,555,15,Champions
+10818,Oliver Das,India,Organic Search,317,2,156.7,1,2,2,122,5,Hibernating / One-Time
+10819,Ethan Reddy,India,Organic Search,201,3,139.09,2,3,2,232,7,At Risk
+10820,Liam Martin,Canada,Organic Search,26,3,372.15,4,3,3,433,10,Loyal Customers
+10821,Evelyn Jackson,India,Organic Search,21,6,1533.62,5,4,4,544,13,Champions
+10822,Myra Bose,United Kingdom,Organic Search,45,3,118.5,3,3,1,331,7,Loyal Customers
+10823,Ayaan Garcia,India,Organic Search,70,7,1312.26,3,5,4,354,12,Loyal Customers
+10824,Krishna Kapoor,Germany,Paid Social,48,3,372.96,3,3,3,333,9,Loyal Customers
+10825,Elijah Anderson,United Kingdom,Organic Search,63,4,897.8,3,3,4,334,10,Loyal Customers
+10826,Priya Garcia,United Kingdom,Organic Search,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10827,Rohan Das,Germany,Email Marketing,58,6,1189.47,3,4,4,344,11,Loyal Customers
+10828,Vikram White,Singapore,Organic Search,77,7,1104.49,3,5,4,354,12,Loyal Customers
+10829,Hannah Jackson,India,Paid Social,88,4,805.22,2,3,4,234,9,At Risk
+10830,Neha Johnson,Singapore,Paid Social,66,1,270.68,3,1,2,312,6,Needs Attention
+10831,Mia Martin,Spain,Organic Search,331,1,106.45,1,1,1,111,3,Hibernating / One-Time
+10832,Neha Jones,France,Organic Search,39,1,125.76,4,1,1,411,6,Potential Loyalists
+10833,Mason Anderson,France,Paid Social,33,3,292.85,4,3,3,433,10,Loyal Customers
+10834,Ayaan Deshmukh,Netherlands,Organic Search,74,1,106.69,3,1,1,311,5,Needs Attention
+10835,Aadhya Thompson,Singapore,Organic Search,29,7,1659.74,4,5,5,455,14,Champions
+10836,Krishna Nair,United Kingdom,Email Marketing,180,5,406.49,2,4,3,243,9,At Risk
+10837,Myra Lee,Germany,Paid Social,226,1,334.21,1,1,3,113,5,Hibernating / One-Time
+10838,Charlotte Taylor,United Kingdom,Email Marketing,33,6,1189.76,4,4,4,444,12,Champions
+10839,Amelia Rao,France,Paid Social,214,1,33.4,1,1,1,111,3,Hibernating / One-Time
+10840,Kavya White,United Kingdom,Organic Search,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10841,Ayaan Das,United Kingdom,Referral,49,1,55.8,3,1,1,311,5,Needs Attention
+10842,Krishna Lee,India,Paid Social,62,6,1383.25,3,4,4,344,11,Loyal Customers
+10843,Ethan Kulkarni,Spain,Referral,38,2,371.8,4,2,3,423,9,Potential Loyalists
+10844,Ayaan Reddy,United Kingdom,Direct,6,7,2438.6,5,5,5,555,15,Champions
+10845,Matthew Taylor,United Kingdom,Organic Search,93,4,817.97,2,3,4,234,9,At Risk
+10846,Aarav Williams,Canada,Referral,330,2,123.92,1,2,1,121,4,Hibernating / One-Time
+10847,Isabella Sen,United Kingdom,Email Marketing,18,7,1211.74,5,5,4,554,14,Champions
+10848,Myra Bose,United Kingdom,Organic Search,49,2,64.34,3,2,1,321,6,Needs Attention
+10849,Ayaan Thomas,United Kingdom,Paid Social,15,12,4690.28,5,5,5,555,15,Champions
+10850,Isabella Joshi,Canada,Paid Social,34,6,1472.63,4,4,4,444,12,Champions
+10851,Liam Deshmukh,France,Email Marketing,250,4,695.33,1,3,4,134,8,At Risk
+10852,Amelia Jackson,Germany,Organic Search,2,9,4315.93,5,5,5,555,15,Champions
+10853,Evelyn Reddy,Germany,Organic Search,61,6,1307.57,3,4,4,344,11,Loyal Customers
+10854,Myra Wilson,Germany,Organic Search,297,2,97.88,1,2,1,121,4,Hibernating / One-Time
+10855,Ananya Jackson,United States,Referral,258,2,35.67,1,2,1,121,4,Hibernating / One-Time
+10856,Pari Malhotra,Germany,Paid Social,23,1,17.27,5,1,1,511,7,Potential Loyalists
+10857,Chloe Martin,United Kingdom,Direct,290,1,108.32,1,1,1,111,3,Hibernating / One-Time
+10858,Arjun Jackson,Germany,Organic Search,214,2,166.44,1,2,2,122,5,Hibernating / One-Time
+10859,Saanvi Harris,United Kingdom,Referral,32,1,140.77,4,1,2,412,7,Potential Loyalists
+10860,Olivia Anderson,United Kingdom,Referral,169,5,1004.79,2,4,4,244,10,At Risk
+10861,Myra Johnson,Australia,Referral,38,6,1223.7,4,4,4,444,12,Champions
+10862,Charlotte Anderson,France,Direct,13,9,4606.46,5,5,5,555,15,Champions
+10863,Myra Reddy,United Kingdom,Organic Search,293,2,132.01,1,2,2,122,5,Hibernating / One-Time
+10864,Nisha Brown,India,Email Marketing,31,6,1376.48,4,4,4,444,12,Champions
+10865,Krishna Johnson,United Kingdom,Organic Search,194,1,79.84,2,1,1,211,4,Hibernating / One-Time
+10866,Zoe Sharma,India,Referral,39,1,40.32,4,1,1,411,6,Potential Loyalists
+10867,Meera Patel,United Kingdom,Organic Search,5,10,4256.01,5,5,5,555,15,Champions
+10868,Vikram Nair,Germany,Organic Search,259,2,180.62,1,2,2,122,5,Hibernating / One-Time
+10869,Pari Kapoor,Germany,Paid Social,9,3,218.8,5,3,2,532,10,Loyal Customers
+10870,Neha Lee,India,Referral,278,2,114.0,1,2,1,121,4,Hibernating / One-Time
+10871,Ananya Das,India,Email Marketing,38,2,149.58,4,2,2,422,8,Potential Loyalists
+10872,Kabir Clark,Australia,Organic Search,49,3,423.25,3,3,3,333,9,Loyal Customers
+10873,Chloe Martin,United States,Email Marketing,20,4,698.84,5,3,4,534,12,Loyal Customers
+10874,Lucas Davis,United Kingdom,Organic Search,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10875,Mason Smith,Germany,Paid Social,33,4,952.8,4,3,4,434,11,Loyal Customers
+10876,Myra Gupta,India,Paid Social,161,2,81.19,2,2,1,221,5,Hibernating / One-Time
+10877,Kabir Garcia,United Kingdom,Email Marketing,335,2,78.5,1,2,1,121,4,Hibernating / One-Time
+10878,Oliver Williams,Spain,Referral,33,11,5720.03,4,5,5,455,14,Champions
+10879,Ethan White,Australia,Direct,309,1,150.12,1,1,2,112,4,Hibernating / One-Time
+10880,Kavya Sharma,Germany,Organic Search,7,12,7031.31,5,5,5,555,15,Champions
+10881,Diya Iyer,United Kingdom,Email Marketing,141,5,294.95,2,4,3,243,9,At Risk
+10882,Matthew Deshmukh,United Kingdom,Organic Search,282,2,106.61,1,2,1,121,4,Hibernating / One-Time
+10883,Elijah Davis,Germany,Direct,38,3,292.7,4,3,3,433,10,Loyal Customers
+10884,Hannah Gupta,Netherlands,Direct,41,3,252.25,4,3,2,432,9,Loyal Customers
+10885,Reyansh Davis,United Kingdom,Organic Search,91,5,1192.72,2,4,4,244,10,At Risk
+10886,Nisha Jackson,United Kingdom,Direct,25,1,55.64,4,1,1,411,6,Potential Loyalists
+10887,Diya Kapoor,Spain,Referral,31,7,1692.65,4,5,5,455,14,Champions
+10888,Isabella Patel,United Kingdom,Email Marketing,170,5,775.16,2,4,4,244,10,At Risk
+10889,Noah Kapoor,Canada,Organic Search,9,1,80.66,5,1,1,511,7,Potential Loyalists
+10890,Myra Jones,France,Paid Social,228,5,849.49,1,4,4,144,9,At Risk
+10891,Elijah Martin,United Kingdom,Email Marketing,232,1,94.07,1,1,1,111,3,Hibernating / One-Time
+10892,Aadhya Das,United Kingdom,Paid Social,15,3,446.76,5,3,3,533,11,Loyal Customers
+10893,Grace Williams,India,Organic Search,78,6,1550.03,3,4,5,345,12,Loyal Customers
+10894,Ishaan Smith,United Kingdom,Email Marketing,147,4,689.03,2,3,4,234,9,At Risk
+10895,Harper Bose,India,Direct,32,7,2419.97,4,5,5,455,14,Champions
+10896,Arjun Thompson,United States,Referral,56,1,23.63,3,1,1,311,5,Needs Attention
+10897,Emma Bhat,United Kingdom,Referral,36,5,1404.46,4,4,4,444,12,Champions
+10898,Meera Sharma,United Kingdom,Direct,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10899,Vihaan Patel,Netherlands,Email Marketing,74,4,509.51,3,3,3,333,9,Loyal Customers
+10900,Harper Patel,Netherlands,Organic Search,37,4,429.76,4,3,3,433,10,Loyal Customers
+10901,Kavya Sharma,Germany,Paid Social,208,1,123.12,1,1,1,111,3,Hibernating / One-Time
+10902,Reyansh Garcia,United Kingdom,Organic Search,3,7,3622.67,5,5,5,555,15,Champions
+10903,Zoe Patel,Canada,Organic Search,56,2,232.46,3,2,2,322,7,Needs Attention
+10904,Vikram Nair,United Kingdom,Email Marketing,81,3,436.82,2,3,3,233,8,At Risk
+10905,Vihaan Moore,France,Organic Search,251,2,63.17,1,2,1,121,4,Hibernating / One-Time
+10906,Ishaan Anderson,Germany,Direct,198,3,671.78,2,3,4,234,9,At Risk
+10907,Isabella Lee,France,Direct,41,2,162.22,4,2,2,422,8,Potential Loyalists
+10908,Mia Williams,Australia,Paid Social,39,2,355.59,4,2,3,423,9,Potential Loyalists
+10909,Charlotte Sharma,India,Direct,15,11,5451.97,5,5,5,555,15,Champions
+10910,Myra Kulkarni,United Kingdom,Organic Search,293,2,78.06,1,2,1,121,4,Hibernating / One-Time
+10911,Vikram Reddy,United States,Referral,272,2,70.55,1,2,1,121,4,Hibernating / One-Time
+10912,Ayaan Thomas,United Kingdom,Organic Search,46,3,338.09,3,3,3,333,9,Loyal Customers
+10913,Myra Thomas,France,Email Marketing,32,10,4426.22,4,5,5,455,14,Champions
+10914,Nisha Joshi,United Kingdom,Organic Search,29,1,69.43,4,1,1,411,6,Potential Loyalists
+10915,Emma Bose,United States,Direct,70,1,122.83,3,1,1,311,5,Needs Attention
+10916,Kabir Harris,Canada,Paid Social,35,4,1180.98,4,3,4,434,11,Loyal Customers
+10917,Arjun Sharma,United Kingdom,Organic Search,64,4,562.95,3,3,3,333,9,Loyal Customers
+10918,Arjun Jackson,France,Referral,201,1,161.32,2,1,2,212,5,Hibernating / One-Time
+10919,Siddharth Moore,United Kingdom,Referral,279,2,204.38,1,2,2,122,5,Hibernating / One-Time
+10920,Riya Jackson,United Kingdom,Paid Social,259,2,150.9,1,2,2,122,5,Hibernating / One-Time
+10921,Chloe Smith,United States,Referral,181,1,85.87,2,1,1,211,4,Hibernating / One-Time
+10922,Charlotte Kapoor,United States,Email Marketing,190,5,471.19,2,4,3,243,9,At Risk
+10923,Elijah Kapoor,France,Paid Social,17,12,4432.76,5,5,5,555,15,Champions
+10924,Noah Joshi,India,Organic Search,21,11,5034.2,5,5,5,555,15,Champions
+10925,Mason Gupta,United Kingdom,Direct,43,2,320.76,3,2,3,323,8,Needs Attention
+10926,Saanvi Joshi,United Kingdom,Direct,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+10927,Priya Thomas,Canada,Organic Search,64,7,1429.47,3,5,4,354,12,Loyal Customers
+10928,Sai Rao,India,Referral,217,1,48.48,1,1,1,111,3,Hibernating / One-Time
+10929,Ava Rao,India,Direct,6,3,409.58,5,3,3,533,11,Loyal Customers
+10930,Logan Garcia,India,Organic Search,56,3,236.83,3,3,2,332,8,Loyal Customers
+10931,Aadhya Kulkarni,United Kingdom,Organic Search,2,12,6447.11,5,5,5,555,15,Champions
+10932,Emma Kapoor,United Kingdom,Email Marketing,16,1,17.27,5,1,1,511,7,Potential Loyalists
+10933,Saanvi Patel,India,Paid Social,241,1,48.12,1,1,1,111,3,Hibernating / One-Time
+10934,Diya Wilson,United States,Direct,144,5,468.9,2,4,3,243,9,At Risk
+10935,Kavya Mehta,Spain,Email Marketing,31,10,6774.93,4,5,5,455,14,Champions
+10936,Isabella Thompson,France,Referral,74,5,1200.88,3,4,4,344,11,Loyal Customers
+10937,Krishna Wilson,India,Paid Social,27,2,78.63,4,2,1,421,7,Potential Loyalists
+10938,Sai Martin,United Kingdom,Organic Search,248,2,62.82,1,2,1,121,4,Hibernating / One-Time
+10939,Sai Reddy,United Kingdom,Email Marketing,80,1,185.59,2,1,2,212,5,Hibernating / One-Time
+10940,Sophia Mehta,United Kingdom,Paid Social,10,2,423.55,5,2,3,523,10,Potential Loyalists
+10941,Elijah Brown,United States,Email Marketing,189,1,121.69,2,1,1,211,4,Hibernating / One-Time
+10942,Lucas Joshi,Spain,Referral,3,3,205.88,5,3,2,532,10,Loyal Customers
+10943,Priya Wilson,India,Organic Search,20,10,4916.72,5,5,5,555,15,Champions
+10944,Priya Wilson,United Kingdom,Direct,253,2,101.45,1,2,1,121,4,Hibernating / One-Time
+10945,Arjun White,United Kingdom,Organic Search,148,5,543.34,2,4,3,243,9,At Risk
+10946,Vivaan Davis,United Kingdom,Direct,3,2,87.0,5,2,1,521,8,Potential Loyalists
+10947,Grace Bose,Germany,Email Marketing,247,4,253.33,1,4,2,142,7,At Risk
+10948,Saanvi Wilson,United States,Organic Search,154,1,34.48,2,1,1,211,4,Hibernating / One-Time
+10949,Arjun Reddy,United Kingdom,Organic Search,32,4,1170.91,4,4,4,444,12,Champions
+10950,Noah Kulkarni,United States,Email Marketing,35,12,4107.69,4,5,5,455,14,Champions
+10951,Ananya Bhat,India,Referral,68,1,121.48,3,1,1,311,5,Needs Attention
+10952,Mason Moore,Spain,Organic Search,7,9,3601.52,5,5,5,555,15,Champions
+10953,Charlotte Sharma,United Kingdom,Paid Social,45,1,137.3,3,1,2,312,6,Needs Attention
+10954,Riya Williams,Australia,Organic Search,84,6,1726.17,2,4,5,245,11,At Risk
+10955,Kabir Taylor,India,Referral,21,3,390.2,5,3,3,533,11,Loyal Customers
+10956,Ayaan Kapoor,India,Email Marketing,45,3,191.56,3,3,2,332,8,Loyal Customers
+10957,Chloe Kulkarni,Germany,Referral,94,4,1097.44,2,4,4,244,10,At Risk
+10958,Nisha Rao,United Kingdom,Organic Search,22,3,565.96,5,3,3,533,11,Loyal Customers
+10959,Vivaan Williams,India,Paid Social,64,7,1395.93,3,5,4,354,12,Loyal Customers
+10960,Emma Bose,France,Email Marketing,177,5,466.19,2,4,3,243,9,At Risk
+10961,Hannah Williams,India,Email Marketing,6,7,3645.65,5,5,5,555,15,Champions
+10962,Olivia Nair,United Kingdom,Email Marketing,24,6,1244.77,4,4,4,444,12,Champions
+10963,Kavya Martin,United Kingdom,Paid Social,25,9,2862.91,4,5,5,455,14,Champions
+10964,Rohan Anderson,Netherlands,Organic Search,3,12,4881.55,5,5,5,555,15,Champions
+10965,Meera Taylor,India,Organic Search,16,3,416.96,5,3,3,533,11,Loyal Customers
+10966,Kabir Taylor,Spain,Organic Search,47,2,415.15,3,2,3,323,8,Needs Attention
+10967,Reyansh Bhat,Canada,Paid Social,175,5,966.73,2,4,4,244,10,At Risk
+10968,Ananya Thomas,Germany,Direct,5,3,378.14,5,3,3,533,11,Loyal Customers
+10969,Ethan Miller,United Kingdom,Organic Search,6,7,3767.23,5,5,5,555,15,Champions
+10970,Charlotte Joshi,United Kingdom,Referral,11,3,378.77,5,3,3,533,11,Loyal Customers
+10971,Hannah Bose,United Kingdom,Organic Search,45,1,92.28,3,1,1,311,5,Needs Attention
+10972,Charlotte Wilson,United Kingdom,Referral,188,5,641.12,2,4,4,244,10,At Risk
+10973,Oliver Taylor,Canada,Referral,35,12,6146.3,4,5,5,455,14,Champions
+10974,Grace Garcia,United Kingdom,Paid Social,44,2,209.03,3,2,2,322,7,Needs Attention
+10975,Harper Reddy,France,Organic Search,50,5,1466.63,3,4,4,344,11,Loyal Customers
+10976,Mason Anderson,United Kingdom,Organic Search,26,2,471.4,4,2,3,423,9,Potential Loyalists
+10977,Noah Jackson,United States,Organic Search,12,2,199.61,5,2,2,522,9,Potential Loyalists
+10978,Zoe Smith,India,Email Marketing,52,2,302.52,3,2,3,323,8,Needs Attention
+10979,Sai Garcia,United Kingdom,Paid Social,74,1,177.21,3,1,2,312,6,Needs Attention
+10980,Arjun Rao,Canada,Referral,166,3,417.89,2,3,3,233,8,At Risk
+10981,Harper Thomas,Germany,Direct,251,5,667.48,1,4,4,144,9,At Risk
+10982,Myra Harris,Germany,Paid Social,30,3,385.29,4,3,3,433,10,Loyal Customers
+10983,Oliver Williams,United Kingdom,Email Marketing,308,2,142.94,1,2,2,122,5,Hibernating / One-Time
+10984,Aadhya Harris,United Kingdom,Paid Social,69,1,235.5,3,1,2,312,6,Needs Attention
+10985,Sai Rao,United Kingdom,Email Marketing,29,12,4529.08,4,5,5,455,14,Champions
+10986,Evelyn Joshi,Netherlands,Email Marketing,38,3,364.76,4,3,3,433,10,Loyal Customers
+10987,Grace Thomas,United Kingdom,Organic Search,33,12,5095.72,4,5,5,455,14,Champions
+10988,Vikram Martin,Canada,Direct,16,1,29.97,5,1,1,511,7,Potential Loyalists
+10989,Vivaan Sharma,United States,Paid Social,27,10,4787.64,4,5,5,455,14,Champions
+10990,Matthew Brown,United Kingdom,Referral,20,3,287.05,5,3,3,533,11,Loyal Customers
+10991,Arjun Kulkarni,Germany,Organic Search,23,2,268.75,5,2,2,522,9,Potential Loyalists
+10992,Pari Kulkarni,India,Paid Social,30,8,3688.73,4,5,5,455,14,Champions
+10993,Matthew Anderson,India,Paid Social,32,7,3579.47,4,5,5,455,14,Champions
+10994,Noah Kulkarni,Canada,Direct,51,6,1470.97,3,4,4,344,11,Loyal Customers
+10995,Saanvi Thomas,India,Email Marketing,142,5,646.4,2,4,4,244,10,At Risk
+10996,Chloe Malhotra,France,Referral,13,9,4556.15,5,5,5,555,15,Champions
+10997,Ananya Lee,United States,Organic Search,139,4,453.74,2,4,3,243,9,At Risk
+10998,Lucas Johnson,United Kingdom,Referral,2,11,4430.97,5,5,5,555,15,Champions
+10999,Ethan Jackson,United Kingdom,Referral,87,7,986.1,2,5,4,254,11,At Risk
+11000,Amelia Harris,India,Referral,269,2,72.28,1,2,1,121,4,Hibernating / One-Time
+11001,Kabir Garcia,Germany,Organic Search,44,4,1203.68,3,4,4,344,11,Loyal Customers
+11002,Isabella Sen,Germany,Paid Social,31,3,243.98,4,3,2,432,9,Loyal Customers
+11003,Noah Kulkarni,France,Organic Search,64,4,992.17,3,4,4,344,11,Loyal Customers
+11004,Priya Moore,Singapore,Direct,139,1,32.16,2,1,1,211,4,Hibernating / One-Time
+11005,Oliver Malhotra,United States,Email Marketing,23,10,5386.14,5,5,5,555,15,Champions
+11006,Krishna Patel,United States,Paid Social,82,4,631.72,2,4,3,243,9,At Risk
+11007,Ava Bhat,United Kingdom,Paid Social,48,6,1393.38,3,4,4,344,11,Loyal Customers
+11008,Mason Das,United Kingdom,Organic Search,215,5,957.15,1,4,4,144,9,At Risk
+11009,Meera Deshmukh,India,Organic Search,33,5,1014.68,4,4,4,444,12,Champions
+11010,Aarav Sharma,United Kingdom,Email Marketing,22,10,4429.65,5,5,5,555,15,Champions
+11011,Saanvi Kulkarni,United Kingdom,Email Marketing,231,2,18.78,1,2,1,121,4,Hibernating / One-Time
+11012,Ayaan Iyer,Australia,Paid Social,14,11,5456.0,5,5,5,555,15,Champions
+11013,Logan Rao,United Kingdom,Paid Social,168,5,794.9,2,4,4,244,10,At Risk
+11014,Elijah Miller,Singapore,Organic Search,154,1,39.52,2,1,1,211,4,Hibernating / One-Time
+11015,Myra Bhat,Australia,Paid Social,33,3,574.24,4,3,3,433,10,Loyal Customers
+11016,Riya Mehta,United Kingdom,Referral,246,5,482.55,1,4,3,143,8,At Risk
+11017,Neha Wilson,Canada,Email Marketing,17,2,198.6,5,2,2,522,9,Potential Loyalists
+11018,Mason Taylor,India,Direct,133,5,581.34,2,4,3,243,9,At Risk
+11019,Rohan Kapoor,Singapore,Referral,41,5,1067.82,4,4,4,444,12,Champions
+11020,Hannah Sharma,Netherlands,Organic Search,29,7,3387.82,4,5,5,455,14,Champions
+11021,Krishna Harris,United Kingdom,Organic Search,155,1,271.5,2,1,2,212,5,Hibernating / One-Time
+11022,Oliver Smith,India,Referral,38,3,413.2,4,3,3,433,10,Loyal Customers
+11023,Noah Joshi,United States,Organic Search,43,1,68.26,3,1,1,311,5,Needs Attention
+11024,Daniel Jackson,India,Email Marketing,19,7,3332.77,5,5,5,555,15,Champions
+11025,Nisha Malhotra,United States,Paid Social,13,1,169.37,5,1,2,512,8,Potential Loyalists
+11026,Lucas Harris,United Kingdom,Referral,264,2,94.33,1,2,1,121,4,Hibernating / One-Time
+11027,Vihaan Williams,United States,Organic Search,230,2,104.8,1,2,1,121,4,Hibernating / One-Time
+11028,Aditya Wilson,Australia,Direct,46,3,243.37,3,3,2,332,8,Loyal Customers
+11029,Pari Sen,India,Organic Search,43,2,144.92,3,2,2,322,7,Needs Attention
+11030,Reyansh Sharma,United Kingdom,Direct,42,3,195.25,3,3,2,332,8,Loyal Customers
+11031,Daniel Sharma,United Kingdom,Organic Search,255,4,651.29,1,4,4,144,9,At Risk
+11032,Ishaan Joshi,France,Paid Social,244,1,111.28,1,1,1,111,3,Hibernating / One-Time
+11033,Mason Jackson,Australia,Email Marketing,196,4,545.61,2,4,3,243,9,At Risk
+11034,Charlotte Miller,United Kingdom,Paid Social,65,6,1186.86,3,4,4,344,11,Loyal Customers
+11035,Saanvi Sen,Germany,Organic Search,241,5,542.38,1,4,3,143,8,At Risk
+11036,Oliver Mehta,France,Email Marketing,25,7,3201.73,4,5,5,455,14,Champions
+11037,Daniel Rao,France,Email Marketing,171,1,228.22,2,1,2,212,5,Hibernating / One-Time
+11038,Ishaan Kapoor,Spain,Email Marketing,51,3,204.84,3,3,2,332,8,Loyal Customers
+11039,Daniel Garcia,Germany,Organic Search,17,7,1270.02,5,5,4,554,14,Champions
+11040,Chloe Patel,United States,Paid Social,48,2,623.35,3,2,3,323,8,Needs Attention
+11041,Isabella Smith,United Kingdom,Referral,25,7,3712.25,4,5,5,455,14,Champions
+11042,Krishna Miller,United States,Paid Social,2,2,239.08,5,2,2,522,9,Potential Loyalists
+11043,Diya Jones,United Kingdom,Referral,19,2,247.52,5,2,2,522,9,Potential Loyalists
+11044,Saanvi Bose,United Kingdom,Organic Search,152,1,145.0,2,1,2,212,5,Hibernating / One-Time
+11045,Daniel Williams,United Kingdom,Organic Search,1,10,4064.84,5,5,5,555,15,Champions
+11046,Liam Lee,United Kingdom,Organic Search,165,5,453.39,2,4,3,243,9,At Risk
+11047,Kabir Malhotra,Australia,Email Marketing,21,2,76.75,5,2,1,521,8,Potential Loyalists
+11048,Myra Joshi,United Kingdom,Organic Search,54,2,310.29,3,2,3,323,8,Needs Attention
+11049,Siddharth Jones,Germany,Paid Social,199,2,110.94,2,2,1,221,5,Hibernating / One-Time
+11050,Ava Harris,India,Referral,14,9,4268.36,5,5,5,555,15,Champions
+11051,Matthew Rao,United Kingdom,Email Marketing,35,9,4127.01,4,5,5,455,14,Champions
+11052,Aadhya Rao,United States,Organic Search,33,8,4144.93,4,5,5,455,14,Champions
+11053,Vikram Miller,India,Organic Search,13,11,5007.2,5,5,5,555,15,Champions
+11054,Arjun Moore,Spain,Email Marketing,244,3,545.11,1,3,3,133,7,At Risk
+11055,Riya Jones,United Kingdom,Email Marketing,5,10,4573.21,5,5,5,555,15,Champions
+11056,Arjun Clark,United States,Paid Social,7,10,4454.58,5,5,5,555,15,Champions
+11057,Saanvi Johnson,United Kingdom,Organic Search,30,2,190.28,4,2,2,422,8,Potential Loyalists
+11058,Noah Harris,United Kingdom,Email Marketing,21,8,3072.05,5,5,5,555,15,Champions
+11059,Vikram Thompson,United Kingdom,Organic Search,203,5,342.92,2,4,3,243,9,At Risk
+11060,Kavya Joshi,India,Email Marketing,10,12,5070.0,5,5,5,555,15,Champions
+11061,Amelia Bhat,United States,Direct,34,11,5375.12,4,5,5,455,14,Champions
+11062,Evelyn Rao,Netherlands,Email Marketing,192,3,185.94,2,3,2,232,7,At Risk
+11063,Liam Kulkarni,Canada,Paid Social,5,12,5352.31,5,5,5,555,15,Champions
+11064,Sophia Thomas,Netherlands,Paid Social,18,3,223.42,5,3,2,532,10,Loyal Customers
+11065,Harper Deshmukh,United States,Direct,156,4,715.81,2,4,4,244,10,At Risk
+11066,Myra Thomas,United States,Direct,241,3,191.14,1,3,2,132,6,At Risk
+11067,Ananya Malhotra,Germany,Email Marketing,35,7,1103.38,4,5,4,454,13,Champions
+11068,Krishna White,United Kingdom,Email Marketing,18,4,872.9,5,4,4,544,13,Champions
+11069,Priya Kulkarni,India,Organic Search,35,5,1211.41,4,4,4,444,12,Champions
+11070,Ishaan Verma,India,Organic Search,54,6,1350.71,3,4,4,344,11,Loyal Customers
+11071,Sai White,United Kingdom,Referral,53,2,171.88,3,2,2,322,7,Needs Attention
+11072,Pari Moore,United Kingdom,Paid Social,36,3,366.46,4,3,3,433,10,Loyal Customers
+11073,Evelyn Davis,United States,Paid Social,20,3,107.14,5,3,1,531,9,Loyal Customers
+11074,Riya Wilson,United Kingdom,Direct,52,2,195.15,3,2,2,322,7,Needs Attention
+11075,Diya Gupta,Singapore,Paid Social,22,2,219.29,5,2,2,522,9,Potential Loyalists
+11076,Arjun Johnson,United Kingdom,Referral,39,2,477.66,4,2,3,423,9,Potential Loyalists
+11077,Chloe Taylor,United Kingdom,Email Marketing,29,3,283.3,4,3,3,433,10,Loyal Customers
+11078,Sophia Martin,Spain,Email Marketing,10,9,3911.44,5,5,5,555,15,Champions
+11079,Mia Deshmukh,United States,Paid Social,307,2,183.54,1,2,2,122,5,Hibernating / One-Time
+11080,Amelia Jackson,United States,Direct,59,1,155.19,3,1,2,312,6,Needs Attention
+11081,Mia Reddy,Netherlands,Direct,9,8,3537.26,5,5,5,555,15,Champions
+11082,Diya Brown,Canada,Direct,153,5,694.74,2,4,4,244,10,At Risk
+11083,Ethan Nair,India,Email Marketing,37,7,1784.48,4,5,5,455,14,Champions
+11084,Diya Thompson,United Kingdom,Organic Search,15,1,74.72,5,1,1,511,7,Potential Loyalists
+11085,Sai Thomas,France,Email Marketing,192,4,662.31,2,4,4,244,10,At Risk
+11086,Daniel Martin,United Kingdom,Organic Search,58,4,1198.61,3,4,4,344,11,Loyal Customers
+11087,Aadhya Kapoor,United Kingdom,Organic Search,69,1,135.3,3,1,2,312,6,Needs Attention
+11088,Vivaan Verma,France,Email Marketing,289,2,205.49,1,2,2,122,5,Hibernating / One-Time
+11089,Ava Bose,United States,Email Marketing,176,1,138.53,2,1,2,212,5,Hibernating / One-Time
+11090,Reyansh Rao,United Kingdom,Paid Social,273,1,43.07,1,1,1,111,3,Hibernating / One-Time
+11091,Pari Jones,India,Organic Search,39,1,37.0,4,1,1,411,6,Potential Loyalists
+11092,Charlotte Kulkarni,United States,Email Marketing,203,2,58.26,2,2,1,221,5,Hibernating / One-Time
+11093,Sai Anderson,United Kingdom,Email Marketing,6,2,380.46,5,2,3,523,10,Potential Loyalists
+11094,Logan Smith,United Kingdom,Direct,47,2,202.44,3,2,2,322,7,Needs Attention
+11095,Sophia Jackson,India,Email Marketing,22,9,4550.88,5,5,5,555,15,Champions
+11096,Liam Thomas,United Kingdom,Paid Social,10,1,137.44,5,1,2,512,8,Potential Loyalists
+11097,Amelia Thompson,United Kingdom,Referral,30,7,1426.27,4,5,4,454,13,Champions
+11098,Saanvi Brown,France,Email Marketing,24,9,4465.6,4,5,5,455,14,Champions
+11099,Vihaan Jackson,Spain,Paid Social,167,3,324.75,2,3,3,233,8,At Risk
+11100,Harper Martin,United Kingdom,Organic Search,11,12,5493.81,5,5,5,555,15,Champions
+11101,Ethan Miller,United Kingdom,Paid Social,82,4,769.73,2,4,4,244,10,At Risk
+11102,Nisha Miller,United Kingdom,Referral,140,4,437.56,2,4,3,243,9,At Risk
+11103,Ayaan Miller,France,Organic Search,29,3,300.76,4,3,3,433,10,Loyal Customers
+11104,Elijah Kulkarni,France,Paid Social,30,1,52.12,4,1,1,411,6,Potential Loyalists
+11105,Diya Sen,United Kingdom,Email Marketing,12,1,162.15,5,1,2,512,8,Potential Loyalists
+11106,Myra Gupta,India,Paid Social,3,12,5383.44,5,5,5,555,15,Champions
+11107,Zoe Kapoor,United Kingdom,Organic Search,195,1,147.26,2,1,2,212,5,Hibernating / One-Time
+11108,Vikram Martin,United Kingdom,Direct,21,10,5460.44,5,5,5,555,15,Champions
+11109,Ayaan Sharma,India,Email Marketing,14,1,118.67,5,1,1,511,7,Potential Loyalists
+11110,Kabir Davis,India,Direct,55,2,129.31,3,2,2,322,7,Needs Attention
+11111,Diya Verma,Singapore,Referral,170,4,321.99,2,4,3,243,9,At Risk
+11112,Neha Miller,United Kingdom,Email Marketing,317,1,138.37,1,1,2,112,4,Hibernating / One-Time
+11113,Lucas Taylor,India,Direct,95,2,54.51,2,2,1,221,5,Hibernating / One-Time
+11114,Sophia Harris,India,Organic Search,64,4,1193.96,3,4,4,344,11,Loyal Customers
+11115,Logan Kapoor,United Kingdom,Referral,158,4,265.41,2,4,2,242,8,At Risk
+11116,Amelia Iyer,India,Email Marketing,18,7,1444.39,5,5,4,554,14,Champions
+11117,Arjun Kulkarni,Australia,Paid Social,13,10,4959.91,5,5,5,555,15,Champions
+11118,Grace Mehta,India,Referral,16,1,17.27,5,1,1,511,7,Potential Loyalists
+11119,Saanvi Jones,India,Organic Search,37,2,183.68,4,2,2,422,8,Potential Loyalists
+11120,Mason Malhotra,France,Paid Social,296,2,120.12,1,2,1,121,4,Hibernating / One-Time
+11121,Lucas Iyer,Australia,Paid Social,153,5,510.6,2,4,3,243,9,At Risk
+11122,Neha Patel,Germany,Paid Social,8,2,160.15,5,2,2,522,9,Potential Loyalists
+11123,Evelyn Deshmukh,United Kingdom,Direct,297,1,193.32,1,1,2,112,4,Hibernating / One-Time
+11124,Ethan Kulkarni,India,Organic Search,19,4,861.15,5,4,4,544,13,Champions
+11125,Ava Wilson,United Kingdom,Paid Social,38,2,85.89,4,2,1,421,7,Potential Loyalists
+11126,Isabella Garcia,United Kingdom,Organic Search,247,3,611.0,1,3,3,133,7,At Risk
+11127,Neha Kapoor,United Kingdom,Email Marketing,212,1,169.07,1,1,2,112,4,Hibernating / One-Time
+11128,Krishna Iyer,United Kingdom,Organic Search,68,7,1494.28,3,5,4,354,12,Loyal Customers
+11129,Hannah Rao,United Kingdom,Paid Social,170,4,354.65,2,4,3,243,9,At Risk
+11130,Priya Martin,France,Organic Search,101,3,486.26,2,3,3,233,8,At Risk
+11131,Aditya Moore,Singapore,Direct,40,6,1221.16,4,4,4,444,12,Champions
+11132,Sai Patel,United Kingdom,Organic Search,60,4,854.28,3,4,4,344,11,Loyal Customers
+11133,Reyansh Thompson,United Kingdom,Paid Social,21,8,2798.55,5,5,5,555,15,Champions
+11134,Arjun Miller,United Kingdom,Paid Social,7,2,217.87,5,2,2,522,9,Potential Loyalists
+11135,Vihaan Mehta,Spain,Organic Search,42,7,1406.74,3,5,4,354,12,Loyal Customers
+11136,Ethan White,United Kingdom,Organic Search,20,8,3110.94,5,5,5,555,15,Champions
+11137,Kabir Patel,United Kingdom,Paid Social,21,4,746.95,5,4,4,544,13,Champions
+11138,Isabella Jones,India,Email Marketing,32,1,192.5,4,1,2,412,7,Potential Loyalists
+11139,Ananya Iyer,India,Organic Search,20,3,260.75,5,3,2,532,10,Loyal Customers
+11140,Diya Mehta,Singapore,Direct,243,3,382.72,1,3,3,133,7,At Risk
+11141,Rohan Das,India,Organic Search,139,3,457.4,2,3,3,233,8,At Risk
+11142,Kavya Sharma,United Kingdom,Organic Search,28,6,1492.02,4,4,4,444,12,Champions
+11143,Zoe Davis,United Kingdom,Organic Search,56,3,302.63,3,3,3,333,9,Loyal Customers
+11144,Amelia Smith,Netherlands,Organic Search,55,2,161.1,3,2,2,322,7,Needs Attention
+11145,Pari Anderson,United Kingdom,Paid Social,66,7,1775.61,3,5,5,355,13,Loyal Customers
+11146,Ayaan Garcia,Germany,Organic Search,34,2,194.12,4,2,2,422,8,Potential Loyalists
+11147,Vikram Gupta,Canada,Organic Search,306,2,245.04,1,2,2,122,5,Hibernating / One-Time
+11148,Emma Joshi,United Kingdom,Paid Social,13,7,4209.57,5,5,5,555,15,Champions
+11149,Siddharth Reddy,United States,Organic Search,65,5,1024.42,3,4,4,344,11,Loyal Customers
+11150,Ishaan Garcia,Canada,Referral,238,2,170.93,1,2,2,122,5,Hibernating / One-Time
+11151,Myra Bose,France,Email Marketing,150,4,542.62,2,4,3,243,9,At Risk
+11152,Lucas Martin,India,Paid Social,45,1,135.52,3,1,2,312,6,Needs Attention
+11153,Daniel Martin,Germany,Organic Search,21,5,1025.69,5,4,4,544,13,Champions
+11154,Nisha Martin,Netherlands,Paid Social,174,4,248.48,2,4,2,242,8,At Risk
+11155,Aditya Deshmukh,India,Referral,293,2,232.73,1,2,2,122,5,Hibernating / One-Time
+11156,Reyansh Lee,India,Organic Search,87,5,1589.03,2,4,5,245,11,At Risk
+11157,Mia Joshi,United Kingdom,Paid Social,252,5,674.6,1,4,4,144,9,At Risk
+11158,Amelia Miller,France,Paid Social,95,2,79.39,2,2,1,221,5,Hibernating / One-Time
+11159,Lucas Davis,Netherlands,Referral,45,7,1410.62,3,5,4,354,12,Loyal Customers
+11160,Saanvi Johnson,India,Referral,36,6,1523.19,4,4,4,444,12,Champions
+11161,Lucas Sen,France,Organic Search,15,2,385.88,5,2,3,523,10,Potential Loyalists
+11162,Olivia Kapoor,United States,Organic Search,225,2,197.46,1,2,2,122,5,Hibernating / One-Time
+11163,Harper Thompson,Canada,Organic Search,223,5,440.85,1,4,3,143,8,At Risk
+11164,Nisha Garcia,India,Organic Search,319,2,154.76,1,2,2,122,5,Hibernating / One-Time
+11165,Arjun Verma,India,Email Marketing,24,11,4646.92,4,5,5,455,14,Champions
+11166,Emma Patel,India,Paid Social,19,10,5489.89,5,5,5,555,15,Champions
+11167,Kavya Smith,United States,Organic Search,14,11,6216.95,5,5,5,555,15,Champions
+11168,Logan Rao,India,Email Marketing,73,6,965.69,3,4,4,344,11,Loyal Customers
+11169,Ayaan Patel,United Kingdom,Organic Search,52,1,269.08,3,1,2,312,6,Needs Attention
+11170,Daniel Thomas,United Kingdom,Organic Search,208,2,148.79,1,2,2,122,5,Hibernating / One-Time
+11171,Ananya Williams,Germany,Email Marketing,56,6,1585.02,3,4,5,345,12,Loyal Customers
+11172,Charlotte Taylor,United Kingdom,Email Marketing,52,1,79.2,3,1,1,311,5,Needs Attention
+11173,Noah Thomas,United Kingdom,Direct,53,5,1128.43,3,4,4,344,11,Loyal Customers
+11174,Arjun Sen,United States,Direct,64,1,28.75,3,1,1,311,5,Needs Attention
+11175,Lucas Taylor,United Kingdom,Referral,61,4,647.44,3,4,4,344,11,Loyal Customers
+11176,Daniel Jackson,United States,Organic Search,220,1,163.12,1,1,2,112,4,Hibernating / One-Time
+11177,Hannah Moore,Australia,Organic Search,203,5,477.63,2,4,3,243,9,At Risk
+11178,Lucas Thompson,United States,Direct,94,4,558.07,2,4,3,243,9,At Risk
+11179,Liam Jones,Singapore,Organic Search,248,1,145.04,1,1,2,112,4,Hibernating / One-Time
+11180,Mason Kulkarni,United States,Direct,36,12,4170.84,4,5,5,455,14,Champions
+11181,Sophia White,Germany,Paid Social,336,2,56.76,1,2,1,121,4,Hibernating / One-Time
+11182,Mason Mehta,United Kingdom,Paid Social,28,9,3265.53,4,5,5,455,14,Champions
+11183,Vihaan Bhat,France,Referral,194,3,320.97,2,3,3,233,8,At Risk
+11184,Nisha Sharma,United Kingdom,Paid Social,18,5,824.63,5,4,4,544,13,Champions
+11185,Mason Wilson,United Kingdom,Organic Search,176,5,1049.79,2,4,4,244,10,At Risk
+11186,Charlotte Clark,India,Organic Search,213,3,448.93,1,3,3,133,7,At Risk
+11187,Lucas Anderson,India,Paid Social,285,2,108.09,1,2,1,121,4,Hibernating / One-Time
+11188,Olivia Patel,Canada,Organic Search,259,4,341.92,1,4,3,143,8,At Risk
+11189,Mia Davis,United Kingdom,Paid Social,50,7,1979.61,3,5,5,355,13,Loyal Customers
+11190,Saanvi Anderson,India,Email Marketing,14,9,4425.2,5,5,5,555,15,Champions
+11191,Vivaan Joshi,United Kingdom,Paid Social,246,4,834.14,1,4,4,144,9,At Risk
+11192,Ethan Martin,Spain,Email Marketing,310,2,211.79,1,2,2,122,5,Hibernating / One-Time
+11193,Pari Das,United Kingdom,Referral,137,3,415.03,2,3,3,233,8,At Risk
+11194,Logan Brown,Singapore,Email Marketing,34,6,1376.26,4,4,4,444,12,Champions
+11195,Mia Malhotra,United States,Organic Search,32,3,184.0,4,3,2,432,9,Loyal Customers
+11196,Charlotte Brown,Canada,Referral,28,6,1535.25,4,4,4,444,12,Champions
+11197,Isabella Reddy,United Kingdom,Organic Search,97,2,172.87,2,2,2,222,6,Hibernating / One-Time
+11198,Lucas Iyer,United States,Paid Social,46,1,175.7,3,1,2,312,6,Needs Attention
+11199,Ava Deshmukh,United Kingdom,Paid Social,30,10,5023.64,4,5,5,455,14,Champions
+11200,Sai Reddy,United Kingdom,Organic Search,96,4,852.56,2,4,4,244,10,At Risk
