@@ -87,11 +87,18 @@ RFM - Customer Segmentation/
 
 ---
 
-## 4. 5-Step Quickstart
+## 4. Quickstart
 
-Run from the repository root using Python 3.10+ (`pandas`, `numpy`, `matplotlib`, `seaborn`, `openpyxl`, `pytest` installed):
+Run from the repository root using Python 3.10+ (`pandas`, `numpy`, `matplotlib`, `seaborn`, `openpyxl`, `streamlit`, `plotly`, `pytest` installed):
 
 ```bash
+# 1. Run the full end-to-end ETL, SQLite load, and RFM scoring pipeline
+python run_all.py
+
+# 2. Launch the interactive Streamlit analytics dashboard
+streamlit run app.py
+
+# --- Or run individual pipeline steps manually ---
 # Step 1: Generate deterministic raw retail datasets (seed=42)
 python src/01_generate_data.py
 
@@ -106,7 +113,8 @@ python src/04_analysis_charts.py
 
 # Step 5: Execute the automated validation & reconciliation test suite
 python tests/test_pipeline.py
-```
+
+
 
 *(Optionally run `pytest -v tests/test_pipeline.py` and open [notebooks/Analysis.ipynb](notebooks/Analysis.ipynb) or follow [docs/PowerBI_Guide.md](docs/PowerBI_Guide.md) to build the Power BI `.pbix` workbook.)*
 
